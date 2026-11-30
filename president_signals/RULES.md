@@ -149,3 +149,4 @@ Also changed for usage: `wait_alerts.sh` now wakes Claude only for posts, price 
 - **Nov 25, 21:15 ET, scoring:** Yahoo left the Nov 25 daily close blank for stocks, so the NVDA, LMT and SPY calls went ungraded. `score` now fills a missing finished-day close with the day's last hourly bar.
 - Nov 27, 16:30 ET, usage: from Friday 17:00 to Sunday 18:00 ET, headlines no longer wake Claude (nothing trades). Posts, White House items and price alerts still do. The 9pm check reads the weekend headlines.
 - Nov 29, 23:50 ET, usage: headlines also stop waking Claude overnight (20:00 to 09:00 ET) on weekdays. Posts, White House items and price alerts still do. The 9am check reads them.
+- Nov 30, 16:30 ET, usage: the weekday headline quiet window now starts at the 16:00 close instead of 20:00.
