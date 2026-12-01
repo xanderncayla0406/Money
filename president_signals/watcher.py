@@ -15,6 +15,7 @@ paper/watcher.heartbeat. Start it detached:
 from __future__ import annotations
 
 import json
+import subprocess
 import re
 import time
 import traceback
@@ -109,6 +110,31 @@ def alert(kind: str, **kw) -> None:
     with ALERTS.open("a") as f:
         f.write(json.dumps(row) + "\n")
     print("ALERT", json.dumps(row)[:300], flush=True)
+
+
+BRANCH = "ccr-ba74f2aa-4k76hw"
+_last_sync = 0.0
+
+
+def sync_alerts() -> None:
+    """Commit and push paper/alerts.jsonl by itself, so new alerts reach GitHub without Claude spending a turn on it.
+    Runs at most once a minute; a busy git index (Claude committing at the same moment) just waits for the next tick."""
+    global _last_sync
+    if time.time() - _last_sync < 60:
+        return
+    _last_sync = time.time()
+    cwd = Path(__file__).resolve().parent
+    def git(*a):
+        return subprocess.run(["git", *a], cwd=cwd, capture_output=True, text=True, timeout=60)
+    try:
+        if not git("status", "--porcelain", "--", "paper/alerts.jsonl").stdout.strip():
+            return
+        msg = ("Watcher: new alerts (auto)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+               "Claude-Session: https://claude.ai/code/session_01EZmKKqvsKgPFiB5bLNJNqL")
+        if git("commit", "-q", "-m", msg, "--", "paper/alerts.jsonl").returncode == 0:
+            git("push", "-q", "origin", BRANCH)
+    except Exception as e:
+        print(f"sync_alerts: {e}", flush=True)
 
 
 def check_feed(seen, url, kind, first, min_score):
@@ -276,6 +302,7 @@ def main():
             guarded(check_day_moves, seen, first)
         first = False  # the first pass only marks what already exists as seen
         save_seen(seen)
+        sync_alerts()
         HEARTBEAT.write_text(m.now_et().isoformat(timespec="seconds"))
         tick += 1
         time.sleep(60)

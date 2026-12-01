@@ -151,3 +151,4 @@ Also changed for usage: `wait_alerts.sh` now wakes Claude only for posts, price 
 - Nov 29, 23:50 ET, usage: headlines also stop waking Claude overnight (20:00 to 09:00 ET) on weekdays. Posts, White House items and price alerts still do. The 9am check reads them.
 - Nov 30, 16:30 ET, usage: the weekday headline quiet window now starts at the 16:00 close instead of 20:00.
 - Dec 1 12:50: user set aside $300 for one option trade to make money by Friday Dec 4. Watcher now reads paper/setups.json level triggers (oil-breakout BZ>=93, nvda-breakout NVDA>=160, nvda-breakdown NVDA<=148); a hit writes a "setup" alert that wakes Claude, who vets it and sends the user a push notification. Defined-risk spreads only, <= $300. "Nvidia" added to news queries.
+- Dec 1 16:20: watcher now commits and pushes paper/alerts.jsonl itself (at most once a minute) so saving alerts no longer costs a Claude turn. Claude still commits decisions, marks and the dashboard.
