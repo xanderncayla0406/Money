@@ -32,7 +32,7 @@ SEEN = PAPER / "watcher_seen.json"
 
 NEWS_QUERIES = ["Trump Truth Social post", "Iran", "Strait of Hormuz", "oil prices", "OPEC", "Trump tariff",
                 "Iran tanker attack", "Federal Reserve", "Israel Iran", "sanctions", "Iran talks",
-                "Houthi Red Sea", "Trump announces", "strategic petroleum reserve", "stock market breaking"]
+                "Houthi Red Sea", "Trump announces", "strategic petroleum reserve", "stock market breaking", "Nvidia"]
 
 # 15-minute move that counts as a shock, by symbol
 PRICE_THRESH = {"CL=F": 0.015, "BZ=F": 0.015, "USO": 0.015, "XLE": 0.012, "SPY": 0.008,
@@ -213,6 +213,40 @@ def check_day_moves(seen, first):
                 alert("price_day", symbol=s, move_day=round(chg, 4), last=round(last, 2), prev_close=round(prev, 2))
     seen["day_alerts"] = done[-500:]
 
+SETUPS = PAPER / "setups.json"
+
+
+def check_setups(seen, first):
+    """Level triggers for planned trades (paper/setups.json); each fires once, then the setup is vetted by hand."""
+    import json as _json
+    import yfinance as yf
+    if not SETUPS.exists():
+        return
+    setups = _json.loads(SETUPS.read_text())
+    fired = seen.setdefault("setups_fired", [])
+    live = [x for x in setups if x["id"] not in fired]
+    if not live:
+        return
+    syms = sorted({x["symbol"] for x in live})
+    df = yf.download(syms, period="1d", interval="1m", progress=False, auto_adjust=False, prepost=True)
+    if df is None or df.empty:
+        return
+    close = df["Close"]
+    for x in live:
+        s = x["symbol"]
+        if s not in close:
+            continue
+        if not s.endswith("=F") and m.market_session(m.now_et()) != "open":
+            continue
+        col = close[s].dropna()
+        if len(col) < 3:
+            continue
+        last = float(col.iloc[-3:].median())
+        hit = ("above" in x and last >= x["above"]) or ("below" in x and last <= x["below"])
+        if hit:
+            fired.append(x["id"])
+            alert("setup", symbol=s, setup=x["id"], last=round(last, 2), plan=x["plan"])
+
 
 def main():
     PAPER.mkdir(parents=True, exist_ok=True)
@@ -237,6 +271,7 @@ def main():
         if first or tick % 5 == 0:
             guarded(check_feed, seen, m.FEEDS["white_house"], "white_house", first, 1)
         guarded(check_prices, seen, first)
+        guarded(check_setups, seen, False)
         if first or tick % 5 == 0:
             guarded(check_day_moves, seen, first)
         first = False  # the first pass only marks what already exists as seen

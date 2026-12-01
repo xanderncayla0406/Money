@@ -1,0 +1,5 @@
+[
+  {"id": "oil-breakout", "symbol": "BZ=F", "above": 93.0, "plan": "USO Dec 11 call spread near the money, <= $300 (Plan B: Brent >= 93)"},
+  {"id": "nvda-breakout", "symbol": "NVDA", "above": 160.0, "plan": "NVDA Dec 11 ~160/170 call spread, <= $300 (Trump stake / testimony goes well)"},
+  {"id": "nvda-breakdown", "symbol": "NVDA", "below": 148.0, "plan": "NVDA Dec 11 ~150/140 put spread, <= $300 (testimony or China-deal fallout); also hedges the QQQ spreads"}
+]
