@@ -35,7 +35,10 @@
       "Fleet maintenance plans for vans, light/medium trucks and sedans"
     ],
     "hours": "Site: Mon-Fri 8am-5pm, Sat 8am-1pm, Sun closed (Yelp/Birdeye show Mon-Fri 9am-5pm, Sat 9am-1pm)",
-    "service_area": ["Norcross, GA", "Peachtree Corners / Gwinnett County, GA"],
+    "service_area": [
+      "Norcross, GA",
+      "Peachtree Corners / Gwinnett County, GA"
+    ],
     "years_in_business": null,
     "about": "Independent repair shop on Buford Highway in Norcross that covers everything from oil changes to engine diagnostics, plus a fleet-maintenance program for local businesses. It publishes starting prices and welcomes walk-ins for battery service.",
     "rating": 4.8,
@@ -44,7 +47,12 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: the Birdeye review count rose from 305 to 350 to 366 across snapshots, and the newest visible review was about 3 months old. There is one critical 2025 MapQuest review about a brake job. Carfax lists a second number, (770) 415-0415. Per its FAQ the shop does not tow or do mobile service. Pitch: one consistent set of hours and warranty terms, its own domain with a matching email, a review showcase, and a fleet-services page.",
-    "fit_score": 5
+    "fit_score": 5,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": false,
+      "note": "connection reset when loading; skip until rechecked"
+    }
   },
   {
     "id": "tonys-automotive-south-grafton",
@@ -64,33 +72,45 @@
       "https://startpage.mapquest.com/us/massachusetts/tonys-automotive-service-354229898"
     ],
     "site_problems": [
-      "Hosted on a free Wix subdomain (tonysautomotive.wixsite.com), not its own domain",
-      "Contact email is a Gmail address with a number suffix (tonysautomotive014@)",
-      "The address appears differently across site pages ('143 Main Street, South Grafton' on one, just 'Grafton, MA 01560' on another)",
-      "The business name differs across the web: 'Tony's Automotive LLC' on the site, 'Tony's Automotive Service' on directories"
+      "Free-plan Wix ad banner across the top of every page: 'This website was built on Wix. Create yours today.'",
+      "Lives at tonysautomotive.wixsite.com instead of its own domain",
+      "Footer still reads '© 2014'",
+      "No way to request an appointment online"
     ],
     "services": [
-      "Computer diagnostics and check-engine light",
-      "Safety analysis",
-      "Drivability problems and tune-ups",
-      "Oil changes",
+      "Computer diagnostics",
+      "Check engine light",
       "Brake repair",
-      "Mufflers and exhaust",
-      "Steering and suspension",
-      "Cooling system and A/C service",
-      "Belts and hoses"
+      "Oil changes & scheduled maintenance",
+      "Steering & suspension",
+      "Cooling & A/C service",
+      "Mufflers & exhaust",
+      "Tune-ups & drivability",
+      "Pre-purchase vehicle checks",
+      "Belts & hoses"
     ],
-    "hours": "Mon-Fri 8am-6pm (per Birdeye; not confirmed on the site)",
-    "service_area": ["South Grafton, MA", "Grafton, MA", "Worcester area"],
-    "years_in_business": 30,
-    "about": "Family auto shop run by two brothers who carry on the business their father started on Chandler Street in Worcester, now on Route 122A in South Grafton. According to their site, one brother is an ASE Certified Master Technician and the other is ASE certified.",
+    "hours": "Mon–Fri 8:00 AM–6:00 PM; Sat–Sun closed",
+    "service_area": [
+      "South Grafton, MA",
+      "Grafton, MA",
+      "Worcester area"
+    ],
+    "years_in_business": null,
+    "about": "Brothers Tony Jr. and Stephen Dadah carry on the family shop their father, Tony Sr., founded over 30 years ago on Chandler Street in Worcester. Tony is an ASE Certified Master Technician and Stephen is ASE Certified. Both live in Grafton.",
     "rating": 4.8,
     "review_count": 137,
     "rating_source": "Birdeye",
     "owner_name": "Tony Dadah Jr. and Stephen Dadah",
     "brand_colors": null,
-    "notes": "Activity: the Birdeye review count rose from 132 to 137 across snapshots. The Birdeye profile is unclaimed. MapQuest shows 5.0 from 25 reviews, and reviewers stress the brothers' honesty. The site says 'over 30 years' (years_in_business uses that lower bound); Superpages says the father started in 1979. The phone spells 887-TONY. Pitch: the heritage story, ASE badges, an online appointment request, and its own domain.",
-    "fit_score": 5
+    "notes": "Activity: the Birdeye review count rose from 132 to 137 across snapshots. The Birdeye profile is unclaimed. MapQuest shows 5.0 from 25 reviews, and reviewers stress the brothers' honesty. The site says 'over 30 years' (years_in_business uses that lower bound); Superpages says the father started in 1979. The phone spells 887-TONY. Pitch: the heritage story, ASE badges, an online appointment request, and its own domain. | Live-checked 2026-12-02: hours, address, phone, email, ASE certifications and the family story are all on the site.",
+    "fit_score": 5,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2014"
+    },
+    "tagline": "Where Customers Still Send Their Friends"
   },
   {
     "id": "choice-roofing-bath",
@@ -123,7 +143,10 @@
       "Free estimates"
     ],
     "hours": null,
-    "service_area": ["Bath, PA", "Surrounding area (radius not published)"],
+    "service_area": [
+      "Bath, PA",
+      "Surrounding area (radius not published)"
+    ],
     "years_in_business": 20,
     "about": "Roofing and siding contractor based in Bath, Pennsylvania since 2006. It handles new roofs, repairs, inspections, storm damage, gutters and skylights, with free estimates.",
     "rating": 4.9,
@@ -132,7 +155,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: the Birdeye review count rose from 55 to 57 across snapshots. Reviewers say the final price matched the quote and mention GAF materials. The Yelp listing is claimed, so the owner does manage listings. Roofing is high-ticket, so a credible site with a project gallery and an estimate form has clear payback. Good $399 candidate.",
-    "fit_score": 5
+    "fit_score": 5,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2017"
+    }
   },
   {
     "id": "prestige-plumbing-carriere",
@@ -168,7 +197,10 @@
       "24/7 emergency service (site claim)"
     ],
     "hours": "Advertises 24/7, 365 days a year (site)",
-    "service_area": ["Carriere, MS", "Pearl River County, MS"],
+    "service_area": [
+      "Carriere, MS",
+      "Pearl River County, MS"
+    ],
     "years_in_business": null,
     "about": "Local plumbing contractor in Carriere, Mississippi doing residential and commercial work, including sewer, gas line, water heater and drain jobs. It advertises round-the-clock availability.",
     "rating": 4.3,
@@ -177,7 +209,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: a large Birdeye review base, and the search summary described its recent comments as positive. Yelp was updated July 2026 with 21 photos. Ratings are mixed by platform: Yelp 2.3 from 6, Angi 5.0 from 6. The main complaint is a roughly $700 leak-detection charge with no phone quote. BBB: not accredited, no rating. Pitch: a clear 'how our pricing works' section that answers that complaint, an emergency call button, and the same details across all listings.",
-    "fit_score": 4
+    "fit_score": 4,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2019"
+    }
   },
   {
     "id": "smith-carver-plumbing-frederick",
@@ -211,7 +249,13 @@
       "24-hour emergency service"
     ],
     "hours": "24-hour emergency service advertised (MapQuest/Yelp description)",
-    "service_area": ["Frederick, CO", "Berthoud, CO", "Loveland, CO", "Greeley, CO", "Larimer, Weld, Adams and Jefferson counties"],
+    "service_area": [
+      "Frederick, CO",
+      "Berthoud, CO",
+      "Loveland, CO",
+      "Greeley, CO",
+      "Larimer, Weld, Adams and Jefferson counties"
+    ],
     "years_in_business": 3,
     "about": "Young plumbing, heating and drain company in Frederick, Colorado with a boiler specialty, serving homes and businesses across the northern Front Range.",
     "rating": 4.3,
@@ -220,7 +264,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: the Yelp review count rose from 8 to 11 across snapshots, and the BBB shows a recent positive review. BBB Accredited since August 2023 with an A rating, so the owners already pay for credibility, yet the site sits on a free subdomain under a different brand name. Founding date varies: MapQuest says 2021, BBB says about 3 years. Pitch: one consistent brand name, county service-area pages, and a boiler-focused landing page.",
-    "fit_score": 4
+    "fit_score": 4,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2016/2026"
+    }
   },
   {
     "id": "mr-ds-plumbing-rockwall",
@@ -253,7 +303,10 @@
       "Kitchen and bath fixture installation"
     ],
     "hours": null,
-    "service_area": ["Rockwall, TX", "Dallas-Fort Worth area"],
+    "service_area": [
+      "Rockwall, TX",
+      "Dallas-Fort Worth area"
+    ],
     "years_in_business": 8,
     "about": "Rockwall-based plumber serving the Dallas-Fort Worth area, mainly sewer and drain work plus water heaters, gas lines and fixture installs. It advertises licensed, insured technicians and free estimates.",
     "rating": 4.9,
@@ -262,7 +315,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: the Thumbtack review count rose from 32 to 76 between snapshots, about 96% five-star. Reviewers mention friendliness and fair pricing. Tenure varies: Thumbtack says 8 years, Yelp says 5+. Pitch: move the Thumbtack reputation onto a site the owner controls, plus a current footer, hours and service-area pages.",
-    "fit_score": 4
+    "fit_score": 4,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2022"
+    }
   },
   {
     "id": "oi-landscape-harrison",
@@ -295,7 +354,10 @@
       "Free estimates"
     ],
     "hours": null,
-    "service_area": ["Harrison, OH", "Nearby west-side Cincinnati suburbs (exact list not published)"],
+    "service_area": [
+      "Harrison, OH",
+      "Nearby west-side Cincinnati suburbs (exact list not published)"
+    ],
     "years_in_business": null,
     "about": "Lawn and landscape company in Harrison, Ohio offering mowing, cleanups, pressure washing and shrub removal, as one-time jobs or recurring plans. Free estimates are priced by property size and visit frequency.",
     "rating": 4.6,
@@ -304,7 +366,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: very active. Angi/HomeAdvisor reviews run into late 2025 and early 2026, about 89% five-star. Several recent one-star reviews mention no-shows and reschedule requests going unanswered, so an online request/scheduling form and a clear service-area page are natural selling points. Reviews name an owner, but the business itself does not, so owner_name is null.",
-    "fit_score": 4
+    "fit_score": 4,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2011/2016/2020"
+    }
   },
   {
     "id": "cjs-korner-kitchen-new-stanton",
@@ -336,7 +404,10 @@
       "Takeout"
     ],
     "hours": "Mon-Fri 11am-6pm; closed weekends",
-    "service_area": ["New Stanton, PA", "PA Turnpike travelers"],
+    "service_area": [
+      "New Stanton, PA",
+      "PA Turnpike travelers"
+    ],
     "years_in_business": null,
     "about": "Weekday home-cooking takeout spot in New Stanton with a rotating daily entree, sides and a homemade roll, popular with drivers coming off the Turnpike.",
     "rating": 5.0,
@@ -345,7 +416,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: the Birdeye review count rose from 28 to 29. Restaurantji shows 4.2 from 247 reviews. Reviewers praise speed, cleanliness and portion size. Pitch: a 'this week's menu' page the owner can update, click-to-call ordering, and a map with the correct address.",
-    "fit_score": 4
+    "fit_score": 4,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2022"
+    }
   },
   {
     "id": "fade-babe-bellevue",
@@ -375,7 +452,10 @@
       "Nail services"
     ],
     "hours": "Mon, Tue, Thu, Fri 9am-7pm; Sat 9am-5pm; Wed and Sun by appointment (per site)",
-    "service_area": ["Bellevue, IA", "Jackson County, IA"],
+    "service_area": [
+      "Bellevue, IA",
+      "Jackson County, IA"
+    ],
     "years_in_business": null,
     "about": "Small-town barbershop and salon on Riverview Street in Bellevue, Iowa, serving men, women and kids, with a specialty in fades, beard work and hair designs.",
     "rating": 5.0,
@@ -384,7 +464,12 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: the newest Birdeye/Google review was about 4 months old at capture, and others were 7-8 months old. The site names stylists Victoria and Mel (Mel does men's grooming and designs) but doesn't say who owns the shop. The Birdeye profile is unclaimed. Pitch: a price menu, online booking and a gallery of designs. Small market, so likely the $199 tier.",
-    "fit_score": 3
+    "fit_score": 3,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": false,
+      "note": "connection reset when loading; skip until rechecked"
+    }
   },
   {
     "id": "castleberry-handyman-boulder",
@@ -417,7 +502,13 @@
       "Car detailing"
     ],
     "hours": "Mon-Sat 8am-6pm",
-    "service_area": ["Boulder, CO", "Superior, CO", "Louisville, CO", "Lafayette, CO", "Longmont, CO"],
+    "service_area": [
+      "Boulder, CO",
+      "Superior, CO",
+      "Louisville, CO",
+      "Lafayette, CO",
+      "Longmont, CO"
+    ],
     "years_in_business": null,
     "about": "One-person handyman service in Boulder County offering about two dozen small-job services with a two-hour minimum, from TV mounting and furniture assembly to yard work and snow removal.",
     "rating": 5.0,
@@ -426,7 +517,13 @@
     "owner_name": "Kyle Castleberry",
     "brand_colors": null,
     "notes": "Activity: Google reviews went from 21 (via Lantern) to 25 five-star (cited on his own site). He has already built city pages (e.g., /superior), so he cares about local search. He has 20+ years of trade experience per Lantern. No street address is published, only a phone and service area. Likely the $199 tier.",
-    "fit_score": 3
+    "fit_score": 3,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": null
+    }
   },
   {
     "id": "frays-donut-house-pinellas-park",
@@ -458,7 +555,10 @@
       "Drive-thru and take-out (no dine-in per one listing)"
     ],
     "hours": "Site: Tue-Sun 4am-12pm; Mon closed (other listings differ)",
-    "service_area": ["Pinellas Park, FL", "St. Petersburg / Tampa Bay"],
+    "service_area": [
+      "Pinellas Park, FL",
+      "St. Petersburg / Tampa Bay"
+    ],
     "years_in_business": null,
     "about": "Long-loved, no-frills donut shop on Park Blvd in Pinellas Park, best known for its apple fritters and glazed cake donuts, with a busy drive-thru.",
     "rating": 4.5,
@@ -467,7 +567,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "VERIFY RECENCY: there is plenty of activity (Creative Loafing Tampa 'Best Doughnuts' 2024 per a directory, local radio coverage, about 193 Yelp reviews), but I did not see a review dated within the last 12 months. Some sources mention a St. Petersburg location; confirm whether it is a sister shop before calling this single-location. Pitch: current menu and prices, correct hours, an award badge, and a dozen/catering pre-order form.",
-    "fit_score": 4
+    "fit_score": 4,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2018"
+    }
   },
   {
     "id": "permite-plattsmouth",
@@ -496,7 +602,11 @@
       "Seasonal sprays"
     ],
     "hours": null,
-    "service_area": ["Plattsmouth, NE", "Bellevue, NE", "Omaha, NE"],
+    "service_area": [
+      "Plattsmouth, NE",
+      "Bellevue, NE",
+      "Omaha, NE"
+    ],
     "years_in_business": 65,
     "about": "Long-running pest control company founded in 1961 that built its business on termite inspections and treatment, now serving Plattsmouth, Bellevue and Omaha.",
     "rating": 4.8,
@@ -505,7 +615,13 @@
     "owner_name": "Jeff & Vicki Wiles",
     "brand_colors": null,
     "notes": "VERIFY RECENCY: 24 Birdeye reviews, but none dated within 12 months was seen. BBB shows an A+ rating (not accredited). The owners' names appear in the business's own listing title ('Permite, Owners Jeff & Vicki Wiles'), and the site credits the 1961 founding to Bill Spradlin. Pitch: the 60-plus-year heritage, a quick termite-inspection request form aimed at realtors and buyers, and a current footer.",
-    "fit_score": 3
+    "fit_score": 3,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2017"
+    }
   },
   {
     "id": "clt-eurowerks-charlotte",
@@ -534,7 +650,9 @@
       "Routine maintenance"
     ],
     "hours": "Mon-Thu 9:30am-5:30pm; Fri 9:30am-4pm; Sat-Sun closed",
-    "service_area": ["Charlotte, NC"],
+    "service_area": [
+      "Charlotte, NC"
+    ],
     "years_in_business": null,
     "about": "Independent European-car specialist in north Charlotte offering inspections, maintenance and repairs, with written guarantees on brakes and batteries.",
     "rating": 4.8,
@@ -543,7 +661,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "VERIFY RECENCY AND ADDRESS: 55 Birdeye reviews, but I could not confirm one dated within 12 months. The Birdeye profile is unclaimed. Confirm which address is current. If the shop moved, 'your website still shows the old address' is a strong opening line.",
-    "fit_score": 3
+    "fit_score": 3,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2025"
+    }
   },
   {
     "id": "stylers-family-hair-salon-shreveport",
@@ -576,7 +700,12 @@
       "Tanning (per directory profile)"
     ],
     "hours": "Tue 7:30am-3pm; Wed 7:30am-5pm; Thu-Fri 7:30am-4pm; Sat 7:30am-3pm; Sun-Mon closed",
-    "service_area": ["Shreveport, LA", "Bossier City, LA", "Greenwood, LA", "East Texas"],
+    "service_area": [
+      "Shreveport, LA",
+      "Bossier City, LA",
+      "Greenwood, LA",
+      "East Texas"
+    ],
     "years_in_business": null,
     "about": "Family-run, full-service hair salon in Shreveport for the whole family, with early-morning hours and, per its directory profile, tanning and retail hair products.",
     "rating": 4.6,
@@ -585,7 +714,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "VERIFY RECENCY AND ADDRESS: 153 Birdeye reviews, but none dated within 12 months was seen. Second phone: (318) 635-2118. The directory profile says 'off I-20, Pines Road exit'. Confirm the current location first. If they moved, an outdated address is the hook.",
-    "fit_score": 3
+    "fit_score": 3,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2020"
+    }
   },
   {
     "id": "holt-services-heat-air-elk-grove",
@@ -616,7 +751,10 @@
       "Gas-to-electric heating upgrades (per Yelp photos)"
     ],
     "hours": null,
-    "service_area": ["Elk Grove, CA", "Sacramento area"],
+    "service_area": [
+      "Elk Grove, CA",
+      "Sacramento area"
+    ],
     "years_in_business": 16,
     "about": "Small family-owned HVAC contractor in Elk Grove offering flat-rate service calls, system replacements and ductless mini-splits around Sacramento. It promises to stand behind every job.",
     "rating": 5.0,
@@ -625,7 +763,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "VERIFY RECENCY: 10 Yelp reviews (5.0), but none dated within 12 months was seen. CSLB license #925426 (current status not confirmed). Listed as a verified contractor in the Switch Is On / Clean Energy Connection directory. Established 2010 per Yelp. Reviews name the owner, but the business itself doesn't in the indexed text, so owner_name is null. Pitch: heat-pump and rebate pages to match the TECH program listing.",
-    "fit_score": 3
+    "fit_score": 3,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2019"
+    }
   },
   {
     "id": "sweet-scents-bakery-ypsilanti",
@@ -657,7 +801,10 @@
       "Pickup and $20 local delivery"
     ],
     "hours": "Mon-Sat 7am-7pm; Sun closed",
-    "service_area": ["Ypsilanti, MI", "Local delivery area"],
+    "service_area": [
+      "Ypsilanti, MI",
+      "Local delivery area"
+    ],
     "years_in_business": null,
     "about": "Family-owned, home-based custom cake and cupcake bakery in Ypsilanti. It takes orders at least four days ahead and offers pickup or local delivery.",
     "rating": 4.5,
@@ -666,7 +813,13 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "VERIFY RECENCY: about 131 reviews on Restaurantji and 5.0 from 2 on Yelp, and the Yelp listing was updated Feb 2026 with 28 photos, but no review dated within 12 months was seen. Home-based, so don't put the street address on a public demo without permission. Pitch: an order-request form with date picker, a photo gallery, a flavor and pricing guide, and one phone number.",
-    "fit_score": 3
+    "fit_score": 3,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2026"
+    }
   },
   {
     "id": "bazars-breakfast-bakery-hernando",
@@ -698,7 +851,10 @@
       "Dine-in, take-out, delivery and curbside"
     ],
     "hours": "Site: Sun 8am-2pm; Mon closed; Tue-Thu 8am-2pm; Fri-Sat 8am-8:30pm",
-    "service_area": ["Hernando, MS", "DeSoto County, MS"],
+    "service_area": [
+      "Hernando, MS",
+      "DeSoto County, MS"
+    ],
     "years_in_business": null,
     "about": "Family-owned diner and bakery on Commerce Street in Hernando, where three generations of the family serve breakfast, brunch and lunch alongside a full bakery case.",
     "rating": 3.5,
@@ -707,6 +863,12 @@
     "owner_name": null,
     "brand_colors": null,
     "notes": "VERIFY RECENCY: about 27 Yelp reviews, some describing a 'newer version' of the cafe, but none dated within 12 months was seen. Reviews are mixed: praise for the atmosphere, patio and catering value; complaints about food temperature and prices. Pitch: a real menu with prices, a catering inquiry form, and one consistent name.",
-    "fit_score": 3
+    "fit_score": 3,
+    "live_check": {
+      "date": "2026-12-02",
+      "site_loads": true,
+      "email_published_on_site": true,
+      "copyright_years_seen": "2020"
+    }
   }
 ]
