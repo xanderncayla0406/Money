@@ -49,7 +49,7 @@
     "notes": "Activity: the Birdeye review count rose from 305 to 350 to 366 across snapshots, and the newest visible review was about 3 months old. There is one critical 2025 MapQuest review about a brake job. Carfax lists a second number, (770) 415-0415. Per its FAQ the shop does not tow or do mobile service. Pitch: one consistent set of hours and warranty terms, its own domain with a matching email, a review showcase, and a fleet-services page.",
     "fit_score": 5,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": false,
       "note": "connection reset when loading; skip until rechecked"
     }
@@ -102,10 +102,10 @@
     "rating_source": "Birdeye",
     "owner_name": "Tony Dadah Jr. and Stephen Dadah",
     "brand_colors": null,
-    "notes": "Activity: the Birdeye review count rose from 132 to 137 across snapshots. The Birdeye profile is unclaimed. MapQuest shows 5.0 from 25 reviews, and reviewers stress the brothers' honesty. The site says 'over 30 years' (years_in_business uses that lower bound); Superpages says the father started in 1979. The phone spells 887-TONY. Pitch: the heritage story, ASE badges, an online appointment request, and its own domain. | Live-checked 2026-12-02: hours, address, phone, email, ASE certifications and the family story are all on the site.",
+    "notes": "Activity: the Birdeye review count rose from 132 to 137 across snapshots. The Birdeye profile is unclaimed. MapQuest shows 5.0 from 25 reviews, and reviewers stress the brothers' honesty. The site says 'over 30 years' (years_in_business uses that lower bound); Superpages says the father started in 1979. The phone spells 887-TONY. Pitch: the heritage story, ASE badges, an online appointment request, and its own domain. | Live-checked 2026-12-01: hours, address, phone, email, ASE certifications and the family story are all on the site.",
     "fit_score": 5,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2014"
@@ -157,7 +157,7 @@
     "notes": "Activity: the Birdeye review count rose from 55 to 57 across snapshots. Reviewers say the final price matched the quote and mention GAF materials. The Yelp listing is claimed, so the owner does manage listings. Roofing is high-ticket, so a credible site with a project gallery and an estimate form has clear payback. Good $399 candidate.",
     "fit_score": 5,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2017"
@@ -211,7 +211,7 @@
     "notes": "Activity: a large Birdeye review base, and the search summary described its recent comments as positive. Yelp was updated July 2026 with 21 photos. Ratings are mixed by platform: Yelp 2.3 from 6, Angi 5.0 from 6. The main complaint is a roughly $700 leak-detection charge with no phone quote. BBB: not accredited, no rating. Pitch: a clear 'how our pricing works' section that answers that complaint, an emergency call button, and the same details across all listings.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2019"
@@ -266,7 +266,7 @@
     "notes": "Activity: the Yelp review count rose from 8 to 11 across snapshots, and the BBB shows a recent positive review. BBB Accredited since August 2023 with an A rating, so the owners already pay for credibility, yet the site sits on a free subdomain under a different brand name. Founding date varies: MapQuest says 2021, BBB says about 3 years. Pitch: one consistent brand name, county service-area pages, and a boiler-focused landing page.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2016/2026"
@@ -317,7 +317,7 @@
     "notes": "Activity: the Thumbtack review count rose from 32 to 76 between snapshots, about 96% five-star. Reviewers mention friendliness and fair pricing. Tenure varies: Thumbtack says 8 years, Yelp says 5+. Pitch: move the Thumbtack reputation onto a site the owner controls, plus a current footer, hours and service-area pages.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2022"
@@ -368,7 +368,7 @@
     "notes": "Activity: very active. Angi/HomeAdvisor reviews run into late 2025 and early 2026, about 89% five-star. Several recent one-star reviews mention no-shows and reschedule requests going unanswered, so an online request/scheduling form and a clear service-area page are natural selling points. Reviews name an owner, but the business itself does not, so owner_name is null.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2011/2016/2020"
@@ -418,7 +418,7 @@
     "notes": "Activity: the Birdeye review count rose from 28 to 29. Restaurantji shows 4.2 from 247 reviews. Reviewers praise speed, cleanliness and portion size. Pitch: a 'this week's menu' page the owner can update, click-to-call ordering, and a map with the correct address.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2022"
@@ -466,7 +466,7 @@
     "notes": "Activity: the newest Birdeye/Google review was about 4 months old at capture, and others were 7-8 months old. The site names stylists Victoria and Mel (Mel does men's grooming and designs) but doesn't say who owns the shop. The Birdeye profile is unclaimed. Pitch: a price menu, online booking and a gallery of designs. Small market, so likely the $199 tier.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": false,
       "note": "connection reset when loading; skip until rechecked"
     }
@@ -519,7 +519,7 @@
     "notes": "Activity: Google reviews went from 21 (via Lantern) to 25 five-star (cited on his own site). He has already built city pages (e.g., /superior), so he cares about local search. He has 20+ years of trade experience per Lantern. No street address is published, only a phone and service area. Likely the $199 tier.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": null
@@ -569,7 +569,7 @@
     "notes": "VERIFY RECENCY: there is plenty of activity (Creative Loafing Tampa 'Best Doughnuts' 2024 per a directory, local radio coverage, about 193 Yelp reviews), but I did not see a review dated within the last 12 months. Some sources mention a St. Petersburg location; confirm whether it is a sister shop before calling this single-location. Pitch: current menu and prices, correct hours, an award badge, and a dozen/catering pre-order form.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2018"
@@ -617,7 +617,7 @@
     "notes": "VERIFY RECENCY: 24 Birdeye reviews, but none dated within 12 months was seen. BBB shows an A+ rating (not accredited). The owners' names appear in the business's own listing title ('Permite, Owners Jeff & Vicki Wiles'), and the site credits the 1961 founding to Bill Spradlin. Pitch: the 60-plus-year heritage, a quick termite-inspection request form aimed at realtors and buyers, and a current footer.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2017"
@@ -663,7 +663,7 @@
     "notes": "VERIFY RECENCY AND ADDRESS: 55 Birdeye reviews, but I could not confirm one dated within 12 months. The Birdeye profile is unclaimed. Confirm which address is current. If the shop moved, 'your website still shows the old address' is a strong opening line.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2025"
@@ -716,7 +716,7 @@
     "notes": "VERIFY RECENCY AND ADDRESS: 153 Birdeye reviews, but none dated within 12 months was seen. Second phone: (318) 635-2118. The directory profile says 'off I-20, Pines Road exit'. Confirm the current location first. If they moved, an outdated address is the hook.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2020"
@@ -765,7 +765,7 @@
     "notes": "VERIFY RECENCY: 10 Yelp reviews (5.0), but none dated within 12 months was seen. CSLB license #925426 (current status not confirmed). Listed as a verified contractor in the Switch Is On / Clean Energy Connection directory. Established 2010 per Yelp. Reviews name the owner, but the business itself doesn't in the indexed text, so owner_name is null. Pitch: heat-pump and rebate pages to match the TECH program listing.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2019"
@@ -815,7 +815,7 @@
     "notes": "VERIFY RECENCY: about 131 reviews on Restaurantji and 5.0 from 2 on Yelp, and the Yelp listing was updated Feb 2026 with 28 photos, but no review dated within 12 months was seen. Home-based, so don't put the street address on a public demo without permission. Pitch: an order-request form with date picker, a photo gallery, a flavor and pricing guide, and one phone number.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2026"
@@ -865,7 +865,7 @@
     "notes": "VERIFY RECENCY: about 27 Yelp reviews, some describing a 'newer version' of the cafe, but none dated within 12 months was seen. Reviews are mixed: praise for the atmosphere, patio and catering value; complaints about food temperature and prices. Pitch: a real menu with prices, a catering inquiry form, and one consistent name.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2020"
