@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "groove-steak-lobster-rockport",
+    "name": "The Groove Steak and Lobster House",
+    "niche": "restaurant",
+    "city": "Rockport",
+    "state": "TX",
+    "address": "2001 Business Hwy 35 N Bypass, Rockport, TX 78382",
+    "phone": "(361) 729-3663",
+    "email": "rockportthegroove@gmail.com",
+    "email_source_url": "https://thegroovesteakandlobsterhouse.godaddysites.com/",
+    "current_site": "https://thegroovesteakandlobsterhouse.godaddysites.com/",
+    "other_profiles": [
+      "https://www.mapquest.com/us/texas/the-groove-steak-and-lobster-house-633687608",
+      "https://www.restaurantji.com/tx/rockport/the-groove-/",
+      "https://www.rockportfulton.com/restaurants/the-groove-steak-and-lobster-house"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (thegroovesteakandlobsterhouse.godaddysites.com)",
+      "No hours or menu found in the indexed site text; the weekly live-music lineup is the main content",
+      "Pickup orders are phone-only ('call during business hours'), with no online ordering",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Steaks and lobster (dinner)",
+      "Pizza and appetizers",
+      "Live music every evening (weekly lineup posted on the site)",
+      "Pickup orders by phone"
+    ],
+    "hours": "Evenings; closed Wednesday (per Restaurantji and the site snippet; exact hours not in indexed site text)",
+    "service_area": [
+      "Rockport, TX",
+      "Fulton / Aransas County, TX"
+    ],
+    "years_in_business": null,
+    "about": "Rockport steak and lobster restaurant with a live-music stage that books local performers most nights of the week, popular with locals and Gulf Coast visitors.",
+    "rating": 4.0,
+    "review_count": 353,
+    "rating_source": "Yelp (via MapQuest)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "Activity: a Yelp review dated December 2025 was seen (praised the steak and lobster, criticized service and appetizer portion). Restaurantji shows 4.1 from 279 ratings. A large review base with a site that doesn't show hours or a menu is a clear gap. Pitch: menu with prices, hours, a live-music calendar the owner can update, and an online pickup-order or call button. Confirm it is independent (no sign of a chain).",
+    "fit_score": 5
+  },
+  {
+    "id": "bakehouse-of-tarrytown",
+    "name": "The Bakehouse of Tarrytown",
+    "niche": "bakery",
+    "city": "Tarrytown",
+    "state": "NY",
+    "address": "Tarrytown Train Station, 2 Depot Plaza, Tarrytown, NY 10591",
+    "phone": "(914) 366-7420",
+    "email": "tarrytownbakehouse@gmail.com",
+    "email_source_url": "https://the-bakehouse-of-tarrytown.square.site/",
+    "current_site": "https://the-bakehouse-of-tarrytown.square.site/",
+    "other_profiles": [
+      "https://reviews.birdeye.com/bakehouse-of-tarrytown-177781314263885",
+      "https://www.mapquest.com/us/new-york/the-bakehouse-of-tarrytown-426997646",
+      "https://wanderlog.com/place/details/3180942/the-bakehouse-of-tarrytown",
+      "https://www.atly.com/location/TheBakehouseOfTarrytown"
+    ],
+    "site_problems": [
+      "Hosted on a free Square Online subdomain (the-bakehouse-of-tarrytown.square.site)",
+      "The site says it does not take online orders, so the Square site isn't used for ordering",
+      "Holiday hours are listed without a year, so it's unclear whether they're current",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Bakery: pastries, turnovers, tarts and cakes",
+      "Breakfast (reviewers single out the breakfast burritos)",
+      "Lunch",
+      "Coffee",
+      "Same-day orders by phone or in person for in-stock items"
+    ],
+    "hours": "Mon 6:30am-2pm; Tue-Fri 6am-6pm; Sat 7am-6pm; Sun 8am-3pm (kitchen closes earlier) per site",
+    "service_area": [
+      "Tarrytown, NY",
+      "Sleepy Hollow / Westchester commuters"
+    ],
+    "years_in_business": null,
+    "about": "Bakery and breakfast-lunch counter inside the Tarrytown train station, known for breakfast burritos, apple turnovers and fruit tarts, serving Hudson Line commuters and locals.",
+    "rating": 4.6,
+    "review_count": 233,
+    "rating_source": "Birdeye",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: 233 Birdeye reviews (4.6) and about 66 Yelp reviews (about 4.5), but I did not see a dated review within 12 months. Listings disagree on hours (one says Tue-Sat only). Instagram handle listed on the site: bakehouse.us. Pitch: a real menu with photos, catering/cake pre-orders, and one set of hours.",
+    "fit_score": 4
+  },
+  {
+    "id": "maias-bakery-park-ridge",
+    "name": "Maia's Bakery",
+    "niche": "bakery",
+    "city": "Park Ridge",
+    "state": "NJ",
+    "address": "25 Hawthorne Ave, Park Ridge, NJ 07656",
+    "phone": "(732) 533-1018",
+    "email": "maiasbakeryusa@gmail.com",
+    "email_source_url": "https://maias-bakery.square.site/",
+    "current_site": "https://maias-bakery.square.site/",
+    "other_profiles": [
+      "https://www.mapquest.com/us/new-jersey/maias-bakery-660329777",
+      "https://www.atly.com/location/Maia's-Bakery",
+      "https://www.restaurantji.com/nj/fair-lawn/bakery/"
+    ],
+    "site_problems": [
+      "Hosted on a free Square Online subdomain (maias-bakery.square.site)",
+      "Home page still carries a summer-vacation closure note and 'new hours starting July 17th', so the posted schedule may be stale",
+      "Ordering is 'call to reserve' only",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Croissants (plain, Nutella) and French-style pastries",
+      "Quiche (e.g., ham and Gruyere)",
+      "Breads and baked goods",
+      "Coffee",
+      "Call-ahead reservations for orders"
+    ],
+    "hours": "Mon-Tue closed; Wed-Sat 8am-4pm; Sun 9am-1pm (per site; Atly says closed Sun and Mon)",
+    "service_area": [
+      "Park Ridge, NJ",
+      "Pascack Valley / Bergen County, NJ"
+    ],
+    "years_in_business": null,
+    "about": "Small takeout bakery on Hawthorne Avenue in Park Ridge known for croissants that sell out early, plus quiche and other pastries. There is no seating.",
+    "rating": 4.7,
+    "review_count": 342,
+    "rating_source": "Restaurantji",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: Restaurantji shows 4.7 from 342 (another entry shows 4.8 from 139) and Yelp 5.0 from 8, with a reviewer saying they visit weekly, but no dated review within 12 months was seen. The phone has a 732 (central NJ) area code, which is unusual for Bergen County; confirm it. Pitch: current hours, a pre-order form for croissants and holiday items, and a photo menu.",
+    "fit_score": 4
+  },
+  {
+    "id": "yarmouth-auto-care",
+    "name": "Yarmouth Auto Care",
+    "niche": "auto",
+    "city": "Yarmouth",
+    "state": "ME",
+    "address": "253 US Route 1, Yarmouth, ME 04096",
+    "phone": "(207) 846-3316",
+    "email": "yarmouthautocare@gmail.com",
+    "email_source_url": "https://yarmouthautocare.godaddysites.com/",
+    "current_site": "https://yarmouthautocare.godaddysites.com/",
+    "other_profiles": [
+      "https://www.mapquest.com/us/maine/yarmouth-auto-care-269886976",
+      "https://reviews.birdeye.com/d/automotive/yarmouth-me",
+      "https://www.loc8nearme.com/maine/yarmouth/auto-repair/"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (yarmouthautocare.godaddysites.com)",
+      "Hours on the site (shown as 6am-8pm) don't match other listings, and MapQuest showed the shop as closed at capture",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "General auto repair",
+      "Preventative maintenance",
+      "Small jobs and quick turnaround (per reviews)"
+    ],
+    "hours": "Site snippet showed 'Open today 6:00am-8:00pm'; other listings differ",
+    "service_area": [
+      "Yarmouth, ME",
+      "North Yarmouth / Freeport / Cumberland area"
+    ],
+    "years_in_business": 15,
+    "about": "Family-owned repair shop on Route 1 in Yarmouth focused on preventative maintenance. Reviewers describe it as honest, fair and quick to fit cars in.",
+    "rating": 4.7,
+    "review_count": 45,
+    "rating_source": "Birdeye",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: newest dated review seen was a Yelp review from 6/21/2025 (about 17 months old); Yelp shows 4.0 from 5. Birdeye ranks it top-rated in Yarmouth automotive (4.7 from 45). Yellow Pages says 15 years in business. Pitch: correct hours, a services list, a review showcase and an appointment request form.",
+    "fit_score": 4
+  },
+  {
+    "id": "eazys-wrecker-services-manhattan",
+    "name": "Eazy's Wrecker Services",
+    "niche": "towing",
+    "city": "Manhattan",
+    "state": "KS",
+    "address": "Manhattan, KS (no street address published)",
+    "phone": "(785) 706-1111",
+    "email": "eazyswrecker@gmail.com",
+    "email_source_url": "https://eazyswreckerservices.godaddysites.com/",
+    "current_site": "https://eazyswreckerservices.godaddysites.com/",
+    "other_profiles": [
+      "https://towingservicehub.com/kansas/manhattan/mikes-wrecker-service-manhattan-kansas"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (eazyswreckerservices.godaddysites.com)",
+      "Two different contact emails on the site (a Gmail address and currie@eazyswrecker.com), which suggests the business owns a domain that isn't serving as its website",
+      "No street address published"
+    ],
+    "services": [
+      "24/7 towing (short and long distance)",
+      "Roadside assistance",
+      "Lockouts / unlock service",
+      "Repossessions",
+      "Tesla and electric-vehicle towing"
+    ],
+    "hours": "24/7",
+    "service_area": [
+      "Manhattan, KS",
+      "Wamego, KS",
+      "Junction City, KS",
+      "Topeka, KS",
+      "Salina, KS",
+      "Wichita area",
+      "Kansas City"
+    ],
+    "years_in_business": null,
+    "about": "Around-the-clock towing and roadside company based in Manhattan, Kansas, handling local and long-distance tows, lockouts and repossessions, with equipment for Teslas and other EVs.",
+    "rating": 5.0,
+    "review_count": 287,
+    "rating_source": "Third-party towing directory (towingservicehub.com); underlying platform not stated",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY AND RATING: a towing directory lists it at 5.0 from 287 reviews (likely Google), which suggests a busy, active operator, but I couldn't see dated reviews. The second email (currie@eazyswrecker.com) hints the owner's first name is Currie; not used as owner_name because the site doesn't say so. Check whether eazyswrecker.com loads anything. Pitch: put the 287-review reputation on its own domain with click-to-call and service-area pages.",
+    "fit_score": 4
+  },
+  {
+    "id": "john-mitchell-heating-cooling-paradise",
+    "name": "John Mitchell Heating & Cooling",
+    "niche": "hvac",
+    "city": "Paradise",
+    "state": "CA",
+    "address": "Paradise, CA (Butte County; street address not seen)",
+    "phone": null,
+    "email": "jmitchellheatcool@gmail.com",
+    "email_source_url": "https://johnmitchellheatingandcooling.godaddysites.com/",
+    "current_site": "https://johnmitchellheatingandcooling.godaddysites.com/",
+    "other_profiles": [
+      "https://www.bryant.com/en/us/dealers/ca/paradise/bry-9075093-loc",
+      "https://www.switchison.org/contractors/2008/john-mitchell-heating-cooling-inc",
+      "https://www.prelien.co/contractor/mitchell-john-heating-cooling-inc-730953"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (johnmitchellheatingandcooling.godaddysites.com)",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Heating and air-conditioning installation",
+      "HVAC repair and maintenance",
+      "Bryant equipment (authorized dealer)"
+    ],
+    "hours": null,
+    "service_area": [
+      "Paradise, CA",
+      "Butte County, CA (Chico, Magalia area)"
+    ],
+    "years_in_business": 29,
+    "about": "Long-established HVAC contractor in Paradise, California, licensed since 1997 (CSLB #730953) and listed as a Bryant dealer for installs, repairs and maintenance.",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: active Bryant dealer listing and a Switch Is On contractor listing, but no reviews or dates found. Phone not captured; get it from the site. years_in_business uses the 1997 license date. The company is named after John Mitchell but the indexed site text didn't name him as owner. Pitch: rebuild-era Paradise homeowners, heat-pump rebate page, Bryant badge.",
+    "fit_score": 3
+  },
+  {
+    "id": "dogs-world-grooming-yonkers",
+    "name": "Dogs World Grooming",
+    "niche": "dog grooming",
+    "city": "Yonkers",
+    "state": "NY",
+    "address": "77 Glen Rd, Yonkers, NY 10704",
+    "phone": "(914) 776-7913",
+    "email": "dogsworldgrooming@gmail.com",
+    "email_source_url": "https://dogsworldgrooming.wixsite.com/dogsworldgrooming-1",
+    "current_site": "https://dogsworldgrooming.wixsite.com/dogsworldgrooming-1",
+    "other_profiles": [
+      "https://threebestrated.com/pet-grooming-in-yonkers-ny",
+      "https://www.atly.com/location/Dog's-World-Grooming",
+      "https://www.dogdog.org/en/pet-groomer/dogs-world-yonkers",
+      "https://www.care.com/b/l/it-s-a-dog-s-world/yonkers-ny"
+    ],
+    "site_problems": [
+      "Hosted on a free Wix subdomain with a '-1' suffix slug (dogsworldgrooming.wixsite.com/dogsworldgrooming-1)",
+      "Booking page says online booking is unavailable; appointments by phone only",
+      "The name varies across listings ('Dogs World Grooming' vs 'It's A Dog's World')"
+    ],
+    "services": [
+      "Dog grooming (pricing by breed, size, coat and temperament)",
+      "Appointments by phone (suggests booking about a month ahead)"
+    ],
+    "hours": null,
+    "service_area": [
+      "Yonkers, NY",
+      "Southern Westchester / North Bronx"
+    ],
+    "years_in_business": 17,
+    "about": "Yonkers dog-grooming salon operating since 2009, run by a groomer certified at the New York School of Dog Grooming. Appointments fill weeks ahead and are booked by phone.",
+    "rating": null,
+    "review_count": 52,
+    "rating_source": "DogDog.org (52 ratings); Atly score 8.9",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: listed on Three Best Rated (since 2009) with 52 ratings on DogDog and an 8.9 Atly score, but no dated review seen. Pitch: simple online booking request, price guide by size and coat, before/after gallery. Confirm the 'It's A Dog's World' listing at the same address is the same business.",
+    "fit_score": 3
+  },
+  {
+    "id": "henrickson-auto-repair-duluth",
+    "name": "Henrickson Auto Repair",
+    "niche": "auto",
+    "city": "Duluth",
+    "state": "MN",
+    "address": "1432 E 2nd St, Duluth, MN 55811",
+    "phone": "(218) 606-1145",
+    "email": "henricksonautorepair@gmail.com",
+    "email_source_url": "https://henricksonautorepair.wixsite.com/henricksonautorepair",
+    "current_site": "https://henricksonautorepair.wixsite.com/henricksonautorepair",
+    "other_profiles": [
+      "https://reviews.birdeye.com/henrickson-auto-repair-166995123496434",
+      "https://prod.bbb.org/us/mn/duluth/category/auto-repair"
+    ],
+    "site_problems": [
+      "Hosted on a free Wix subdomain (henricksonautorepair.wixsite.com)",
+      "Contact email is a Gmail address",
+      "Birdeye profile is unclaimed and shows hours only for Wed-Fri, so listings are incomplete"
+    ],
+    "services": [
+      "Brake service",
+      "Diagnostics",
+      "Steering and suspension (e.g., rack-and-pinion replacement, per a review)",
+      "General auto repair"
+    ],
+    "hours": "Mon-Fri 7:30am-5pm; Saturday by appointment only (per site)",
+    "service_area": [
+      "Duluth, MN"
+    ],
+    "years_in_business": null,
+    "about": "Independent repair shop on East 2nd Street in Duluth handling brakes, diagnostics and general repairs. Reviewers mention fair prices and next-day turnaround.",
+    "rating": 4.5,
+    "review_count": 103,
+    "rating_source": "Birdeye",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "Activity: Birdeye showed a Google review posted about a month before capture praising price and next-day turnaround on a rack-and-pinion job. Birdeye profile is unclaimed. Pitch: own domain, services and pricing guidance, online appointment request, review showcase.",
+    "fit_score": 5
+  },
+  {
+    "id": "rauls-automotive-la-mesa",
+    "name": "Raul's Automotive",
+    "niche": "auto",
+    "city": "La Mesa",
+    "state": "CA",
+    "address": "7159 University Ave, La Mesa, CA",
+    "phone": "(619) 379-0428",
+    "email": "raulsautomotive.sd@gmail.com",
+    "email_source_url": "https://raulsautomotivesd.wixsite.com/home",
+    "current_site": "https://raulsautomotivesd.wixsite.com/home",
+    "other_profiles": [
+      "https://reviews.birdeye.com/rauls-automotive-166821602842679",
+      "https://www.mapquest.com/us/california/rauls-automotive-420701119",
+      "https://sandiegolineup.com/la-mesa/auto-repair/rauls-automotive",
+      "https://www.atly.com/location/Raul's-Automotive"
+    ],
+    "site_problems": [
+      "Hosted on a free Wix subdomain with a generic '/home' path",
+      "Contact email is a Gmail address",
+      "A separate 'Raul's Automotive Center' body-shop listing at the same address may split its online presence"
+    ],
+    "services": [
+      "Diagnostics",
+      "Brake checks and brake repair",
+      "Oil changes",
+      "A/C checks",
+      "Custom fabrication",
+      "Service in English, Spanish and Arabic (per directory)"
+    ],
+    "hours": null,
+    "service_area": [
+      "La Mesa, CA",
+      "San Diego east county"
+    ],
+    "years_in_business": null,
+    "about": "Full-service independent repair shop on University Avenue in La Mesa offering diagnostics, brakes, oil changes and custom fabrication, with multilingual service.",
+    "rating": 4.3,
+    "review_count": 74,
+    "rating_source": "Birdeye",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: Birdeye shows 4.3 from 74 (profile unclaimed) but no dated review within 12 months was seen. Pitch: bilingual/trilingual site, services list, and a quote request form.",
+    "fit_score": 3
+  },
+  {
+    "id": "valleys-barbershop-medford",
+    "name": "Valleys Barbershop",
+    "niche": "barber",
+    "city": "Medford",
+    "state": "OR",
+    "address": "522 S Central Ave, Medford, OR 97501 (per site; Birdeye and directories list 1803 W Main St, Medford)",
+    "phone": "(541) 973-2341",
+    "email": "fernyfade@gmail.com",
+    "email_source_url": "https://valleys-barbershop.square.site/",
+    "current_site": "https://valleys-barbershop.square.site/",
+    "other_profiles": [
+      "https://reviews.birdeye.com/valleys-barbershop-170230492652121",
+      "https://www.beautynailhairsalons.com/US/Medford/106641274065548/Valleys-Barbershop"
+    ],
+    "site_problems": [
+      "Hosted on a free Square Online subdomain (valleys-barbershop.square.site)",
+      "The address on the site (522 S Central Ave) differs from Birdeye and directories (1803 W Main St), so one of them is out of date",
+      "Contact email is a personal-style Gmail ('fernyfade') rather than a business address"
+    ],
+    "services": [
+      "Haircuts",
+      "Fades",
+      "Beard trims",
+      "Walk-ins and appointments (phone, text or online)"
+    ],
+    "hours": "Daily 8am-7pm (per site)",
+    "service_area": [
+      "Medford, OR",
+      "Rogue Valley, OR"
+    ],
+    "years_in_business": null,
+    "about": "Medford barbershop that takes walk-ins and appointments for haircuts, fades and beard trims, open seven days a week.",
+    "rating": 4.8,
+    "review_count": 333,
+    "rating_source": "Birdeye",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY AND ADDRESS: 333 Birdeye reviews (4.8, profile unclaimed) but no dated review was seen. The shop's social posts reference 'ValleysBarberShop.com' for booking; check whether that domain exists and where it points before pitching. If the shop moved, the stale address is the hook.",
+    "fit_score": 4
+  },
+  {
+    "id": "supreme-cuts-n-color-lancaster",
+    "name": "Supreme Cuts N Color",
+    "niche": "salon",
+    "city": "Lancaster",
+    "state": "CA",
+    "address": "2815 W Avenue L, Lancaster, CA 93536",
+    "phone": "(661) 494-8808",
+    "email": "supremecutsncolor@gmail.com",
+    "email_source_url": "https://supremecutsncolor.wixsite.com/supreme-cuts-n-color",
+    "current_site": "https://supremecutsncolor.wixsite.com/supreme-cuts-n-color",
+    "other_profiles": [
+      "https://reviews.birdeye.com/supreme-cuts-n-color-170214354994799",
+      "https://fresha.com/lp/en/bt/hair-salons/in/us-palmdale/lancaster"
+    ],
+    "site_problems": [
+      "Hosted on a free Wix subdomain (supremecutsncolor.wixsite.com)",
+      "Contact email is a Gmail address",
+      "Birdeye profile is unclaimed"
+    ],
+    "services": [
+      "Haircuts (women's, men's, children's)",
+      "Hair color and balayage",
+      "Blow-dries",
+      "Hair extensions"
+    ],
+    "hours": null,
+    "service_area": [
+      "Lancaster, CA",
+      "Antelope Valley (Palmdale)"
+    ],
+    "years_in_business": null,
+    "about": "Lancaster hair salon offering cuts for the whole family, color and balayage, blowouts and extensions. Reviewers praise a stylist named Miriam for handling last-minute and specific-look requests.",
+    "rating": 4.8,
+    "review_count": 70,
+    "rating_source": "Birdeye",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: Birdeye 4.8 from 70; newest review is mixed and one about six months older complains about a cut, but no absolute dates were visible. Also listed on Fresha (booking). Pitch: price menu, stylist bios, gallery and a 'Book on Fresha' button.",
+    "fit_score": 3
+  },
+  {
+    "id": "smokeys-bbq-willits",
+    "name": "Smokey's BBQ",
+    "niche": "restaurant",
+    "city": "Willits",
+    "state": "CA",
+    "address": "42 S Main St, Willits, CA 95490",
+    "phone": null,
+    "email": "findsmokeysbbq@gmail.com",
+    "email_source_url": "https://smokeysbbq.godaddysites.com/",
+    "current_site": "https://smokeysbbq.godaddysites.com/",
+    "other_profiles": [
+      "https://startpage.mapquest.com/us/california/smokeys-bbq-429716521"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (smokeysbbq.godaddysites.com)",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Barbecue: brisket, Cajun chicken and smoked meats by the pound"
+    ],
+    "hours": "Site showed 12pm-8pm for the day captured",
+    "service_area": [
+      "Willits, CA",
+      "Mendocino County, CA"
+    ],
+    "years_in_business": null,
+    "about": "Small barbecue spot on Main Street in Willits selling smoked brisket, Cajun chicken and other meats by the pound.",
+    "rating": null,
+    "review_count": 17,
+    "rating_source": "Yelp (via MapQuest)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY AND THAT IT IS OPEN: newest Yelp reviews seen were April 2025 (positive) and May 2025 (negative about dry brisket at about $32/lb), and MapQuest showed 'Closed' at capture, which may only reflect the time of day. Phone not captured. Lower priority.",
+    "fit_score": 2
+  },
+  {
+    "id": "hg-roof-repair-san-antonio",
+    "name": "HG Roof Repair",
+    "niche": "roofing",
+    "city": "San Antonio",
+    "state": "TX",
+    "address": "345 N San Gabriel Ave, San Antonio, TX 78237",
+    "phone": "(210) 396-0922",
+    "email": "hugoroofer8888@gmail.com",
+    "email_source_url": "https://hugoroofer8888.wixsite.com/hgroofrepair",
+    "current_site": "https://hugoroofer8888.wixsite.com/hgroofrepair",
+    "other_profiles": [
+      "https://reviews.birdeye.com/hg-roof-repair-168186783088424",
+      "https://lantern.llc/b/hg-roof-repair-san-antonio/book"
+    ],
+    "site_problems": [
+      "Hosted on a free Wix subdomain with a personal-handle slug (hugoroofer8888.wixsite.com)",
+      "Contact email is a numbered personal Gmail ('hugoroofer8888') rather than a business address",
+      "Site makes self-reported claims ('Google Guaranteed', 'number one Google result for roof repair') with no proof shown"
+    ],
+    "services": [
+      "Roof repair",
+      "Roof replacement",
+      "Roof maintenance",
+      "Free estimates"
+    ],
+    "hours": null,
+    "service_area": [
+      "San Antonio, TX"
+    ],
+    "years_in_business": null,
+    "about": "San Antonio residential roofing contractor focused on roof repairs, with replacements and maintenance as well, offering free estimates.",
+    "rating": 4.7,
+    "review_count": 124,
+    "rating_source": "Google (via Lantern)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "Activity: review count grew from 113 (Birdeye snapshot) to 124 (Google via Lantern), both 4.7. The email handle suggests the owner is named Hugo, but the business doesn't state an owner, so owner_name is null. Roofing is high-ticket; pitch a credible own-domain site with a project gallery, storm-damage page and estimate form. Good $399 candidate.",
+    "fit_score": 5
+  },
+  {
+    "id": "ray-loya-plumbing-downey",
+    "name": "Ray Loya Plumbing",
+    "niche": "plumbing",
+    "city": "Downey",
+    "state": "CA",
+    "address": "Downey, CA (no street address seen)",
+    "phone": "(424) 258-5376",
+    "email": "rayloyaplumbing@gmail.com",
+    "email_source_url": "https://rayloyaplumbing.godaddysites.com/",
+    "current_site": "https://rayloyaplumbing.godaddysites.com/",
+    "other_profiles": [
+      "https://reviews.birdeye.com/ray-loya-plumbing-169858950175943",
+      "https://reviews.birdeye.com/ray-loyas-plumbing-169858950175943"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (rayloyaplumbing.godaddysites.com)",
+      "Contact email is a Gmail address",
+      "Name appears two ways on Birdeye ('Ray Loya Plumbing' and 'Ray Loyas Plumbing') with different rating snapshots"
+    ],
+    "services": [
+      "Water heater repair",
+      "Drain cleaning",
+      "Leak repair",
+      "General residential plumbing"
+    ],
+    "hours": null,
+    "service_area": [
+      "Downey, CA",
+      "Southeast Los Angeles County"
+    ],
+    "years_in_business": null,
+    "about": "Owner-run plumbing service in Downey handling water heaters, drain cleaning and leak repairs. Reviewers repeatedly mention same-day response and reasonable pricing.",
+    "rating": 4.8,
+    "review_count": 73,
+    "rating_source": "Birdeye (one snapshot 4.9 from 58, another 4.8 from 73)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: review count rose from 58 to 73 between Birdeye snapshots, which suggests ongoing activity, but no dated review was visible. Reviews refer to 'the owner' showing up quickly; the business is named after Ray Loya but the site text seen didn't call him the owner. Pitch: own domain, emergency call button, review showcase, service-area pages.",
+    "fit_score": 4
+  },
+  {
+    "id": "sr-drain-services-bradenton",
+    "name": "S&R Drain Services",
+    "niche": "plumbing",
+    "city": "Bradenton",
+    "state": "FL",
+    "address": "Bradenton, FL (no street address published)",
+    "phone": "(941) 877-9788",
+    "email": "srdrainservices@gmail.com",
+    "email_source_url": "https://sandrdrainservices.godaddysites.com/",
+    "current_site": "https://sandrdrainservices.godaddysites.com/",
+    "other_profiles": [
+      "https://thumbtack.com/fl/bradenton/drain-cleaning/sr-drain-services/service/527025860896768000",
+      "https://www.thumbtack.com/fl/bradenton/drain-cleaning/sr-drain-services/service/564975507681255427"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (sandrdrainservices.godaddysites.com)",
+      "Contact email is a Gmail address",
+      "No street address or service-area list seen"
+    ],
+    "services": [
+      "Drain cleaning and snaking",
+      "Sewer line clearing",
+      "Drain repair",
+      "Toilet replacement"
+    ],
+    "hours": null,
+    "service_area": [
+      "Bradenton, FL",
+      "Manatee County, FL"
+    ],
+    "years_in_business": null,
+    "about": "Small owner-operated drain company in Bradenton doing drain cleaning, sewer line clearing and related repairs, with same-day service mentioned in reviews.",
+    "rating": 5.0,
+    "review_count": 7,
+    "rating_source": "Thumbtack",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: Thumbtack 5.0 from 7; most visible reviews are from 2024 and the owners reply to each. One-employee business per Thumbtack. Smaller ticket, likely the $199 tier.",
+    "fit_score": 3
+  },
+  {
+    "id": "jake-and-jims-quality-plumbing-pittsburgh",
+    "name": "Jake and Jim's Quality Plumbing",
+    "niche": "plumbing",
+    "city": "Pittsburgh (Mount Oliver)",
+    "state": "PA",
+    "address": "Mount Oliver / Pittsburgh, PA (no street address seen)",
+    "phone": "(412) 932-3497",
+    "email": "JakeandJimsqualityplumbing2011@gmail.com",
+    "email_source_url": "https://jakeandjimsqualityplumbing.godaddysites.com/",
+    "current_site": "https://jakeandjimsqualityplumbing.godaddysites.com/",
+    "other_profiles": [
+      "https://homeguide.com/pa/pittsburgh/drain-repair-services/jakeandjims-quality-plumbing-ZxrFV_1gb"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (jakeandjimsqualityplumbing.godaddysites.com)",
+      "Site title runs the name together ('JakeandJim'squalityplumbing')",
+      "Contact email is a long Gmail address with a year suffix"
+    ],
+    "services": [
+      "Water heater repair and installation",
+      "Drain repair",
+      "Pipe repair and installation",
+      "Plumbing inspections"
+    ],
+    "hours": null,
+    "service_area": [
+      "Pittsburgh, PA",
+      "Mount Oliver, PA"
+    ],
+    "years_in_business": null,
+    "about": "Pittsburgh-area plumbing outfit based around Mount Oliver doing water heaters, drains and pipe work. Its HomeGuide profile cites about 50 years of combined experience.",
+    "rating": null,
+    "review_count": 0,
+    "rating_source": "HomeGuide (no reviews yet)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: only a HomeGuide profile with no reviews was found; no activity dates. The email suffix '2011' may hint at a start year, unconfirmed. Lower priority unless the live site looks current.",
+    "fit_score": 2
+  },
+  {
+    "id": "tough-cookie-bakery-bastrop",
+    "name": "Tough Cookie Bakery, Cafe & Soda Fountain",
+    "niche": "bakery",
+    "city": "Bastrop",
+    "state": "TX",
+    "address": "1003 Main St, Bastrop, TX 78602",
+    "phone": "(512) 629-6936",
+    "email": "toughcookiebakery@gmail.com",
+    "email_source_url": "https://toughcookiebakery.square.site/",
+    "current_site": "https://toughcookiebakery.square.site/",
+    "other_profiles": [
+      "https://www.happycow.net/reviews/tough-cookie-bakery-bastrop-80319",
+      "https://www.bark.com/en/us/company/tough-cookie-bakery/44Xqm/",
+      "https://www.visitbastrop.com/listing/tough-cookie-bakery/167/",
+      "https://communityimpact.com/bastrop/dining/tough-cookie-bakery-offers-variety-of-vegan-vegetarian-food-at-new-main-street-spot/"
+    ],
+    "site_problems": [
+      "Hosted on a free Square Online subdomain (toughcookiebakery.square.site)",
+      "Contact email is a Gmail address",
+      "Older listings (HappyCow) still describe it as vegan-only, which reviewers say is outdated, so the menu positioning isn't clear online"
+    ],
+    "services": [
+      "Bakery: cinnamon rolls, cookies and pastries",
+      "Breakfast (biscuits and gravy)",
+      "Vegan and vegetarian options",
+      "Coffee and tea",
+      "Soda fountain",
+      "Kids' play area"
+    ],
+    "hours": "Weekdays 8am-6pm; Fri-Sun 8am-8pm (per site)",
+    "service_area": [
+      "Bastrop, TX"
+    ],
+    "years_in_business": null,
+    "about": "Main Street bakery, cafe and soda fountain in Bastrop with plenty of vegan and vegetarian options, breakfast plates and a kids' play area.",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: positive reviews on Bark and HappyCow and a Visit Bastrop listing, but no dated recent review or rating total was captured. Pitch: a clear menu that explains vegan vs. regular items, soda fountain page, and catering/cake orders.",
+    "fit_score": 3
+  },
+  {
+    "id": "around-the-world-bakery-waco",
+    "name": "Around The World Bakery",
+    "niche": "bakery",
+    "city": "Waco",
+    "state": "TX",
+    "address": "119 N 12th St, Waco, TX 76701",
+    "phone": null,
+    "email": "aroundtheworldwaco@gmail.com",
+    "email_source_url": "https://aroundtheworldwaco.square.site/",
+    "current_site": "https://aroundtheworldwaco.square.site/",
+    "other_profiles": [
+      "https://startpage.mapquest.com/us/texas/around-the-world-bakery-777457760",
+      "https://cremaapp.com/shop/03cd5676-387c-4571-827d-12049b4b2696",
+      "https://www.findmeglutenfree.com/biz/around-the-world/4734596939382784",
+      "https://baylorlariat.com/2025/02/06/tortes-and-travel-around-the-world-brings-international-desserts-coffee-to-waco/"
+    ],
+    "site_problems": [
+      "Hosted on a free Square Online subdomain (aroundtheworldwaco.square.site)",
+      "No phone number found in the indexed site text",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "International desserts inspired by different countries (e.g., flan, Dubai chocolate)",
+      "Coffee",
+      "Gluten-free, sugar-free and keto options",
+      "Delivery via DoorDash and Uber Eats"
+    ],
+    "hours": "Mon closed; Tue-Thu 9am-6pm; Fri-Sat 9am-9pm; Sun 11am-6pm (per site)",
+    "service_area": [
+      "Waco, TX"
+    ],
+    "years_in_business": null,
+    "about": "Waco dessert bakery and coffee shop whose menu travels the globe, with treats inspired by different countries plus gluten-free, sugar-free and keto options.",
+    "rating": 4.3,
+    "review_count": 142,
+    "rating_source": "Google (via Crema)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: Baylor Lariat covered it in February 2025; Google 4.3 from 142 via Crema; Yelp about 2.6. Mixed reviews on flavor. Pitch: a 'dessert passport' menu with photos and origin stories, phone number, and catering orders.",
+    "fit_score": 3
+  },
+  {
+    "id": "oh-so-sweet-bakery-carlyle",
+    "name": "Oh. So. Sweet. Bakery & Cafe",
+    "niche": "bakery",
+    "city": "Carlyle",
+    "state": "IL",
+    "address": "625 12th St, Carlyle, IL 62231",
+    "phone": "(618) 594-6048",
+    "email": "ohsosweetbakeryandcafe@gmail.com",
+    "email_source_url": "https://oh-so-sweet-llc.square.site/",
+    "current_site": "https://oh-so-sweet-llc.square.site/",
+    "other_profiles": [
+      "https://www.siue.edu/news/2023/02/PassionateandDrivenSBDCClientSweetenstheCarlyleCommunitywithNewBakeryCafé.shtml",
+      "https://news.yahoo.com/courtney-show-visits-clinton-county-110000649.html",
+      "https://www.downstateil.org/oh-so-sweet-bakery-and-cafe"
+    ],
+    "site_problems": [
+      "Hosted on a free Square Online subdomain (oh-so-sweet-llc.square.site), with 'llc' in the slug",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Bakery and cafe (breakfast and lunch)",
+      "Custom orders for events and personal occasions",
+      "Online ordering via Square"
+    ],
+    "hours": "Mon-Wed 6am-2pm; Thu-Fri 6am-5:30pm; Sat 7am-1pm; Sun closed (per site)",
+    "service_area": [
+      "Carlyle, IL",
+      "Clinton County, IL"
+    ],
+    "years_in_business": 4,
+    "about": "Small-town bakery and cafe in Carlyle, Illinois that opened with help from the SIUE Small Business Development Center and has drawn regional media attention, taking event and custom orders alongside daily breakfast and lunch.",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: SIUE news (Feb 2023) covered the opening and a Belleville News-Democrat/Yahoo 'Courtney Show' piece said business was booming, but no dated review within 12 months or rating total was captured. years_in_business assumes a 2022-2023 opening. The SIUE article likely names the owner; check before outreach. Pitch: custom-order request form, menu, and photo gallery.",
+    "fit_score": 3
+  },
+  {
+    "id": "jammed-up-bakery-union",
+    "name": "Jammed Up Bakery",
+    "niche": "bakery",
+    "city": "Union",
+    "state": "NJ",
+    "address": "1019 Stuyvesant Ave, Union, NJ 07083",
+    "phone": "(908) 258-0369",
+    "email": "jammedupbakery@gmail.com",
+    "email_source_url": "https://jammed-up-bakery.square.site/",
+    "current_site": "https://jammed-up-bakery.square.site/",
+    "other_profiles": [
+      "https://phoenix.aws.mapquest.com/us/new-jersey/jammed-up-bakery-369561402",
+      "https://www.restaurantji.com/nj/union/gluten-free/",
+      "https://www.bringfido.co.uk/restaurant/117714"
+    ],
+    "site_problems": [
+      "Hosted on a free Square Online subdomain (jammed-up-bakery.square.site)",
+      "No hours found in the indexed site text",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Cookies and cupcakes",
+      "Custom and birthday cakes, including vegan cakes",
+      "Focaccia",
+      "'Pupcakes' and dog-friendly treats"
+    ],
+    "hours": null,
+    "service_area": [
+      "Union, NJ",
+      "Union County, NJ"
+    ],
+    "years_in_business": null,
+    "about": "Mom-and-pop bakery on Stuyvesant Avenue in Union known for cookies, cupcakes and custom cakes (vegan included), with treats for dogs and dog-friendly outdoor tables.",
+    "rating": 4.5,
+    "review_count": 20,
+    "rating_source": "Yelp (via MapQuest)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "Activity: Yelp reviews dated September 2025 (vegan birthday cake) and August 2025 (cupcakes and new focaccia), about 14-15 months before today, so recency is borderline; MapQuest showed 'Closed' at capture, which may only reflect the time of day. Restaurantji 4.2 from 36. Pitch: hours, cake-order form, and a pet-treats section.",
+    "fit_score": 4
+  },
+  {
+    "id": "asian-fusion-lynchburg",
+    "name": "Asian Fusion",
+    "niche": "restaurant",
+    "city": "Lynchburg",
+    "state": "VA",
+    "address": "2820 Linkhorne Dr, Lynchburg, VA (some listings say 2822 Linkhorne Dr)",
+    "phone": null,
+    "email": "Zgasianfusion2023@gmail.com",
+    "email_source_url": "https://asianfusionlynchburg.godaddysites.com/",
+    "current_site": "https://asianfusionlynchburg.godaddysites.com/",
+    "other_profiles": [
+      "https://www.restaurantji.com/va/lynchburg/asian-fusion-lynchburg-",
+      "https://startpage.mapquest.com/us/virginia/asian-fusion-646216635",
+      "https://wanderlog.com/place/details/11827421/asian-fusion-lynchburg",
+      "https://usa.inquirer.net/140049/filipino-owned-restaurant-in-virginia-is-a-one-stop-restaurant-for-asian-food"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (asianfusionlynchburg.godaddysites.com)",
+      "Contact email is a Gmail address with a year suffix ('Zgasianfusion2023')",
+      "Street number differs across listings (2820 vs 2822 Linkhorne Dr)"
+    ],
+    "services": [
+      "Chinese, Japanese and Filipino dishes",
+      "Sushi",
+      "Hibachi entrees",
+      "Lumpia",
+      "Asian grocery shop on site"
+    ],
+    "hours": "10:30am-9pm (per site snippet)",
+    "service_area": [
+      "Lynchburg, VA"
+    ],
+    "years_in_business": null,
+    "about": "Small family-owned, Filipino-owned restaurant and Asian market on Linkhorne Drive in Lynchburg serving Chinese, Japanese and Filipino food, from sushi and hibachi to lumpia.",
+    "rating": 4.6,
+    "review_count": 150,
+    "rating_source": "Restaurantji",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: Restaurantji 4.6 from 150 ratings, with reviewers calling it the best in Lynchburg, but no dated review within 12 months was seen. The email's '2023' suffix suggests a 2023 opening (unconfirmed). Phone not captured; get it from the site. Pitch: full menu with photos, a section for the market, and online ordering or click-to-call.",
+    "fit_score": 4
+  },
+  {
+    "id": "affordable-automotive-repair-hampstead",
+    "name": "Affordable Automotive Repair",
+    "niche": "auto",
+    "city": "Hampstead",
+    "state": "NH",
+    "address": "34 Hazel Dr, Hampstead, NH 03841",
+    "phone": "(603) 327-7958",
+    "email": "asauto360@gmail.com",
+    "email_source_url": "https://affordableautomotiverepair.weebly.com/contact-us.html",
+    "current_site": "https://affordableautomotiverepair.weebly.com/",
+    "other_profiles": [
+      "https://startpage.mapquest.com/us/new-hampshire/affordable-automotive-repair-426832508",
+      "https://issuu.com/affordable-automotive-repair",
+      "https://speakerdeck.com/affordableautomotiverepair"
+    ],
+    "site_problems": [
+      "Hosted on a free Weebly subdomain (affordableautomotiverepair.weebly.com)",
+      "Contact email ('asauto360@gmail.com') doesn't match the business name",
+      "No hours found in the indexed site text"
+    ],
+    "services": [
+      "Routine maintenance",
+      "Wheel alignments",
+      "NH state inspections",
+      "General auto repair"
+    ],
+    "hours": null,
+    "service_area": [
+      "Hampstead, NH",
+      "Southern New Hampshire (Rockingham County)"
+    ],
+    "years_in_business": null,
+    "about": "Independent repair shop in Hampstead, New Hampshire doing maintenance, alignments and state inspections, recommended locally for availability and reasonable prices.",
+    "rating": 4.5,
+    "review_count": 9,
+    "rating_source": "Yelp (via MapQuest; snapshot text read '4.59 reviews', interpreted as 4.5 from 9)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: newest dated review seen was February 2025 (about 22 months old). The business has profiles on Issuu, Speaker Deck and Blurb, which suggests someone is doing online marketing, so a better site may land well. Pitch: hours, inspection-sticker page, services list and an appointment form.",
+    "fit_score": 3
+  },
+  {
+    "id": "tuason-family-automotive-ogden",
+    "name": "Tuason Family Automotive",
+    "niche": "auto",
+    "city": "Ogden",
+    "state": "UT",
+    "address": "1317 N 200 E, Ogden, UT 84404",
+    "phone": "(801) 941-3802",
+    "email": "tuasonauto@gmail.com",
+    "email_source_url": "https://tuason-family-automotive.square.site/",
+    "current_site": "https://tuason-family-automotive.square.site/",
+    "other_profiles": [],
+    "site_problems": [
+      "Hosted on a free Square Online subdomain (tuason-family-automotive.square.site)",
+      "Indexed page title is just the raw URL, so the site has no proper page title",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Transmission fluid service",
+      "Multi-point inspection",
+      "Exterior detailing",
+      "General auto maintenance"
+    ],
+    "hours": "Mon, Wed, Fri, Sat 9am-5pm; Tue, Thu, Sun closed (per site)",
+    "service_area": [
+      "Ogden, UT"
+    ],
+    "years_in_business": null,
+    "about": "Small family-named auto service shop in Ogden, Utah offering maintenance services such as transmission fluid service and inspections, plus exterior detailing, on a four-day weekly schedule.",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: no third-party listing or review was found in search. Confirm the shop is operating before outreach. Lower priority.",
+    "fit_score": 2
+  },
+  {
+    "id": "universal-fades-barbershop-port-st-lucie",
+    "name": "Universal Fades Barbershop",
+    "niche": "barber",
+    "city": "Port St. Lucie",
+    "state": "FL",
+    "address": "270 NW Peacock Blvd, Suite 111, Port St. Lucie, FL 34986 (a Fresha listing shows 6538 NW Selvitz Rd, Port St. Lucie, FL 34983)",
+    "phone": null,
+    "email": "universalfadesbarbershop@gmail.com",
+    "email_source_url": "https://universal-fades-barbershop.square.site/",
+    "current_site": "https://universal-fades-barbershop.square.site/",
+    "other_profiles": [
+      "https://www.fresha.com/lp/en/bt/barbershops/in/us-port-st.-lucie/saint-lucie-west",
+      "https://www.fresha.com/lp/en/bt/barbershops/in/us-port-st.-lucie"
+    ],
+    "site_problems": [
+      "Hosted on a free Square Online/Appointments subdomain (universal-fades-barbershop.square.site)",
+      "Two different addresses across listings (Peacock Blvd vs Selvitz Rd), so one is likely out of date",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Men's haircuts",
+      "Fades",
+      "Online appointments via Square"
+    ],
+    "hours": null,
+    "service_area": [
+      "Port St. Lucie, FL",
+      "St. Lucie West, FL"
+    ],
+    "years_in_business": null,
+    "about": "Port St. Lucie barbershop in the St. Lucie West area specializing in men's cuts and fades, with appointments booked online.",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY AND ADDRESS: listed on Fresha (two addresses) but no ratings or dated reviews were found. If the shop moved, 'your listings show two addresses' is the hook. Phone not captured.",
+    "fit_score": 3
+  },
+  {
+    "id": "sy-roofing-paving-columbus",
+    "name": "S&Y Roofing & Paving",
+    "niche": "roofing",
+    "city": "Columbus",
+    "state": "OH",
+    "address": "Columbus / Dublin, OH area (no street address seen)",
+    "phone": null,
+    "email": "syroofing.paving@gmail.com",
+    "email_source_url": "https://syroofingpaving.wixsite.com/syroofingandpaving",
+    "current_site": "https://syroofingpaving.wixsite.com/syroofingandpaving",
+    "other_profiles": [
+      "https://homeguide.com/oh/dublin/roof-repair/s-y-roofing---paving-ahQ_KCwUD"
+    ],
+    "site_problems": [
+      "Hosted on a free Wix subdomain (syroofingpaving.wixsite.com)",
+      "Contact email is a Gmail address",
+      "No street address or reviews found anywhere online"
+    ],
+    "services": [
+      "Roofing (repair and replacement)",
+      "Paving",
+      "Free estimates"
+    ],
+    "hours": null,
+    "service_area": [
+      "Columbus, OH",
+      "Dublin, OH"
+    ],
+    "years_in_business": 31,
+    "about": "Family-owned roofing and paving contractor in the Columbus, Ohio area, founded in 1995, whose licensed crews provide free estimates.",
+    "rating": null,
+    "review_count": 0,
+    "rating_source": "HomeGuide (no reviews yet)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: HomeGuide lists it as family-owned since 1995 (31 years) with no reviews; no activity dates found. Phone not captured. Pitch: 30-year heritage, project gallery and estimate form. High-ticket niche, so worth a live check.",
+    "fit_score": 3
+  },
+  {
+    "id": "rocky-road-contracting-belle-vernon",
+    "name": "Rocky Road Contracting",
+    "niche": "general contractor",
+    "city": "Belle Vernon",
+    "state": "PA",
+    "address": "129 State St, Belle Vernon, PA (per BBB listing)",
+    "phone": null,
+    "email": "rockyroadcontractingllc@gmail.com",
+    "email_source_url": "https://rrc133.wixsite.com/rockyroadcontracting",
+    "current_site": "https://rrc133.wixsite.com/rockyroadcontracting",
+    "other_profiles": [
+      "https://terminus.prod.bbb.org/us/pa/belle-vernon/category/construction-services"
+    ],
+    "site_problems": [
+      "Hosted on a free Wix subdomain with a cryptic slug (rrc133.wixsite.com)",
+      "Contact email is a Gmail address",
+      "No ratings or reviews found online"
+    ],
+    "services": [
+      "General contracting (specific trades not captured)",
+      "Free estimates"
+    ],
+    "hours": null,
+    "service_area": [
+      "Belle Vernon, PA",
+      "Fayette County, PA and surrounding areas"
+    ],
+    "years_in_business": null,
+    "about": "General contractor based in Belle Vernon, Pennsylvania serving Fayette County and nearby areas, offering free estimates.",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: a BBB listing (Rocky Road Contracting LLC, 129 State St) confirms the business exists, but no ratings or dated activity were found. Phone not captured. Lower priority.",
+    "fit_score": 2
+  },
+  {
+    "id": "clints-auto-repair-plantation",
+    "name": "Clint's Auto Repair",
+    "niche": "auto",
+    "city": "Plantation",
+    "state": "FL",
+    "address": "1391 NW 65th Ave, Plantation, FL 33313 (Yelp/MapQuest; Carfax lists Clint's Auto Repair LLC at 7100 NW 11th Pl, Plantation; the site snippet placed it in Davie)",
+    "phone": "(954) 588-7140",
+    "email": "clintsautorepairfl@gmail.com",
+    "email_source_url": "https://clintsautorepair.godaddysites.com/",
+    "current_site": "https://clintsautorepair.godaddysites.com/",
+    "other_profiles": [
+      "https://www.yelp.com/biz/clints-auto-repair-plantation",
+      "https://www.mapquest.com/us/florida/clints-auto-repair-387924378"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (clintsautorepair.godaddysites.com)",
+      "Location is inconsistent: the site points to Davie, Yelp/MapQuest to 1391 NW 65th Ave, Carfax to 7100 NW 11th Pl",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Tune-ups",
+      "General repairs and maintenance",
+      "Oil changes",
+      "Engine service and repair",
+      "Custom and performance work"
+    ],
+    "hours": "Mon-Fri 9am-3pm; Sat 10am-5pm; Sun by appointment only (per site)",
+    "service_area": [
+      "Plantation, FL",
+      "Davie / Fort Lauderdale, FL"
+    ],
+    "years_in_business": null,
+    "about": "Small independent shop in the Plantation-Davie area of Broward County doing tune-ups, maintenance, engine work and custom/performance jobs. Its one public review praises the mechanic's honesty and knowledge.",
+    "rating": 5.0,
+    "review_count": 1,
+    "rating_source": "Yelp",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: the Yelp page was marked 'Updated February 2026' but has only 1 review; no dated recent review seen. Same phone on site and Yelp, so it's the same business. The location mismatch is a good hook. Likely the $199 tier.",
+    "fit_score": 3
+  },
+  {
+    "id": "gmz-mechanic-garage-alice",
+    "name": "GMZ Mechanic Garage, LLC",
+    "niche": "auto",
+    "city": "Alice",
+    "state": "TX",
+    "address": "912 Ida St, Alice, TX 78332",
+    "phone": "(361) 227-5846",
+    "email": "gmzmechanicgaragellc@gmail.com",
+    "email_source_url": "https://gmzmechanicgaragellc.godaddysites.com/",
+    "current_site": "https://gmzmechanicgaragellc.godaddysites.com/",
+    "other_profiles": [
+      "https://reviews.birdeye.com/gmz-mechanic-garage-llc-171326029328050",
+      "https://www.mapquest.com/us/texas/gmz-mechanic-garage-657562857"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (gmzmechanicgaragellc.godaddysites.com)",
+      "Contact email is a Gmail address",
+      "Site hours (weekdays until 10pm, Saturday until 8pm) are unusually long; worth confirming they're current"
+    ],
+    "services": [
+      "Oil changes",
+      "Brake inspections and repair",
+      "Engine diagnostics",
+      "General auto repair",
+      "Auto body work (per Yelp)"
+    ],
+    "hours": "Mon-Fri 8:30am-10pm; Sat 8:30am-8pm; Sun by appointment (per site)",
+    "service_area": [
+      "Alice, TX",
+      "Jim Wells County / Corpus Christi area"
+    ],
+    "years_in_business": null,
+    "about": "Independent mechanic shop in Alice, Texas, west of Corpus Christi, offering oil changes, brakes, engine diagnostics and some body work, with long evening hours.",
+    "rating": 4.6,
+    "review_count": 23,
+    "rating_source": "Birdeye",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: Birdeye 4.6 from 23 and Yelp 5.0 from 1 (body work), but no dated review was seen. Pitch: services and hours, a review section, and a Spanish/English toggle for the local market.",
+    "fit_score": 3
+  },
+  {
+    "id": "we-paint-it-better-marietta",
+    "name": "We Paint It Better, LLC",
+    "niche": "painting",
+    "city": "Marietta",
+    "state": "GA",
+    "address": "Marietta, GA 30064 (Yelp); MapQuest lists an Atlanta 30339 apartment address",
+    "phone": "(404) 274-8433",
+    "email": "wepaintitbetter@gmail.com",
+    "email_source_url": "https://wepaintitbetter.wixsite.com/wepaintitbetter",
+    "current_site": "https://wepaintitbetter.wixsite.com/wepaintitbetter",
+    "other_profiles": [
+      "https://www.yelp.com/biz/we-paint-it-better-marietta-3",
+      "https://www.mapquest.com/us/georgia/we-paint-it-better-495735480",
+      "https://www.mapquest.com/us/georgia/we-paint-it-better-llc-547839147"
+    ],
+    "site_problems": [
+      "Hosted on a free Wix subdomain (wepaintitbetter.wixsite.com)",
+      "Location differs across listings (Marietta vs an Atlanta apartment address)",
+      "Contact email is a Gmail address"
+    ],
+    "services": [
+      "Interior painting",
+      "Exterior painting",
+      "Tile and flooring",
+      "Bathroom remodeling",
+      "Free estimates"
+    ],
+    "hours": null,
+    "service_area": [
+      "Marietta, GA",
+      "Metro Atlanta counties"
+    ],
+    "years_in_business": 5,
+    "about": "Locally owned painting company in the Marietta/metro Atlanta area doing interior and exterior painting plus tile, flooring and bathroom remodels. It says it is licensed, bonded and insured in Georgia.",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "Activity: the Yelp listing was 'Updated October 2026' with 47 photos, so the owner is actively posting work. Yelp's directory says locally owned, 5 years in business. Rating and review count not captured. Pitch: before/after gallery built from those photos, service-area pages, and a quote form.",
+    "fit_score": 4
+  },
+  {
+    "id": "tow-bros-towing-chehalis",
+    "name": "Tow Bros Towing and Recovery, LLC",
+    "niche": "towing",
+    "city": "Chehalis",
+    "state": "WA",
+    "address": "224 S Market Blvd, Chehalis, WA 98532",
+    "phone": "(360) 388-7866",
+    "email": "Towbros.towing2@gmail.com",
+    "email_source_url": "https://towbrostowingandrecoveryllc.godaddysites.com/",
+    "current_site": "https://towbrostowingandrecoveryllc.godaddysites.com/",
+    "other_profiles": [
+      "https://www.mapquest.com/us/washington/tow-bros-towing-and-recovery-664538539"
+    ],
+    "site_problems": [
+      "Hosted on a free GoDaddy subdomain (towbrostowingandrecoveryllc.godaddysites.com)",
+      "Contact email is a numbered Gmail address ('towing2')",
+      "Yelp has several pages for the business with different ratings (5.0 from 1, 4.0 from 4, 3.0 from 2), which splits its reviews"
+    ],
+    "services": [
+      "24/7 towing",
+      "Emergency roadside assistance (flat tires, etc.)",
+      "Recovery",
+      "GPS-dispatched nearest driver"
+    ],
+    "hours": "24/7",
+    "service_area": [
+      "Chehalis, WA",
+      "Centralia, WA",
+      "Lewis County, WA"
+    ],
+    "years_in_business": null,
+    "about": "Lewis County towing and recovery company based in Chehalis, serving Centralia and the I-5 corridor around the clock and using GPS to send the closest driver.",
+    "rating": 4.0,
+    "review_count": 4,
+    "rating_source": "Yelp (one of several pages)",
+    "owner_name": null,
+    "brand_colors": null,
+    "notes": "VERIFY RECENCY: small Yelp sample (a review praises driver Chavez for a freeway flat-tire rescue) and one listing shows a 10-minute response time, but no dated review was seen. Pitch: click-to-call, service area map, and one consolidated review presence.",
+    "fit_score": 3
+  }
+]
