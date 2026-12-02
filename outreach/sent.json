@@ -168,6 +168,70 @@
   "gmail_id": "1a236f10df1b66fe",
   "sent_at": "2026-12-02T13:28Z",
   "replied": false,
+  "followed_up": false,
+  "auto_reply": "Autoresponder: prefers phone calls, 'not very good with email'"
+ },
+ {
+  "id": "groove-steak-lobster-rockport",
+  "to": "rockportthegroove@gmail.com",
+  "subject": "A new website for The Groove (preview inside)",
+  "gmail_id": "1a23727412325297",
+  "sent_at": "2026-12-02T14:27Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "henrickson-auto-repair-duluth",
+  "to": "henricksonautorepair@gmail.com",
+  "subject": "A new website for Henrickson Auto Repair (preview inside)",
+  "gmail_id": "1a23727423e0ea22",
+  "sent_at": "2026-12-02T14:27Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "hg-roof-repair-san-antonio",
+  "to": "hugoroofer8888@gmail.com",
+  "subject": "A new website for HG Roof Repair (preview inside)",
+  "gmail_id": "1a2372743d7b6ebc",
+  "sent_at": "2026-12-02T14:27Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "prestige-plumbing-carriere",
+  "to": "prestigeplumbing3@gmail.com",
+  "subject": "A new website for Prestige Plumbing (preview inside)",
+  "gmail_id": "1a237274558aa674",
+  "sent_at": "2026-12-02T14:27Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "mr-ds-plumbing-rockwall",
+  "to": "mrdplumbingservices@gmail.com",
+  "subject": "A new website for Mr. D's Plumbing & Contracting Services (preview inside)",
+  "gmail_id": "1a2372746126488e",
+  "sent_at": "2026-12-02T14:27Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "mastermind-electric-oshkosh",
+  "to": "mastermindelectric@yahoo.com",
+  "subject": "A new website for Mastermind Electric LLC (preview inside)",
+  "gmail_id": "1a2372748a55a575",
+  "sent_at": "2026-12-02T14:27Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "mcinnis-12-bone-bbq-gulfport",
+  "to": "mcinnis12bonebbq@gmail.com",
+  "subject": "A new website for McInnis 12 Bone BBQ (preview inside)",
+  "gmail_id": "1a237274b1175c5c",
+  "sent_at": "2026-12-02T14:27Z",
+  "replied": false,
   "followed_up": false
  }
 ]
