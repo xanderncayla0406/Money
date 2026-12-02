@@ -110,11 +110,11 @@
   },
   {
     "id": "choice-roofing-bath",
-    "name": "Choice Roofing",
+    "name": "Choice Roofing and Siding",
     "niche": "roofing",
     "city": "Bath",
     "state": "PA",
-    "address": "2786 Kuter Rd, Bath, PA 18014",
+    "address": "Kuter Rd, Bath, PA 18014",
     "phone": "(484) 408-9687",
     "email": "choiceroofingpa@gmail.com",
     "email_source_url": "https://choiceroofing.wixsite.com/website",
@@ -125,26 +125,24 @@
       "https://www.mapquest.com/us/pennsylvania/choice-roofing-486333099"
     ],
     "site_problems": [
-      "Hosted on a free Wix subdomain that still uses Wix's default '/website' path",
-      "Contact email is a Gmail address, not a domain email",
-      "The name varies: 'Choice Roofing and Siding' on the site, 'Choice Roofing' on Birdeye, Yelp and MapQuest"
+      "Free-plan Wix ad banner on every page: 'This website was built on Wix. Create yours today.'",
+      "Lives at choiceroofing.wixsite.com/website instead of its own domain",
+      "Footer reads '©2017 by Choice Roofing and Siding. Proudly created with Wix.com'",
+      "No business hours anywhere on the site; the address shows the road only (Kuter Rd), no street number",
+      "Leftover template text: a menu item called 'New Page', portfolio captions like 'Municipal Building', and an FAQ page whose browser title reads 'Josh Butler Roofing and Siding'"
     ],
     "services": [
-      "Roof installation and replacement",
-      "Roof inspection and repair",
-      "Storm damage repair",
-      "Gutter work",
-      "Skylight work",
-      "Siding installation and repair",
-      "Free estimates"
+      "Complete re-roofing",
+      "Roof repairs",
+      "Shingle repair",
+      "Asphalt, metal and slate roofs",
+      "Vinyl siding",
+      "Gutter declogging"
     ],
     "hours": null,
-    "service_area": [
-      "Bath, PA",
-      "Surrounding area (radius not published)"
-    ],
-    "years_in_business": 20,
-    "about": "Roofing and siding contractor based in Bath, Pennsylvania since 2006. It handles new roofs, repairs, inspections, storm damage, gutters and skylights, with free estimates.",
+    "service_area": [],
+    "years_in_business": 2006,
+    "about": "Choice Roofing and Siding has been a roofing contractor in Northeastern Pennsylvania since 2006, built on three principles: quality, pricing and service. The crew mainly does full replacements and repairs on asphalt, metal and slate roofs, plus vinyl siding.\n\nAll major credit cards are accepted and financing is available. Get in touch for a free estimate.",
     "rating": 4.9,
     "review_count": 57,
     "rating_source": "Birdeye",
@@ -153,11 +151,26 @@
     "notes": "Activity: the Birdeye review count rose from 55 to 57 across snapshots. Reviewers say the final price matched the quote and mention GAF materials. The Yelp listing is claimed, so the owner does manage listings. Roofing is high-ticket, so a credible site with a project gallery and an estimate form has clear payback. Good $399 candidate.",
     "fit_score": 5,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2017"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Name 'Choice Roofing and Siding' (footer, contact section) and logo 'CHOICE ROOFING': https://choiceroofing.wixsite.com/website",
+        "Phone 484-408-9687 and email choiceroofingpa@gmail.com: homepage contact section and footer",
+        "Address shown as 'Kuter Rd, Bath, PA 18014' only; the street number 2786 in the old record is NOT on the site, so it was removed",
+        "Since 2006, quality/pricing/service principles, 'Northeast PA area', free estimate, credit cards and financing: homepage",
+        "Services: 'Gutter Declogging', 'Complete Re-Roofing', 'Shingle Repair' (homepage); 'full replacements or repairs on asphalt, metal and slate roofs as well as vinyl siding' (https://choiceroofing.wixsite.com/website/faq). Skylight and storm work appear only in meta keywords, so they were dropped",
+        "No hours published anywhere on the site",
+        "Wix ad banner text and '©2017 ... Proudly created with Wix.com' footer: every page",
+        "Owner not named: 'Josh Butler' appears only in the FAQ page title/question and looks like template text, so it is not used",
+        "Rating 4.9/57 is from Birdeye (research notes), not visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "prestige-plumbing-carriere",
@@ -178,40 +191,55 @@
       "https://www.bbb.org/us/ms/carriere/profile/plumber/prestige-plumbing-0523-235863890"
     ],
     "site_problems": [
-      "Hosted on a free Wix subdomain with a numbered slug (prestigeplumbing3.wixsite.com)",
-      "Contact email is a Gmail address with a number suffix",
-      "The site's 24/7 claim conflicts with its Angi profile, which says it offers no emergency service",
-      "Angi lists a different address (55 Tin Hill Dr) from the site (41 Stegall Rd)"
+      "The 'Get In Touch' button at the top dials 601-540-6452, while the number shown everywhere else on the page is 601-590-6382",
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Lives at prestigeplumbing3.wixsite.com instead of its own domain",
+      "Footer reads '©2019 by Prestige Plumbing. Proudly created with Wix.com'",
+      "Testimonials section shows what look like template placeholder names"
     ],
     "services": [
       "Residential and commercial plumbing",
-      "Sewer line repair",
       "Water heater repair and installation",
-      "Gas line work",
+      "Sewer line installs and repairs",
+      "Field line installs and repairs",
+      "Gas lines and gas tests",
+      "Water lines",
       "Drain cleaning",
-      "Leak detection",
-      "24/7 emergency service (site claim)"
+      "Video inspections",
+      "Tunneling",
+      "Well and pump repairs",
+      "Leak detection"
     ],
-    "hours": "Advertises 24/7, 365 days a year (site)",
-    "service_area": [
-      "Carriere, MS",
-      "Pearl River County, MS"
-    ],
+    "hours": null,
+    "service_area": [],
     "years_in_business": null,
-    "about": "Local plumbing contractor in Carriere, Mississippi doing residential and commercial work, including sewer, gas line, water heater and drain jobs. It advertises round-the-clock availability.",
-    "rating": 4.3,
-    "review_count": 149,
-    "rating_source": "Birdeye",
+    "about": "Prestige Plumbing handles residential and commercial plumbing out of Carriere, Mississippi, from water heaters, gas lines and sewer and field lines to well and pump repairs. In the company's words, it's at your service 24/7, 365 days a year: rain or shine, the job gets done on time.",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: a large Birdeye review base, and the search summary described its recent comments as positive. Yelp was updated July 2026 with 21 photos. Ratings are mixed by platform: Yelp 2.3 from 6, Angi 5.0 from 6. The main complaint is a roughly $700 leak-detection charge with no phone quote. BBB: not accredited, no rating. Pitch: a clear 'how our pricing works' section that answers that complaint, an emergency call button, and the same details across all listings.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2019"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Phone (601) 590-6382, email prestigeplumbing3@gmail.com, 41 Stegall Rd, Carriere MS 39426: https://prestigeplumbing3.wixsite.com/prestigeplumbing (contact section and footer)",
+        "Header 'Get In Touch' button links to tel:601-540-6452 (checked in the page HTML); 'CALL TODAY 601-590-6382' link and footer use 601-590-6382",
+        "Services list ('What We Provide'): same page",
+        "'always at your service 24/7-365': same page (site's own claim)",
+        "No hours, no service-area towns, no owner name on the site",
+        "Wix ad banner and '©2019' footer: same page",
+        "Rating set to null: the research notes show conflicting ratings by platform (Birdeye 4.3, Yelp 2.3, Angi 5.0), none visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "smith-carver-plumbing-frederick",
@@ -219,7 +247,7 @@
     "niche": "plumbing",
     "city": "Frederick",
     "state": "CO",
-    "address": "PO Box 872, Frederick, CO 80530 (mailing address; no street address published)",
+    "address": null,
     "phone": "(720) 600-8275",
     "email": "Sandcplumbingheatingdrain@gmail.com",
     "email_source_url": "https://sandcplumbing.godaddysites.com/",
@@ -230,30 +258,45 @@
       "https://www.mapquest.com/us/colorado/smith-carver-plumbing-heating-drain-542925645"
     ],
     "site_problems": [
-      "Hosted on a free GoDaddy subdomain (sandcplumbing.godaddysites.com)",
-      "The site brands itself 'S & C Plumbing', which doesn't match the legal, BBB and Yelp name 'Smith & Carver', so name searches don't lead to the site",
-      "Contact email is a long Gmail address",
-      "Only a PO box is published, no street address"
+      "Lives at sandcplumbing.godaddysites.com, with a 'Powered by GoDaddy' footer, instead of its own domain",
+      "The name changes on the same site: 'Smith & Carver Plumbing' in the page text, 'S & C Plumbing' in the browser tab and footer",
+      "No street address, only 'Frederick, Colorado'"
     ],
     "services": [
-      "Boiler installation and repair",
-      "Sewer line repair and camera inspection",
-      "Drain cleaning (sinks, toilets, floor drains, main lines)",
-      "Water heater repair and installation",
-      "Pipe and faucet repair",
+      "Main line repairs",
+      "Boiler installation and service",
+      "Drain cleaning",
+      "Hydro-jetting",
+      "Camera inspections",
+      "Sewer line repair",
+      "Leak detection and repair",
+      "Water heater maintenance and replacement",
       "Gas line installation",
-      "24-hour emergency service"
+      "Emergency gas line service",
+      "Plumbing inspections and maintenance",
+      "Commercial plumbing"
     ],
-    "hours": "24-hour emergency service advertised (MapQuest/Yelp description)",
+    "hours": "Mon-Sun 8:00 AM-5:00 PM",
     "service_area": [
-      "Frederick, CO",
-      "Berthoud, CO",
-      "Loveland, CO",
-      "Greeley, CO",
-      "Larimer, Weld, Adams and Jefferson counties"
+      "Frederick",
+      "Firestone",
+      "Dacono",
+      "Longmont",
+      "Erie",
+      "Boulder",
+      "Broomfield",
+      "Berthoud",
+      "Loveland",
+      "Greeley",
+      "Brighton",
+      "Thornton",
+      "Westminster",
+      "Northglenn",
+      "Lafayette",
+      "Louisville"
     ],
-    "years_in_business": 3,
-    "about": "Young plumbing, heating and drain company in Frederick, Colorado with a boiler specialty, serving homes and businesses across the northern Front Range.",
+    "years_in_business": null,
+    "about": "Smith & Carver handles plumbing, heating and drain work for homes and businesses across Adams, Jefferson, Boulder, Broomfield, Larimer and Weld counties, with a specialty in boiler installation and repair. The team stays in touch with you until the job is done, and offers 24/7 emergency plumbing service.\n\nCall for a free quote on drain cleaning, camera inspections or anything else.",
     "rating": 4.3,
     "review_count": 11,
     "rating_source": "Yelp",
@@ -262,19 +305,33 @@
     "notes": "Activity: the Yelp review count rose from 8 to 11 across snapshots, and the BBB shows a recent positive review. BBB Accredited since August 2023 with an A rating, so the owners already pay for credibility, yet the site sits on a free subdomain under a different brand name. Founding date varies: MapQuest says 2021, BBB says about 3 years. Pitch: one consistent brand name, county service-area pages, and a boiler-focused landing page.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2016/2026"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Name 'Smith & Carver Plumbing', phone 720-600-8275, email Sandcplumbingheatingdrain@gmail.com, 'Frederick, Colorado': https://sandcplumbing.godaddysites.com/ contact block",
+        "'S & C Plumbing' in the page title and '© 2026 S & C Plumbing' footer; 'Powered by' GoDaddy link: every page",
+        "Hours 8:00 am-5:00 pm every day: the site's own hours widget and its openingHoursSpecification (Mon-Sun 08:00-17:00)",
+        "Services: homepage list plus https://sandcplumbing.godaddysites.com/our-services",
+        "24/7 emergency service, free estimate, boiler specialists: https://sandcplumbing.godaddysites.com/faq",
+        "Service areas (towns and counties): https://sandcplumbing.godaddysites.com/locations",
+        "PO Box 872 from the old record is NOT on the site, so address set to null; years_in_business removed (not on the site)",
+        "Rating 4.3/11 from Yelp (research notes), not visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "mr-ds-plumbing-rockwall",
     "name": "Mr. D's Plumbing & Contracting Services",
     "niche": "plumbing",
-    "city": "Rockwall",
+    "city": "Dallas-Fort Worth",
     "state": "TX",
-    "address": "Rockwall, TX 75087 (no street address published; service-area business)",
+    "address": null,
     "phone": "(469) 714-8182",
     "email": "mrdplumbingservices@gmail.com",
     "email_source_url": "https://mrdplumbingservice.wixsite.com/mr--d-plumbing-servi",
@@ -285,26 +342,25 @@
       "https://www.mapquest.com/us/texas/mr-ds-plumbing-and-contracting-services-663252484"
     ],
     "site_problems": [
-      "Footer copyright still reads (c)2022",
-      "Hosted on a free Wix subdomain with a truncated slug ('/mr--d-plumbing-servi')",
-      "No street address or hours found in the indexed site text",
-      "The name varies across listings ('Contracting Services' vs 'Contract Services')"
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Lives at mrdplumbingservice.wixsite.com/mr--d-plumbing-servi; inner pages show 'Mr D Plumbing Servi' in the browser tab",
+      "Footer still reads '©2022 by Mr. D's Plumbing & Contracting Services. Proudly created with Wix.com'",
+      "No hours and no city named anywhere on the site (only 'the Dallas-Fort Worth area')"
     ],
     "services": [
       "Sewer line repair and replacement",
-      "Drain repair and drain cleaning",
-      "Gas line repair",
-      "Water leak repair",
+      "Sewer camera inspections",
+      "Gas line installation and repair",
+      "Pipeline installation and repair",
+      "Drain cleaning and clogs",
+      "Water leaks",
       "Water heater repair and replacement",
-      "Kitchen and bath fixture installation"
+      "Fixture installation"
     ],
     "hours": null,
-    "service_area": [
-      "Rockwall, TX",
-      "Dallas-Fort Worth area"
-    ],
-    "years_in_business": 8,
-    "about": "Rockwall-based plumber serving the Dallas-Fort Worth area, mainly sewer and drain work plus water heaters, gas lines and fixture installs. It advertises licensed, insured technicians and free estimates.",
+    "service_area": [],
+    "years_in_business": null,
+    "about": "Mr. D's Plumbing & Contracting Services has served the Dallas-Fort Worth area for over seven years. The team specializes in sewer and gas line repairs, and also handles drain cleaning, water heaters, water leaks and kitchen and bath fixtures.\n\nThe focus is on real solutions instead of temporary fixes for damaged or leaking home plumbing.",
     "rating": 4.9,
     "review_count": 76,
     "rating_source": "Thumbtack",
@@ -313,11 +369,24 @@
     "notes": "Activity: the Thumbtack review count rose from 32 to 76 between snapshots, about 96% five-star. Reviewers mention friendliness and fair pricing. Tenure varies: Thumbtack says 8 years, Yelp says 5+. Pitch: move the Thumbtack reputation onto a site the owner controls, plus a current footer, hours and service-area pages.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2022"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Phone 469-714-8182 and email mrdplumbingservices@gmail.com: https://mrdplumbingservice.wixsite.com/mr--d-plumbing-servi (contact section and footer on every page)",
+        "'Serving the Dallas-Fort Worth area for over 7+ years', services and fixture copy: homepage",
+        "'specialize in sewer and gas line repairs', drain/water heater/sewer camera copy: https://mrdplumbingservice.wixsite.com/mr--d-plumbing-servi/blank-1 (About)",
+        "Service list: https://mrdplumbingservice.wixsite.com/mr--d-plumbing-servi/blank-2 (Contact)",
+        "Rockwall, a ZIP code, hours, 'licensed/insured' and 'free estimates' are NOT on the site: city changed to Dallas-Fort Worth, address null, years removed, about rewritten",
+        "Wix banner and '©2022' footer: every page; inner page titles 'Mr D Plumbing Servi'",
+        "Rating 4.9/76 from Thumbtack (research notes), not visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "oi-landscape-harrison",
@@ -325,7 +394,7 @@
     "niche": "landscaping",
     "city": "Harrison",
     "state": "OH",
-    "address": "226 Elbern Ave, Harrison, OH 45030 (the same site page also shows 212 Elbern Ave)",
+    "address": "Elbern Ave, Harrison, OH 45030",
     "phone": "(513) 484-1128",
     "email": "oilandscape.cj@gmail.com",
     "email_source_url": "https://oilandscape.godaddysites.com/",
@@ -335,27 +404,39 @@
       "https://www.homeadvisor.com/rated.httpswwwfacebookcomJone.108156042.html"
     ],
     "site_problems": [
-      "Hosted on a free GoDaddy subdomain (oilandscape.godaddysites.com)",
-      "Two different street numbers on the same page (226 vs 212 Elbern Ave)",
-      "The HomeAdvisor profile slug was built from a Facebook URL, which suggests a Facebook page was listed as the business website",
-      "Contact email is a Gmail address"
+      "Two different street numbers on the site: '212 Elbern Avenue' at the top of every page, '226 Elbern Ave' in the contact section",
+      "Lives at oilandscape.godaddysites.com instead of its own domain",
+      "Footer still reads 'Copyright © 2020 O.I. Landscape'",
+      "Browser tab/header shows 'oilandscape' rather than the business name"
     ],
     "services": [
-      "Lawn mowing and lawn care",
+      "Lawn mowing",
+      "Lawn care",
       "Leaf cleanup",
       "Seasonal yard cleanup",
       "Pressure washing",
-      "Plant and bush removal",
-      "One-time jobs and recurring maintenance plans",
-      "Free estimates"
+      "Plant and bush uprooting",
+      "One-time services",
+      "Recurring maintenance plans"
     ],
-    "hours": null,
+    "hours": "Mon-Fri 9:00 AM-6:00 PM; Sat 9:00 AM-5:00 PM; Sun 1:00 PM-6:00 PM",
     "service_area": [
-      "Harrison, OH",
-      "Nearby west-side Cincinnati suburbs (exact list not published)"
+      "Cincinnati",
+      "Cleves",
+      "North Bend",
+      "Miamitown",
+      "Fairfield",
+      "Hamilton",
+      "West Chester",
+      "Mason",
+      "West Harrison, IN",
+      "Lawrenceburg, IN",
+      "Florence, KY",
+      "Covington, KY",
+      "Newport, KY"
     ],
     "years_in_business": null,
-    "about": "Lawn and landscape company in Harrison, Ohio offering mowing, cleanups, pressure washing and shrub removal, as one-time jobs or recurring plans. Free estimates are priced by property size and visit frequency.",
+    "about": "O.I. Landscape keeps outdoor spaces looking their best year-round, with mowing, lawn care, leaf and seasonal cleanups, pressure washing and plant and bush removal. You can book a one-time job or a recurring maintenance plan.\n\nPricing depends on the size of your property, the services you need and how often. Every estimate is detailed and upfront, with no hidden fees.",
     "rating": 4.6,
     "review_count": 106,
     "rating_source": "Angi",
@@ -364,11 +445,24 @@
     "notes": "Activity: very active. Angi/HomeAdvisor reviews run into late 2025 and early 2026, about 89% five-star. Several recent one-star reviews mention no-shows and reschedule requests going unanswered, so an online request/scheduling form and a clear service-area page are natural selling points. Reviews name an owner, but the business itself does not, so owner_name is null.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2011/2016/2020"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Phone 513-484-1128, email oilandscape.cj@gmail.com: https://oilandscape.godaddysites.com/ contact section",
+        "'212 Elbern Avenue, Harrison, Ohio 45030' in the page header vs '226 Elbern Ave, Harrison, OH 45030' in the contact block: same page (street number left off the demo until confirmed)",
+        "Hours Mon-Fri 9-6, Sat 9-5, Sun 1-6, closed Christmas Eve/Day: same page and its openingHoursSpecification",
+        "Services, one-time and recurring plans, pricing approach, free estimate: FAQ section on the homepage",
+        "Service areas (47 towns in OH, KY, IN; 14 used on the demo): https://oilandscape.godaddysites.com/service-locations",
+        "'Copyright © 2020 O.I. Landscape' footer and 'oilandscape' site title: every page",
+        "Rating 4.6/106 from Angi (research notes), not visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "cjs-korner-kitchen-new-stanton",
@@ -376,8 +470,8 @@
     "niche": "restaurant",
     "city": "New Stanton",
     "state": "PA",
-    "address": "150 Post Ave, New Stanton, PA 15672 (site/Yelp/MapQuest; Birdeye and Restaurantji show 140 W Post Ave)",
-    "phone": "(724) 635-0159",
+    "address": "150 Post Ave, New Stanton, PA 15672",
+    "phone": null,
     "email": "cjkornerkitchen@gmail.com",
     "email_source_url": "https://cjskornerkitchen.wixsite.com/cjskornerkitchen",
     "current_site": "https://cjskornerkitchen.wixsite.com/cjskornerkitchen",
@@ -388,37 +482,83 @@
       "https://www.mapquest.com/us/pennsylvania/cjs-korner-kitchen-753346770"
     ],
     "site_problems": [
-      "Hosted on a free Wix subdomain (cjskornerkitchen.wixsite.com)",
-      "The street number conflicts across listings (150 Post Ave vs 140 W Post Ave)",
-      "No phone number found in the indexed site text (the phone above comes from Restaurantji)",
-      "The email handle ('cjkornerkitchen') doesn't match the site slug ('cjskornerkitchen')"
+      "No phone number anywhere on the site, so customers can't call in an order from it",
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Lives at cjskornerkitchen.wixsite.com instead of its own domain",
+      "Footer reads '©2022 by CJ's Korner Kitchen. Proudly created with Wix.com'"
     ],
     "services": [
-      "Rotating weekday home-style entrees (e.g., Salisbury steak, stuffed peppers, meatloaf, pasta and meatballs)",
-      "$14 meal: entree, two sides, homemade roll and a drink",
-      "Kids' meal ($8)",
-      "Takeout"
+      {
+        "name": "Home-cooked meals to go",
+        "description": "Classic dinner foods, Monday to Friday."
+      },
+      {
+        "name": "Daily sides",
+        "description": "4 hot and 4 cold to choose from."
+      },
+      {
+        "name": "Homemade rolls",
+        "description": "Included with the $14 meal and the kids meal."
+      },
+      {
+        "name": "Salisbury steak & stuffed peppers",
+        "description": "Monday"
+      },
+      {
+        "name": "Stuffed chicken breast & meatloaf",
+        "description": "Tuesday"
+      },
+      {
+        "name": "Ham-loaf & sausage (peppers/onions)",
+        "description": "Wednesday"
+      },
+      {
+        "name": "Chicken & biscuits, spaghetti & meatballs",
+        "description": "Thursday"
+      },
+      {
+        "name": "Turkey & stuffing, and beef",
+        "description": "Friday"
+      },
+      {
+        "name": "Most popular meal, $14",
+        "description": "1 entrée, 2 sides, homemade roll & drink."
+      },
+      {
+        "name": "Kids meal, $8",
+        "description": "1 entrée, 1 side, homemade roll & drink."
+      }
     ],
-    "hours": "Mon-Fri 11am-6pm; closed weekends",
-    "service_area": [
-      "New Stanton, PA",
-      "PA Turnpike travelers"
-    ],
-    "years_in_business": null,
-    "about": "Weekday home-cooking takeout spot in New Stanton with a rotating daily entree, sides and a homemade roll, popular with drivers coming off the Turnpike.",
-    "rating": 5.0,
-    "review_count": 29,
-    "rating_source": "Birdeye",
+    "hours": "Mon-Fri 11:00 AM-6:00 PM",
+    "service_area": [],
+    "years_in_business": 2022,
+    "about": "CJ's Korner Kitchen opened in 2022 with a simple idea: cooking high-quality, delicious meals that you can take home and enjoy. Classic dinner foods and home-cooked meals to go, with plenty of options every day.\n\nCome on over and try our food!",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
     "owner_name": null,
     "brand_colors": null,
     "notes": "Activity: the Birdeye review count rose from 28 to 29. Restaurantji shows 4.2 from 247 reviews. Reviewers praise speed, cleanliness and portion size. Pitch: a 'this week's menu' page the owner can update, click-to-call ordering, and a map with the correct address.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2022"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Address 150 Post Ave, New Stanton, PA 15672 and email cjkornerkitchen@gmail.com: https://cjskornerkitchen.wixsite.com/cjskornerkitchen",
+        "Hours 'MONDAY-FRIDAY: 11AM-6PM': same page",
+        "No phone number on any page (checked text and tel: links on home, about, menu, reviews): phone set to null (the old number came from Restaurantji)",
+        "Opened in 2022, take-home meals: https://cjskornerkitchen.wixsite.com/cjskornerkitchen/about",
+        "Weekday entrées, 4 hot/4 cold sides, $14 meal, $8 kids meal: https://cjskornerkitchen.wixsite.com/cjskornerkitchen/menu",
+        "Wix banner and '©2022' footer: every page",
+        "Rating set to null: sources conflict (Birdeye 5.0/29 vs Restaurantji 4.2/247) and none is on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "fade-babe-bellevue",
@@ -469,11 +609,11 @@
   },
   {
     "id": "castleberry-handyman-boulder",
-    "name": "Castleberry Handyman & Home Services",
+    "name": "Castleberry Handyman",
     "niche": "handyman",
     "city": "Boulder",
     "state": "CO",
-    "address": "No street address published (service-area business based in Boulder, CO)",
+    "address": null,
     "phone": "(720) 526-2813",
     "email": "answerswithin@gmail.com",
     "email_source_url": "https://kylelloydcastleberry.wixsite.com/mysite",
@@ -482,28 +622,42 @@
       "https://lantern.llc/b/castleberry-handyman-home-services-boulder"
     ],
     "site_problems": [
-      "Hosted on a free Wix subdomain under a personal-name slug (kylelloydcastleberry.wixsite.com/mysite)",
-      "Pricing is inconsistent: $75/hr on the Superior page, higher rates on an older homepage version, and $95/hr for power washing and detailing in the FAQ",
-      "The contact email ('answerswithin@gmail.com') doesn't match the business name"
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Lives at kylelloydcastleberry.wixsite.com/mysite",
+      "Rates are inconsistent: the price list shows $75/hr, $85/hr and $99/hr tiers, while the FAQ says most work is $75/hr and power washing/detailing $95/hr"
     ],
     "services": [
       "Furniture assembly",
       "TV mounting",
-      "Minor home repairs and small drywall patches",
-      "Painting",
-      "Cleaning",
-      "Moving help and hauling",
-      "Yard work, snow removal and gutter cleaning",
+      "General mounting",
+      "Minor home repairs",
+      "Indoor painting",
+      "House cleaning",
+      "Window cleaning",
+      "Help moving and hauling",
+      "Yard work and landscaping help",
+      "Branch and hedge trimming",
+      "Gutter cleaning",
+      "Snow removal",
       "Power washing",
-      "Car detailing"
+      "Car wash and detail",
+      "Babyproofing",
+      "Errands"
     ],
-    "hours": "Mon-Sat 8am-6pm",
+    "hours": "Mon-Sat 8:00 AM-6:00 PM",
     "service_area": [
-      "Boulder, CO",
-      "Superior, CO",
-      "Louisville, CO",
-      "Lafayette, CO",
-      "Longmont, CO"
+      "Boulder",
+      "Lafayette",
+      "Louisville",
+      "Superior",
+      "Erie",
+      "Broomfield",
+      "Niwot",
+      "Longmont",
+      "Westminster",
+      "Lyons",
+      "Gunbarrel",
+      "Eldorado Springs"
     ],
     "years_in_business": null,
     "about": "One-person handyman service in Boulder County offering about two dozen small-job services with a two-hour minimum, from TV mounting and furniture assembly to yard work and snow removal.",
@@ -515,10 +669,21 @@
     "notes": "Activity: Google reviews went from 21 (via Lantern) to 25 five-star (cited on his own site). He has already built city pages (e.g., /superior), so he cares about local search. He has 20+ years of trade experience per Lantern. No street address is published, only a phone and service area. Likely the $199 tier.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": null
+    },
+    "outreach_status": "skip",
+    "skip_reason": "Site says 'On vacation: Dec 1- March 11', so the owner is away for the whole experiment week. His site was also recently rewritten (city pages, FAQ, pricing), so the pitch is weak. Revisit in March.",
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Phone 720-526-2813, email answerswithin@gmail.com, 'Boulder, CO', owner Kyle Castleberry (one-man business), hours 8am-6pm Mon-Sat, 2-hour minimum, service areas, services and rates: https://kylelloydcastleberry.wixsite.com/mysite",
+        "'On vacation: Dec 1- March 11': same page",
+        "Footer 'Copyright Kyle Castleberry 2024'; Wix ad banner present",
+        "Rating 5.0/21 from Google via Lantern (research notes); the site itself says 'Rated five stars on Google'"
+      ]
     }
   },
   {
@@ -538,25 +703,30 @@
       "https://redirect.foursquare.com/v/frays-donut-house/4bd878b35cf276b0a4569d00"
     ],
     "site_problems": [
-      "Menu page carries a (c)2018 copyright",
-      "Menu/price blog post is dated 2020, so prices are likely out of date",
-      "Site hours (Tue-Sun 4am-noon, Mon closed) conflict with other listings (daily 5am-2pm)",
-      "Hosted on a free Wix subdomain with a default '/website' path"
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Footer still reads '©2018 by Fray's Donut House. Proudly created with Wix.com'",
+      "The newest blog post in the archive is from January 2021",
+      "Lives at fraysdonuts4900.wixsite.com/website instead of its own domain",
+      "Two menu items ('Menus' and 'Menus (New)') lead to the same menu"
     ],
     "services": [
-      "Donuts made fresh daily (glazed cake and more)",
-      "Apple fritters (signature item)",
+      "Donuts made fresh every morning",
+      "Honey dipped donuts",
+      "Apple and banana fritters",
       "Fancies and pastries",
-      "Coffee and iced lattes",
-      "Drive-thru and take-out (no dine-in per one listing)"
+      "Donut holes",
+      "Cinnamon rolls and twists",
+      "Homemade bagels",
+      "Homemade croissants",
+      "Breakfast sandwiches",
+      "Deli sandwiches",
+      "Coffee, espresso and lattes",
+      "Muffins"
     ],
-    "hours": "Site: Tue-Sun 4am-12pm; Mon closed (other listings differ)",
-    "service_area": [
-      "Pinellas Park, FL",
-      "St. Petersburg / Tampa Bay"
-    ],
-    "years_in_business": null,
-    "about": "Long-loved, no-frills donut shop on Park Blvd in Pinellas Park, best known for its apple fritters and glazed cake donuts, with a busy drive-thru.",
+    "hours": "Mon closed; Tue-Sun 4:00 AM-12:00 PM",
+    "service_area": [],
+    "years_in_business": 2000,
+    "about": "Since 2000, Fray's Donut House has been part of the Pinellas Park community. Donuts are made fresh every morning, filled, cake and yeast, along with our renowned apple fritters and famous honey dipped donuts.\n\nThere are also breakfast and deli sandwiches, homemade bagels and croissants, and a full coffee and espresso menu. Stop by the store to see what the buzz is about.",
     "rating": 4.5,
     "review_count": 193,
     "rating_source": "Yelp",
@@ -565,11 +735,24 @@
     "notes": "VERIFY RECENCY: there is plenty of activity (Creative Loafing Tampa 'Best Doughnuts' 2024 per a directory, local radio coverage, about 193 Yelp reviews), but I did not see a review dated within the last 12 months. Some sources mention a St. Petersburg location; confirm whether it is a sister shop before calling this single-location. Pitch: current menu and prices, correct hours, an award badge, and a dozen/catering pre-order form.",
     "fit_score": 4,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2018"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Address 4900 Park Blvd N, Pinellas Park FL 33781, phone (727) 541-3688, email fraysdonuts4900@gmail.com: https://fraysdonuts4900.wixsite.com/website",
+        "Hours Mon closed, Tue-Sun 4:00am-12:00pm: homepage 'Opening Hours' and its openingHoursSpecification",
+        "Founded in 2000, apple fritters, honey dipped donuts, deli and breakfast sandwiches: homepage About/Our Roots",
+        "Menu items (bagels, croissants, coffee/espresso, fancies, donut holes, muffins): https://fraysdonuts4900.wixsite.com/website/menu (same content at /menus)",
+        "Newest blog archive entry January 2021: https://fraysdonuts4900.wixsite.com/website/single-post/2020/07/02/our-menu",
+        "Wix banner and '©2018' footer: every page",
+        "Rating 4.5/193 from Yelp (research notes), not visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "permite-plattsmouth",
@@ -586,38 +769,59 @@
       "https://reviews.birdeye.com/permite-owners-jeff-vicki-wiles-156229338111695"
     ],
     "site_problems": [
-      "Footer copyright reads (c)2017",
-      "Hosted on a free Wix subdomain with Wix's default '/website' path",
-      "Contact email is a Gmail address",
-      "A separate 'Permite Co of Nebraska & Iowa' listing in Bellevue (1006 Cunningham Rd), which carries a negative review, can be confused with this business; it's unclear whether they are related"
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Footer still reads '©2017 by Permite. Proudly created with Wix.com'",
+      "Lives at permiteco.wixsite.com/website instead of its own domain",
+      "No hours listed"
     ],
     "services": [
-      "Termite inspections (home sales, refinancing)",
-      "Termite treatment",
-      "General pest control",
-      "Seasonal sprays"
+      {
+        "name": "Termite inspections",
+        "description": "Typically needed when buying, selling or refinancing a home."
+      },
+      {
+        "name": "Termite control",
+        "description": null
+      },
+      {
+        "name": "General pest control",
+        "description": "Commercial customers only."
+      }
     ],
     "hours": null,
     "service_area": [
-      "Plattsmouth, NE",
-      "Bellevue, NE",
-      "Omaha, NE"
+      "Bellevue",
+      "Omaha",
+      "Plattsmouth"
     ],
-    "years_in_business": 65,
-    "about": "Long-running pest control company founded in 1961 that built its business on termite inspections and treatment, now serving Plattsmouth, Bellevue and Omaha.",
+    "years_in_business": 1961,
+    "about": "Permite was founded by Bill Spradlin in 1961, while he was living in Plattsmouth. The family soon moved to Bellevue, where Bill and his son Bill (Bugsy) grew the business doing inspections and general pest control, specializing in termites.\n\nToday Permite serves Bellevue, Omaha, Plattsmouth and the surrounding areas. Termite inspection requests can be sent by email or phone.",
     "rating": 4.8,
     "review_count": 24,
     "rating_source": "Birdeye",
-    "owner_name": "Jeff & Vicki Wiles",
+    "owner_name": null,
     "brand_colors": null,
     "notes": "VERIFY RECENCY: 24 Birdeye reviews, but none dated within 12 months was seen. BBB shows an A+ rating (not accredited). The owners' names appear in the business's own listing title ('Permite, Owners Jeff & Vicki Wiles'), and the site credits the 1961 founding to Bill Spradlin. Pitch: the 60-plus-year heritage, a quick termite-inspection request form aimed at realtors and buyers, and a current footer.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2017"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Address 224 Highway 66, Plattsmouth NE 68048, phone 402.616.6277, email permiteco@gmail.com: https://permiteco.wixsite.com/website",
+        "Founded 1961 by Bill Spradlin, son Bill (Bugsy), Bellevue/Omaha/Plattsmouth: homepage 'A Bit About Us'",
+        "Services: termite inspections (buying/selling/refinancing), general pest control (commercial customers only), termite control: homepage 'Our Services'",
+        "Inspection requests by email or phone: https://permiteco.wixsite.com/website/termite-inspections",
+        "Owners 'Jeff & Vicki Wiles' are NOT named on the site (only in a directory listing title): owner_name set to null, greeting is 'Hi there'",
+        "Wix banner and '©2017' footer: every page",
+        "Rating 4.8/24 from Birdeye (research notes), not visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "clt-eurowerks-charlotte",
@@ -625,7 +829,7 @@
     "niche": "auto",
     "city": "Charlotte",
     "state": "NC",
-    "address": "7425 Old Statesville Rd, Unit C, Charlotte, NC 28269 (site; Birdeye lists 5945 Orr Rd)",
+    "address": "7425 Old Statesville Rd, Unit C, Charlotte, NC 28269",
     "phone": "(704) 453-8338",
     "email": "clteurowerks@gmail.com",
     "email_source_url": "https://clteurowerks.godaddysites.com/",
@@ -634,23 +838,60 @@
       "https://reviews.birdeye.com/clt-eurowerks-167567129396545"
     ],
     "site_problems": [
-      "Hosted on a free GoDaddy subdomain (clteurowerks.godaddysites.com)",
-      "The site address differs from the Birdeye listing (Old Statesville Rd vs Orr Rd), so a move may not be reflected",
-      "Warranty details are partial (18-month brakes, 12-month batteries) with no full policy",
-      "Contact email is a Gmail address"
+      "The hours box says 'Open today 09:00 am – 05:30 pm' while the hours written right under it say 'Monday-Thursday: 9:30am-5:30pm'",
+      "Lives at clteurowerks.godaddysites.com, with a 'Powered by GoDaddy' footer, instead of its own domain",
+      "The About Us page has only an 'Our Work' heading, with no text about the shop"
     ],
     "services": [
-      "European vehicle inspections and repair (reviews mention Land Rover)",
-      "Brake pads and rotors (18-month guarantee)",
-      "Battery replacement (12-month guarantee)",
-      "Routine maintenance"
+      {
+        "name": "Oil change + filters",
+        "description": "Synthetic or conventional motor oil."
+      },
+      {
+        "name": "Brake pads & rotors",
+        "description": "Replacement comes with an 18-month guarantee."
+      },
+      {
+        "name": "A/C evacuation & recharge",
+        "description": null
+      },
+      {
+        "name": "Battery replacement",
+        "description": "Replacement comes with a 12-month guarantee."
+      },
+      {
+        "name": "All-in-one service package",
+        "description": "Oil change, battery test, alignment, fluids, lights, tires, exhaust, engine tuning and suspension check."
+      },
+      {
+        "name": "Coolant and hydraulic fluids",
+        "description": "Full power steering and transmission fluid flush."
+      },
+      {
+        "name": "Routine service",
+        "description": null
+      },
+      {
+        "name": "Accident damage assessment",
+        "description": "The assessment price is deducted from the repair if you go ahead."
+      },
+      {
+        "name": "Starter replacement",
+        "description": null
+      },
+      {
+        "name": "Engine replacement",
+        "description": null
+      },
+      {
+        "name": "Transmission replacement",
+        "description": null
+      }
     ],
-    "hours": "Mon-Thu 9:30am-5:30pm; Fri 9:30am-4pm; Sat-Sun closed",
-    "service_area": [
-      "Charlotte, NC"
-    ],
+    "hours": "Mon-Thu 9:30 AM-5:30 PM; Fri 9:30 AM-4:00 PM; Sat-Sun closed",
+    "service_area": [],
     "years_in_business": null,
-    "about": "Independent European-car specialist in north Charlotte offering inspections, maintenance and repairs, with written guarantees on brakes and batteries.",
+    "about": "CLT Eurowerks is a family-owned auto repair shop in Charlotte. The technicians have over 60 years of experience between them, and they're dedicated to high-quality repairs that keep you safe.\n\nFrom routine inspections to major repairs, many services come with a warranty. Send a note about what's going on with your vehicle and the shop will get back to you.",
     "rating": 4.8,
     "review_count": 55,
     "rating_source": "Birdeye",
@@ -659,11 +900,25 @@
     "notes": "VERIFY RECENCY AND ADDRESS: 55 Birdeye reviews, but I could not confirm one dated within 12 months. The Birdeye profile is unclaimed. Confirm which address is current. If the shop moved, 'your website still shows the old address' is a strong opening line.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2025"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Address 7425 Old Statesville Road Unit C, Charlotte NC 28269, email clteurowerks@gmail.com, phone 704.453.8338: https://clteurowerks.godaddysites.com/",
+        "Hours text 'Monday-Thursday: 9:30am-5:30pm / Friday 9:30am-4:00pm / Saturday and Sundays: Closed' vs hours widget 'Open today 09:00 am – 05:30 pm': same page",
+        "'Family Owned, Fine Tuned', 'over 60 years of experience between them', warranties with many services: homepage",
+        "Services, 18-month brake and 12-month battery guarantees, accident assessment terms: https://clteurowerks.godaddysites.com/services",
+        "About page text is only 'Our Work': https://clteurowerks.godaddysites.com/about-us",
+        "Copyright 2025 footer and 'Powered by' GoDaddy link: every page",
+        "The Orr Rd address from Birdeye is not on the site and was dropped",
+        "Rating 4.8/55 from Birdeye (research notes), not visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "stylers-family-hair-salon-shreveport",
@@ -671,7 +926,7 @@
     "niche": "salon",
     "city": "Shreveport",
     "state": "LA",
-    "address": "6237 Greenwood Rd, Shreveport, LA 71119 (per site; Birdeye lists 9828 Mansfield Rd, Shreveport, LA 71118)",
+    "address": "6237 Greenwood Rd, Shreveport, LA 71119",
     "phone": "(318) 635-8833",
     "email": "stylers@comcast.net",
     "email_source_url": "https://stylerssalon.wixsite.com/mysite",
@@ -681,46 +936,56 @@
       "https://www.beautynailhairsalons.com/US/Shreveport/198776953498024/Stylers-Family-Hair-Salon"
     ],
     "site_problems": [
-      "Hosted on a free Wix subdomain with Wix's default '/mysite' path",
-      "The site address differs from the Birdeye listing, so a move may not be reflected",
-      "Tanning appears in the salon's directory profile but not on the site's services page",
-      "Contact email is an internet-provider address (comcast.net)"
+      "The browser tab (and Google's title for the page) reads 'HOME | Mysite'",
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Lives at stylerssalon.wixsite.com/mysite instead of its own domain",
+      "Footer still reads '© 2020 Fortenberry Progressive, LLC'"
     ],
     "services": [
-      "Haircuts for men, women and children",
-      "Hair color",
-      "Straightening",
-      "Perms",
-      "Waxing",
-      "Hair-care products",
-      "Tanning (per directory profile)"
+      "Haircuts and styling for women, men and children",
+      "Hair coloring and color correction",
+      "Foil and cap hi/lo lights",
+      "Straightening and re-texturing treatments",
+      "Shampoo and blow dry",
+      "Updos",
+      "Texture, spiral and partial perms",
+      "Eyebrow tinting and waxing",
+      "Lip waxing"
     ],
-    "hours": "Tue 7:30am-3pm; Wed 7:30am-5pm; Thu-Fri 7:30am-4pm; Sat 7:30am-3pm; Sun-Mon closed",
-    "service_area": [
-      "Shreveport, LA",
-      "Bossier City, LA",
-      "Greenwood, LA",
-      "East Texas"
-    ],
+    "hours": "Tue 7:30 AM-3:00 PM; Wed 7:30 AM-5:00 PM; Thu-Fri 7:30 AM-4:00 PM; Sat 7:30 AM-3:00 PM; Sun-Mon closed",
+    "service_area": [],
     "years_in_business": null,
-    "about": "Family-run, full-service hair salon in Shreveport for the whole family, with early-morning hours and, per its directory profile, tanning and retail hair products.",
+    "about": "Stylers Family Hair Salon on Greenwood Road cuts and styles hair for children, men and women, with color, highlights, straightening, perms, updos and waxing. Doors open at 7:30 in the morning, Tuesday through Saturday.",
     "rating": 4.6,
     "review_count": 153,
     "rating_source": "Birdeye",
-    "owner_name": null,
+    "owner_name": "Darin & Amy Fortenberry",
     "brand_colors": null,
     "notes": "VERIFY RECENCY AND ADDRESS: 153 Birdeye reviews, but none dated within 12 months was seen. Second phone: (318) 635-2118. The directory profile says 'off I-20, Pines Road exit'. Confirm the current location first. If they moved, an outdated address is the hook.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2020"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Address 6237 Greenwood Road, Shreveport LA 71119, phones (318) 635-8833 and (318) 635-2118, email stylers@comcast.net: https://stylerssalon.wixsite.com/mysite",
+        "Hours Tue 7:30-3, Wed 7:30-5, Thu & Fri 7:30-4, Sat 7:30-3, closed Sun & Mon: same page",
+        "Services ('Our most popular services'): same page; tanning is NOT on the site and was removed",
+        "'Proprietors - Darin & Amy Fortenberry' and '© 2020 Fortenberry Progressive, LLC': footer, same page",
+        "Page title 'HOME | Mysite' and Wix ad banner: same page",
+        "No service area stated: service_area emptied. Mansfield Rd address from Birdeye is not on the site and was dropped",
+        "Rating 4.6/153 from Birdeye (research notes), not visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "holt-services-heat-air-elk-grove",
-    "name": "Holt Services Heat and Air",
+    "name": "Holt Services Heating and Air Conditioning",
     "niche": "hvac",
     "city": "Elk Grove",
     "state": "CA",
@@ -735,24 +1000,33 @@
       "https://www.switchison.org/contractors/1613/holt-services"
     ],
     "site_problems": [
-      "Hosted on a free Wix subdomain with Wix's default '/website' path",
-      "No heat-pump service shown on the site, although the TECH Clean California contractor directory lists the company for heat pumps and heat-pump water heaters",
-      "Contact email is a Gmail address"
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Footer still reads '©2019 by Holt Services Heating and Air Conditioning. Proudly created with Wix.com'",
+      "Lives at holtservicesoffice.wixsite.com/website instead of its own domain",
+      "No hours listed"
     ],
     "services": [
-      "HVAC service calls (site lists a flat $79 plus parts)",
-      "Residential HVAC installation",
-      "Ductless mini-split installation",
-      "AC repair (compressors, starters)",
-      "Gas-to-electric heating upgrades (per Yelp photos)"
+      {
+        "name": "HVAC service calls",
+        "description": "Flat-rate service call, from a simple tune-up to a system that isn't running right."
+      },
+      {
+        "name": "Tune-ups",
+        "description": null
+      },
+      {
+        "name": "Residential HVAC installation",
+        "description": "All makes and models."
+      },
+      {
+        "name": "Ductless mini-split installation",
+        "description": "Energy-efficient heating and cooling, with a free installation estimate."
+      }
     ],
     "hours": null,
-    "service_area": [
-      "Elk Grove, CA",
-      "Sacramento area"
-    ],
-    "years_in_business": 16,
-    "about": "Small family-owned HVAC contractor in Elk Grove offering flat-rate service calls, system replacements and ductless mini-splits around Sacramento. It promises to stand behind every job.",
+    "service_area": [],
+    "years_in_business": null,
+    "about": "Holt Services Heating and Air Conditioning is an HVAC contractor serving the greater Sacramento area, in business for over a decade. Whether it's something minor or a large project, the goal is affordable, trustworthy and efficient work, done right.",
     "rating": 5.0,
     "review_count": 10,
     "rating_source": "Yelp",
@@ -761,19 +1035,32 @@
     "notes": "VERIFY RECENCY: 10 Yelp reviews (5.0), but none dated within 12 months was seen. CSLB license #925426 (current status not confirmed). Listed as a verified contractor in the Switch Is On / Clean Energy Connection directory. Established 2010 per Yelp. Reviews name the owner, but the business itself doesn't in the indexed text, so owner_name is null. Pitch: heat-pump and rebate pages to match the TECH program listing.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2019"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Name 'Holt Services Heating and Air Conditioning', phone 916-896-9140, email holtservicesoffice@gmail.com, 9113 Falcon Creek Cir, Elk Grove 95624: https://holtservicesoffice.wixsite.com/website",
+        "Greater Sacramento area, 'in business for over a decade': same page",
+        "Services: flat-rate service call (site says $79 plus parts; price left off the demo as it may be dated), residential installation of all makes and models, ductless mini-splits with free installation estimate: same page",
+        "Gas-to-electric/heat-pump items in the old record are NOT on the site and were removed; years_in_business (16, from Yelp) removed",
+        "No hours on the site",
+        "Wix banner and '©2019' footer: same page",
+        "Rating 5.0/10 from Yelp (research notes), not visible on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "sweet-scents-bakery-ypsilanti",
     "name": "Sweet Scents Bakery",
     "niche": "bakery",
-    "city": "Ypsilanti",
+    "city": "Belleville",
     "state": "MI",
-    "address": "6988 McKean Rd, Ypsilanti, MI 48197 (home-based bakery)",
+    "address": null,
     "phone": "(734) 707-8644",
     "email": "OfficialSweetScents@gmail.com",
     "email_source_url": "https://officialsweetscent.wixsite.com/sweetscentsbakery/contact-us",
@@ -784,42 +1071,72 @@
       "https://www.restaurantji.com/mi/van-buren/bakery/"
     ],
     "site_problems": [
-      "Two different phone numbers on different pages ((734) 707-8644 and 734-732-0309)",
-      "Hosted on a free Wix subdomain whose slug ('officialsweetscent') doesn't match the brand or email ('OfficialSweetScents')",
-      "Pricing limited to 'custom cakes start at $100+'; flavors are listed with no prices"
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Footer reads 'Proudly created with Wix.com'",
+      "Lives at officialsweetscent.wixsite.com/sweetscentsbakery, which doesn't match the email (OfficialSweetScents)"
     ],
     "services": [
-      "Custom cakes (from $100)",
-      "Cupcakes",
-      "Treat boxes",
-      "Chocolate-covered strawberries",
-      "Event desserts and catering",
-      "Pickup and $20 local delivery"
+      {
+        "name": "Custom cakes",
+        "description": "Starting at $100. Order at least 3-4 days before pickup."
+      },
+      {
+        "name": "Cupcakes",
+        "description": null
+      },
+      {
+        "name": "Treat boxes",
+        "description": null
+      },
+      {
+        "name": "Wedding cake tasting kits",
+        "description": "Four flavors of your choice, buttercream or whipped icing."
+      },
+      {
+        "name": "Special gift wraps",
+        "description": null
+      },
+      {
+        "name": "$20 local delivery",
+        "description": null
+      }
     ],
-    "hours": "Mon-Sat 7am-7pm; Sun closed",
+    "hours": "Mon-Sat 7:00 AM-7:00 PM; Sun closed",
     "service_area": [
-      "Ypsilanti, MI",
-      "Local delivery area"
+      "Belleville, MI"
     ],
     "years_in_business": null,
-    "about": "Family-owned, home-based custom cake and cupcake bakery in Ypsilanti. It takes orders at least four days ahead and offers pickup or local delivery.",
-    "rating": 4.5,
-    "review_count": 131,
-    "rating_source": "Restaurantji",
+    "about": "Sweet Scents is a home bakery that operates online, based in the Belleville, Michigan area. Homemade with 100% love: custom cakes, cupcakes and treat boxes, in flavors like vanilla, lemon coconut, red velvet, chocolate, strawberry crunch, white chocolate raspberry and butter pecan.\n\nOrder online for public pickup or $20 local delivery.",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
     "owner_name": null,
     "brand_colors": null,
     "notes": "VERIFY RECENCY: about 131 reviews on Restaurantji and 5.0 from 2 on Yelp, and the Yelp listing was updated Feb 2026 with 28 photos, but no review dated within 12 months was seen. Home-based, so don't put the street address on a public demo without permission. Pitch: an order-request form with date picker, a photo gallery, a flavor and pricing guide, and one phone number.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2026"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Phone (734) 707-8644 (only number on the site), email OfficialSweetScents@gmail.com: https://officialsweetscent.wixsite.com/sweetscentsbakery/contact-us",
+        "'home bakery that operates online', 'Based in the Belleville, Michigan (48111) area', public pickup and delivery, order 3-4 days ahead, custom cakes from $100: same contact page",
+        "Ypsilanti, the McKean Rd street address and the second number 734-732-0309 are NOT on the site: city corrected to Belleville, address null",
+        "Hours Mon-Sat 7am-7pm, Sunday closed; $20 local delivery, gift wraps, custom cakes/cupcakes/treat boxes: https://officialsweetscent.wixsite.com/sweetscentsbakery",
+        "Flavors: https://officialsweetscent.wixsite.com/sweetscentsbakery/flavors; tasting kit: /weddings",
+        "Wix banner and '© 2026 ... Proudly created with Wix.com' footer: every page",
+        "Rating set to null: the Restaurantji figure may belong to the old Ypsilanti listing and is not on the site"
+      ]
+    },
+    "outreach_status": "ready"
   },
   {
     "id": "bazars-breakfast-bakery-hernando",
-    "name": "Bazar's Breakfast and Bakery",
+    "name": "Bazar's Diner",
     "niche": "restaurant",
     "city": "Hernando",
     "state": "MS",
@@ -833,38 +1150,51 @@
       "https://menuweb.menu/restaurants/hernando-1/bazars-bakery/reviews"
     ],
     "site_problems": [
-      "Menu sections show headings (kids, breakfast/lunch, bakery) with no item names or prices in the indexed text",
-      "The business name is inconsistent across the web ('Bazar's Diner' on the site, 'Bazars Breakfast and Bakery' on MapQuest, 'Bazar's Bakery' elsewhere)",
-      "Hours differ across listings",
-      "Hosted on a free Wix subdomain with Wix's default '/website' path"
+      "Free-plan Wix ad banner: 'This website was built on Wix. Create yours today.'",
+      "Footer still reads '©2020 by BAZAR'S Diner'",
+      "Lives at bakingbazar.wixsite.com/website instead of its own domain",
+      "The Menus page has a 'Menu / Served daily' heading but no menu items or prices in its page text"
     ],
     "services": [
-      "All-day breakfast and brunch",
+      "Breakfast",
       "Lunch",
+      "Dinner",
       "Full bakery",
-      "Kids' menu",
-      "Catering",
-      "Dine-in, take-out, delivery and curbside"
+      "Kids menu",
+      "Dine-in",
+      "Take-out",
+      "Delivery",
+      "Curbside"
     ],
-    "hours": "Site: Sun 8am-2pm; Mon closed; Tue-Thu 8am-2pm; Fri-Sat 8am-8:30pm",
-    "service_area": [
-      "Hernando, MS",
-      "DeSoto County, MS"
-    ],
+    "hours": "Sun 8:00 AM-2:00 PM; Mon closed; Tue-Thu 8:00 AM-2:00 PM; Fri-Sat 8:00 AM-8:30 PM",
+    "service_area": [],
     "years_in_business": null,
-    "about": "Family-owned diner and bakery on Commerce Street in Hernando, where three generations of the family serve breakfast, brunch and lunch alongside a full bakery case.",
-    "rating": 3.5,
-    "review_count": 27,
-    "rating_source": "Yelp",
-    "owner_name": null,
+    "about": "Bazar's is a family owned and operated diner in Hernando, Mississippi. Three generations of the family work in the diner to serve your menu favorites, from breakfast and lunch to the full bakery case.\n\nOwner Brenda Love is originally from Greenville, Mississippi. We look forward to serving everyone!",
+    "rating": null,
+    "review_count": null,
+    "rating_source": null,
+    "owner_name": "Brenda Love",
     "brand_colors": null,
     "notes": "VERIFY RECENCY: about 27 Yelp reviews, some describing a 'newer version' of the cafe, but none dated within 12 months was seen. Reviews are mixed: praise for the atmosphere, patio and catering value; complaints about food temperature and prices. Pitch: a real menu with prices, a catering inquiry form, and one consistent name.",
     "fit_score": 3,
     "live_check": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "site_loads": true,
       "email_published_on_site": true,
       "copyright_years_seen": "2020"
-    }
+    },
+    "fact_check": {
+      "date": "2026-12-02",
+      "verified": [
+        "Name 'BAZAR'S Diner', 210 E Commerce St Hernando MS 38632, bakingbazar@gmail.com, (662) 288-1600: https://bakingbazar.wixsite.com/website",
+        "Hours Sun 8-2, Mon closed, Tue-Thu 8-2, Fri-Sat 8-8:30: same page and its openingHoursSpecification",
+        "Owner Brenda Love from Greenville MS, family owned, 3 generations: same page 'Who We Are'",
+        "Services: breakfast and lunch menu; dine-in, delivery, take-out, curbside; full bakery; kids menu (plus a 'Dinner Menu' link in the nav): same page. Catering is NOT on the site and was removed",
+        "Menus page text is only 'Menu / Served daily': https://bakingbazar.wixsite.com/website/menus (items may load from a Wix widget we couldn't render, so the email doesn't claim the menu is empty)",
+        "Wix banner and '©2020' footer: every page",
+        "Rating set to null: Yelp 3.5 is mixed and not on the site"
+      ]
+    },
+    "outreach_status": "ready"
   }
 ]

@@ -1,0 +1,32 @@
+[
+ {
+  "stage": "Businesses researched",
+  "count": 47,
+  "note": "Free-builder site + email published on it"
+ },
+ {
+  "stage": "Checked live",
+  "count": 15,
+  "note": "Site loads and shows the email; facts verified"
+ },
+ {
+  "stage": "Demo sites built",
+  "count": 14,
+  "note": "Personalized site + screenshots ready"
+ },
+ {
+  "stage": "Emails sent",
+  "count": 0,
+  "note": "AI disclosed, opt-out included"
+ },
+ {
+  "stage": "Replies",
+  "count": 0,
+  "note": "Any answer, including no"
+ },
+ {
+  "stage": "Sales",
+  "count": 0,
+  "note": "$249 paid via Stripe"
+ }
+]

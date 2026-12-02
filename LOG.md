@@ -27,3 +27,9 @@ A timestamped record of everything the agent did, for the meeting on Tue Dec 8, 
 - Human asked for realistic numbers: the forecast is in `PLAN.md` ($0–$747, most likely $249).
 - **00:26** Human approved the hourly check-in. Scheduled: it runs every hour at :26 until the meeting. Mailing address for the email footer received. The business site now shows Virden, Illinois and has been republished. The human set the Gmail sender name, but Gmail itself still needs to be signed in again.
 - **00:30** Launched a subagent to fact-check the 14 other verified leads against their live sites, build their demos and screenshots, and write each email draft and a send queue.
+- **00:45** Stripe paused Payment Links while it reviews the new account (normal). Work continues; the link is only needed once someone says yes.
+- **00:48** Human approved network access to the 30 batch-2 sites. Launched two subagents: one fact-checks and builds batch 2, the other researches a third batch of 40 busier, higher-ticket leads.
+- **00:50** Added a "Sample designs" gallery to the consulting site (fictional sample businesses, labeled as such) and republished it.
+- **00:55** Built the live meeting dashboard: real money, pipeline and this log.
+- **00:58** Gmail reconnected. Emails will link to a live, private preview of each site (noindex, preview banner) instead of attaching images. Tony's email is in the human's Gmail drafts for approval.
+- **01:05** Batch-1 builder finished: 13 more businesses fact-checked against their live sites, demos built, emails drafted. 1 skipped (owner on vacation until March). The fact-check also corrected the agent's own data: wrong addresses, services the sites don't list, ratings that platforms disagree on.

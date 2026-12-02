@@ -1,0 +1,204 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.ow{display:flex;flex-direction:column;gap:var(--cds-gap-xl);max-width:1100px}
+.ow-head h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(2rem,4vw,2.8rem);margin:0 0 var(--cds-gap-sm);text-wrap:balance}
+.ow-sub{color:var(--color-fg-muted);margin:0 0 var(--cds-gap-sm);max-width:62ch}
+.ow-take{font-size:var(--cds-font-size-heading);margin:0;max-width:62ch;line-height:1.45}
+.ow-take b{font-variant-numeric:tabular-nums}
+.ow-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
+.ow-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0;display:flex;flex-direction:column;gap:var(--cds-gap-xs)}
+.ow-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.06em}
+.ow-big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.1}
+.ow-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ow-ok{color:var(--color-ok)}
+.ow-sec h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.ow-sec>p{color:var(--color-fg-muted);margin:0 0 var(--cds-gap-md);max-width:70ch}
+.ow-chart{position:relative;min-height:260px}
+.ow-chart svg{display:block;width:100%;height:auto;overflow:visible}
+.ow-chart text{font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary)}
+.ow-chart .ow-stage{fill:var(--color-fg);font-size:var(--cds-font-size-body)}
+.ow-chart .ow-val{fill:var(--color-fg);font-weight:600;font-variant-numeric:tabular-nums}
+.ow-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md);font-size:var(--cds-font-size-caption);max-width:260px}
+.ow-tip strong{display:block;color:var(--color-fg)}
+.ow-tip span{color:var(--cds-text-secondary)}
+.ow-err{color:var(--color-bad)}
+.ow-table-wrap{overflow-x:auto;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel)}
+.ow-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-body)}
+.ow-table th{text-align:left;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);padding:var(--cds-pad-sm) var(--cds-pad-md);border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.ow-table td{padding:var(--cds-pad-sm) var(--cds-pad-md);border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.ow-table tr:last-child td{border-bottom:0}
+.ow-table td.ow-when{white-space:nowrap;color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.ow-rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--cds-gap-md);margin:0;padding:0;list-style:none}
+.ow-rules li{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md) var(--cds-pad-lg)}
+.ow-rules strong{display:block;margin-bottom:var(--cds-gap-xs)}
+.ow-rules span{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+</style>
+
+<div class="ow">
+  <header class="ow-head" id="top">
+    <h1>One Week, $1,000</h1>
+    <p class="ow-sub">An AI agent (Claude) was handed $1,000 and one week to make money, doing all of its own communication. The play: build small businesses a new website <em>before</em> asking for anything, then offer it for $249, paid only if they want it.</p>
+    <p class="ow-take" id="takeaway">So far: <b data-draw="t-rev" data-source="money" data-field="revenue" data-row="0" class="dash-skeleton">—</b> earned from <b data-draw="t-sales" data-source="money" data-field="sales" data-row="0" class="dash-skeleton">—</b> sales, <b data-draw="t-spent" data-source="money" data-field="spent" data-row="0" class="dash-skeleton">—</b> of the $1,000 spent, and <b data-draw="t-sent" data-source="pipeline" data-field="count" data-where="stage=Emails sent" class="dash-skeleton">—</b> emails sent. The meeting is <b data-draw="countdown">—</b>.</p>
+  </header>
+
+  <section class="ow-kpis" id="money" aria-label="Money">
+    <div class="ow-card" id="card-revenue">
+      <span class="ow-label">Revenue</span>
+      <span class="ow-big dash-skeleton" data-draw="k-rev" data-source="money" data-field="revenue" data-row="0">—</span>
+      <span class="ow-note">Real payments received. Nothing pending counts.</span>
+    </div>
+    <div class="ow-card" id="card-spent">
+      <span class="ow-label">Spent</span>
+      <span class="ow-big dash-skeleton" data-draw="k-spent" data-source="money" data-field="spent" data-row="0">—</span>
+      <span class="ow-note">Out of the $1,000 starting capital.</span>
+    </div>
+    <div class="ow-card" id="card-net">
+      <span class="ow-label">Net profit</span>
+      <span class="ow-big dash-skeleton" data-draw="k-net" data-source="money" data-field="net" data-row="0">—</span>
+      <span class="ow-note">Revenue minus spend, before taxes.</span>
+    </div>
+    <div class="ow-card" id="card-capital">
+      <span class="ow-label">Capital untouched</span>
+      <span class="ow-big dash-skeleton" data-draw="k-cap" data-source="money" data-field="capital_left" data-row="0">—</span>
+      <span class="ow-note">Still in the bank account.</span>
+    </div>
+  </section>
+
+  <section class="ow-sec" id="pipeline">
+    <h2>From research to revenue</h2>
+    <p>Every lead is a real business whose site is still on a free Wix, GoDaddy, Square or Weebly address and that publishes its own email. Each one is checked live before a demo is built, and only facts the business publishes itself are used.</p>
+    <div class="ow-chart" data-draw="funnel" data-source="pipeline"></div>
+  </section>
+
+  <section class="ow-sec" id="rules">
+    <h2>House rules</h2>
+    <ul class="ow-rules">
+      <li><strong>The AI says it's an AI</strong><span>Every email opens by saying an AI agent wrote it and built the site.</span></li>
+      <li><strong>No invented facts</strong><span>No made-up reviews, licenses, awards or problems. Every claim is checked against the business's own site.</span></li>
+      <li><strong>Work first, pay after</strong><span>The business sees its finished site before paying anything.</span></li>
+      <li><strong>Low volume, easy out</strong><span>About 15–20 emails a day, sent in business hours, with an opt-out that's honored at once.</span></li>
+    </ul>
+  </section>
+
+  <section class="ow-sec" id="log">
+    <h2>Everything the agent did</h2>
+    <p>The full log, newest first, kept as it happened.</p>
+    <div class="ow-table-wrap">
+      <table class="ow-table" data-source="timeline" data-row-key="day,time">
+        <thead><tr><th data-field="day">Day</th><th data-field="time">Time (UTC)</th><th data-field="event">What happened</th></tr></thead>
+        <tbody data-draw="log"></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  const usd = d3.format('$,.2f');
+  const one = (id) => { const d = dash.data(id); return d.status === 'ok' && d.data.length ? d.data[0] : null; };
+  const setNum = (el, val, fmt) => {
+    if (val == null) { el.textContent = '—'; return; }
+    el.textContent = fmt(val); el.classList.remove('dash-skeleton');
+  };
+  const moneyField = (name, field, fmt) => dash.draw(name, (el) => {
+    const d = dash.data('money');
+    if (d.status === 'loading') return;
+    const r = one('money'); setNum(el, r ? +r[field] : null, fmt);
+    if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  });
+  moneyField('k-rev', 'revenue', usd);
+  moneyField('k-spent', 'spent', usd);
+  moneyField('k-net', 'net', usd);
+  moneyField('k-cap', 'capital_left', usd);
+  moneyField('t-rev', 'revenue', usd);
+  moneyField('t-spent', 'spent', usd);
+  moneyField('t-sales', 'sales', d3.format(','));
+
+  dash.draw('t-sent', (el) => {
+    const d = dash.data('pipeline');
+    if (d.status === 'loading') return;
+    const r = d.status === 'ok' ? d.data.find((x) => x.stage === 'Emails sent') : null;
+    el.textContent = r ? d3.format(',')(+r.count) : '—';
+    el.classList.remove('dash-skeleton');
+  });
+
+  const MEETING = Date.UTC(2026, 11, 8, 15, 0); // Tue Dec 8, 2026
+  dash.draw('countdown', {
+    mount(el) {
+      const tick = () => {
+        const ms = MEETING - Date.now();
+        if (ms <= 0) { el.textContent = 'today'; return; }
+        const days = Math.floor(ms / 864e5), hrs = Math.floor((ms % 864e5) / 36e5);
+        el.textContent = 'in ' + (days ? days + (days === 1 ? ' day, ' : ' days, ') : '') + hrs + (hrs === 1 ? ' hour' : ' hours');
+      };
+      tick();
+      return setInterval(tick, 60000);
+    },
+    update() {},
+    unmount(el, t) { clearInterval(t); }
+  });
+
+  dash.draw('funnel', (el) => {
+    const d = dash.data('pipeline');
+    if (d.status === 'loading') { el.replaceChildren(); el.classList.add('dash-skeleton'); return; }
+    el.classList.remove('dash-skeleton');
+    if (d.status !== 'ok') {
+      const p = document.createElement('p'); p.className = 'ow-err';
+      p.textContent = d.status === 'error' ? 'The pipeline numbers could not be loaded.' : '—';
+      el.replaceChildren(p); return;
+    }
+    const rows = d.data.map((r) => ({ stage: r.stage, count: +r.count, note: r.note }));
+    const W = Math.max(280, el.clientWidth), narrow = W < 560;
+    const rowH = narrow ? 52 : 40, labelW = narrow ? 0 : 190, top = 4;
+    const H = top + rows.length * rowH;
+    const max = d3.max(rows, (r) => r.count) || 1;
+    const valRoom = 48;
+    const x = d3.scaleLinear().domain([0, max]).range([0, Math.max(40, W - labelW - valRoom)]);
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+      .attr('aria-label', 'Pipeline: ' + rows.map((r) => r.stage + ' ' + r.count).join(', '));
+    const tip = document.createElement('div'); tip.className = 'ow-tip'; tip.hidden = true;
+    const g = svg.selectAll('g').data(rows).join('g')
+      .attr('transform', (r, i) => `translate(0,${top + i * rowH})`);
+    g.append('text').attr('class', 'ow-stage').attr('x', 0).attr('y', narrow ? 14 : rowH / 2 + 5).text((r) => r.stage);
+    const barY = narrow ? 22 : 8, barH = narrow ? 20 : rowH - 16;
+    g.append('rect').attr('x', labelW).attr('y', barY).attr('height', barH).attr('rx', 4)
+      .attr('width', 0).style('fill', (r, i) => i === rows.length - 1 ? 'var(--color-ok)' : dash.colors[0])
+      .style('opacity', (r) => r.count ? 1 : 0.25)
+      .attr('width', (r) => Math.max(r.count ? 3 : 2, x(r.count)));
+    g.append('text').attr('class', 'ow-val').attr('x', (r) => labelW + Math.max(3, x(r.count)) + 8)
+      .attr('y', barY + barH / 2 + 5).text((r) => d3.format(',')(r.count));
+    g.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', rowH).style('fill', 'transparent')
+      .on('pointermove', (ev, r) => {
+        const [mx, my] = d3.pointer(ev, el);
+        tip.replaceChildren();
+        const s = document.createElement('strong'); s.textContent = r.stage + ': ' + d3.format(',')(r.count);
+        const n = document.createElement('span'); n.textContent = r.note || '';
+        tip.append(s, n); tip.hidden = false;
+        const tw = tip.offsetWidth;
+        tip.style.left = Math.min(Math.max(0, mx + 12), el.clientWidth - tw) + 'px';
+        tip.style.top = (my + 14) + 'px';
+      })
+      .on('pointerleave', () => { tip.hidden = true; });
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  dash.draw('log', (tb) => {
+    const d = dash.data('timeline');
+    tb.replaceChildren();
+    if (d.status !== 'ok') {
+      const tr = document.createElement('tr'), td = document.createElement('td');
+      td.colSpan = 3; td.textContent = d.status === 'error' ? 'The log could not be loaded.' : '—';
+      if (d.status === 'error') td.className = 'ow-err';
+      tr.append(td); tb.append(tr); return;
+    }
+    for (const r of d.data) {
+      const tr = document.createElement('tr');
+      const a = document.createElement('td'); a.className = 'ow-when'; a.textContent = r.day;
+      const b = document.createElement('td'); b.className = 'ow-when'; b.textContent = r.time;
+      const c = document.createElement('td'); c.textContent = r.event;
+      tr.append(a, b, c); tb.append(tr);
+    }
+  });
+})();
+</script>

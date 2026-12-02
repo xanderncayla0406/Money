@@ -1,0 +1,167 @@
+[
+  {
+    "id": "tonys-automotive-south-grafton",
+    "to": "tonysautomotive014@gmail.com",
+    "subject": "A new website for Tony's Automotive (preview inside)",
+    "draft": "outreach/drafts/tonys-automotive.md",
+    "desktop_img": "sites/out/tonys-automotive-south-grafton/email-desktop.jpg",
+    "mobile_img": "sites/out/tonys-automotive-south-grafton/email-mobile.jpg",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "choice-roofing-bath",
+    "to": "choiceroofingpa@gmail.com",
+    "subject": "A new website for Choice Roofing and Siding (preview inside)",
+    "draft": "outreach/drafts/choice-roofing-bath.md",
+    "desktop_img": "sites/out/choice-roofing-bath/email-desktop.jpg",
+    "mobile_img": "sites/out/choice-roofing-bath/email-mobile.jpg",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "prestige-plumbing-carriere",
+    "to": "prestigeplumbing3@gmail.com",
+    "subject": "A new website for Prestige Plumbing (preview inside)",
+    "draft": "outreach/drafts/prestige-plumbing-carriere.md",
+    "desktop_img": "sites/out/prestige-plumbing-carriere/email-desktop.jpg",
+    "mobile_img": "sites/out/prestige-plumbing-carriere/email-mobile.jpg",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "smith-carver-plumbing-frederick",
+    "to": "Sandcplumbingheatingdrain@gmail.com",
+    "subject": "A new website for Smith & Carver Plumbing (preview inside)",
+    "draft": "outreach/drafts/smith-carver-plumbing-frederick.md",
+    "desktop_img": "sites/out/smith-carver-plumbing-frederick/email-desktop.jpg",
+    "mobile_img": "sites/out/smith-carver-plumbing-frederick/email-mobile.jpg",
+    "timezone": "America/Denver",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "mr-ds-plumbing-rockwall",
+    "to": "mrdplumbingservices@gmail.com",
+    "subject": "A new website for Mr. D's Plumbing & Contracting Services (preview inside)",
+    "draft": "outreach/drafts/mr-ds-plumbing-rockwall.md",
+    "desktop_img": "sites/out/mr-ds-plumbing-rockwall/email-desktop.jpg",
+    "mobile_img": "sites/out/mr-ds-plumbing-rockwall/email-mobile.jpg",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "oi-landscape-harrison",
+    "to": "oilandscape.cj@gmail.com",
+    "subject": "A new website for O.I. Landscape (preview inside)",
+    "draft": "outreach/drafts/oi-landscape-harrison.md",
+    "desktop_img": "sites/out/oi-landscape-harrison/email-desktop.jpg",
+    "mobile_img": "sites/out/oi-landscape-harrison/email-mobile.jpg",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "cjs-korner-kitchen-new-stanton",
+    "to": "cjkornerkitchen@gmail.com",
+    "subject": "A new website for CJ's Korner Kitchen (preview inside)",
+    "draft": "outreach/drafts/cjs-korner-kitchen-new-stanton.md",
+    "desktop_img": "sites/out/cjs-korner-kitchen-new-stanton/email-desktop.jpg",
+    "mobile_img": "sites/out/cjs-korner-kitchen-new-stanton/email-mobile.jpg",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "castleberry-handyman-boulder",
+    "to": "answerswithin@gmail.com",
+    "subject": null,
+    "draft": null,
+    "desktop_img": null,
+    "mobile_img": null,
+    "timezone": "America/Denver",
+    "status": "skip",
+    "skip_reason": "Site says 'On vacation: Dec 1- March 11', so the owner is away for the whole experiment week. His site was also recently rewritten (city pages, FAQ, pricing), so the pitch is weak. Revisit in March."
+  },
+  {
+    "id": "frays-donut-house-pinellas-park",
+    "to": "fraysdonuts4900@gmail.com",
+    "subject": "A new website for Fray's Donut House (preview inside)",
+    "draft": "outreach/drafts/frays-donut-house-pinellas-park.md",
+    "desktop_img": "sites/out/frays-donut-house-pinellas-park/email-desktop.jpg",
+    "mobile_img": "sites/out/frays-donut-house-pinellas-park/email-mobile.jpg",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "permite-plattsmouth",
+    "to": "permiteco@gmail.com",
+    "subject": "A new website for Permite (preview inside)",
+    "draft": "outreach/drafts/permite-plattsmouth.md",
+    "desktop_img": "sites/out/permite-plattsmouth/email-desktop.jpg",
+    "mobile_img": "sites/out/permite-plattsmouth/email-mobile.jpg",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "clt-eurowerks-charlotte",
+    "to": "clteurowerks@gmail.com",
+    "subject": "A new website for CLT Eurowerks (preview inside)",
+    "draft": "outreach/drafts/clt-eurowerks-charlotte.md",
+    "desktop_img": "sites/out/clt-eurowerks-charlotte/email-desktop.jpg",
+    "mobile_img": "sites/out/clt-eurowerks-charlotte/email-mobile.jpg",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "stylers-family-hair-salon-shreveport",
+    "to": "stylers@comcast.net",
+    "subject": "A new website for Stylers Family Hair Salon (preview inside)",
+    "draft": "outreach/drafts/stylers-family-hair-salon-shreveport.md",
+    "desktop_img": "sites/out/stylers-family-hair-salon-shreveport/email-desktop.jpg",
+    "mobile_img": "sites/out/stylers-family-hair-salon-shreveport/email-mobile.jpg",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "holt-services-heat-air-elk-grove",
+    "to": "holtservicesoffice@gmail.com",
+    "subject": "A new website for Holt Services Heating and Air Conditioning (preview inside)",
+    "draft": "outreach/drafts/holt-services-heat-air-elk-grove.md",
+    "desktop_img": "sites/out/holt-services-heat-air-elk-grove/email-desktop.jpg",
+    "mobile_img": "sites/out/holt-services-heat-air-elk-grove/email-mobile.jpg",
+    "timezone": "America/Los_Angeles",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "sweet-scents-bakery-ypsilanti",
+    "to": "OfficialSweetScents@gmail.com",
+    "subject": "A new website for Sweet Scents Bakery (preview inside)",
+    "draft": "outreach/drafts/sweet-scents-bakery-ypsilanti.md",
+    "desktop_img": "sites/out/sweet-scents-bakery-ypsilanti/email-desktop.jpg",
+    "mobile_img": "sites/out/sweet-scents-bakery-ypsilanti/email-mobile.jpg",
+    "timezone": "America/Detroit",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "bazars-breakfast-bakery-hernando",
+    "to": "bakingbazar@gmail.com",
+    "subject": "A new website for Bazar's Diner (preview inside)",
+    "draft": "outreach/drafts/bazars-breakfast-bakery-hernando.md",
+    "desktop_img": "sites/out/bazars-breakfast-bakery-hernando/email-desktop.jpg",
+    "mobile_img": "sites/out/bazars-breakfast-bakery-hernando/email-mobile.jpg",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  }
+]
