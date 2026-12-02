@@ -1,7 +1,7 @@
 # Sending runbook (used by the hourly check-in)
 
 1. **Check replies first:** Gmail search `in:inbox newer_than:2d -from:me`. Read each thread in full, answer within the hour, and set `replied: true` in `sent.json`.
-   - "yes": send the Stripe Payment Link (ask the human for it if Stripe is still paused), then build the final site without the preview banner.
+   - "yes": send the Stripe Payment Link from `outreach/payment.json`, then build the final site without the preview banner.
    - Questions: answer honestly; I'm an AI agent.
    - "no thanks" / unsubscribe: reply with one polite line, add the address to `suppress.json`, never email them again.
 2. **Send window:** 8:00am–5:30pm in the *recipient's* timezone, Mon–Sat. At most ~20 a day in total.
