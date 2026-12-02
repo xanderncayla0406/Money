@@ -54,5 +54,110 @@
   "gmail_id": "1a23838490fdb979",
   "sent_at": "2026-12-02T19:25Z",
   "replied": false
+ },
+ {
+  "id": "ag-001",
+  "to": "hello@katieharpcreative.com",
+  "gmail_id": "1a238ac3f7cf9117",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-002",
+  "to": "info@greenvillewebworks.com",
+  "gmail_id": "1a238ac4007fa547",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-004",
+  "to": "kevin@kevinbuckstiegel.com",
+  "gmail_id": "1a238ac42b59ea97",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-006",
+  "to": "jordan@hirejordansmith.com",
+  "gmail_id": "1a238ac45d0fa89c",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-007",
+  "to": "design@thomasgarciastudio.com",
+  "gmail_id": "1a238ac4616054da",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-008",
+  "to": "vikki@jgraphicsnm.com",
+  "gmail_id": "1a238ac4824391a7",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-009",
+  "to": "nicole@startupproduction.com",
+  "gmail_id": "1a238ac4bd8823b0",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-011",
+  "to": "joel@jmusina.com",
+  "gmail_id": "1a238ac4dab18103",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-012",
+  "to": "aaron@hockemeyer.dev",
+  "gmail_id": "1a238ac4da78a4ad",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-016",
+  "to": "ethan@himkacreative.com",
+  "gmail_id": "1a238ac4fe975bb8",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-019",
+  "to": "juliana@pipermache.com",
+  "gmail_id": "1a238ac5079551a1",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-020",
+  "to": "tanner.bell14@gmail.com",
+  "gmail_id": "1a238ac53a876aab",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-022",
+  "to": "itsmichele@omg.lol",
+  "gmail_id": "1a238ac55b982025",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-023",
+  "to": "jude@micah77.org",
+  "gmail_id": "1a238ac57545f67a",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
+ },
+ {
+  "id": "ag-025",
+  "to": "john@designedbyjohn.com",
+  "gmail_id": "1a238ac59ecdc067",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false
  }
 ]

@@ -233,5 +233,50 @@
   "sent_at": "2026-12-02T14:27Z",
   "replied": false,
   "followed_up": false
+ },
+ {
+  "id": "smith-carver-plumbing-frederick",
+  "to": "Sandcplumbingheatingdrain@gmail.com",
+  "subject": "A new website for Smith & Carver Plumbing (preview inside)",
+  "gmail_id": "1a238ab72f6b350f",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "north-park-imports-san-diego",
+  "to": "northparkimports@gmail.com",
+  "subject": "A new website for North Park Imports (preview inside)",
+  "gmail_id": "1a238ab758071aa7",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "henrys-auto-repair-freedom",
+  "to": "henrysautorepair831@gmail.com",
+  "subject": "A new website for Henry's Auto Repair (preview inside)",
+  "gmail_id": "1a238ab740102f65",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "kau-auto-repair-naalehu",
+  "to": "kauautorepair@gmail.com",
+  "subject": "A new website for Ka'u Auto Repair And Towing (preview inside)",
+  "gmail_id": "1a238ab769c041f3",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "garcias-auto-repair-federal-heights",
+  "to": "garciasautorepair558@gmail.com",
+  "subject": "A new website for Garcia's Auto Repair LLC (preview inside)",
+  "gmail_id": "1a238ab784a00be5",
+  "sent_at": "2026-12-02T21:32Z",
+  "replied": false,
+  "followed_up": false
  }
 ]
