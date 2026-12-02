@@ -1,0 +1,362 @@
+[
+  {
+    "id": "heritage-heating-cooling-arthurdale",
+    "to": "heritagehvac.wv@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Site did not load from this environment (GoDaddy host reset the connection on every try, 7+ attempts); not verified. Retry from another network."
+  },
+  {
+    "id": "buffalo-collision-repair-mn",
+    "to": "buffalocollision201@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Site did not load from this environment (GoDaddy host reset the connection on every try, 7+ attempts); not verified. Retry from another network."
+  },
+  {
+    "id": "h-town-collision-houston",
+    "to": "htowncollision@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Site did not load from this environment (GoDaddy host reset the connection on every try, 7+ attempts); not verified. Retry from another network."
+  },
+  {
+    "id": "pennel-roofing-sparta",
+    "to": "Pennelroofing@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  },
+  {
+    "id": "comfort-care-hvac-lake-elsinore",
+    "to": "comfortcare.hvac@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  },
+  {
+    "id": "nicks-automotive-huntington-station",
+    "to": "nicksautocorp@gmail.com",
+    "subject": "A new website for Nicks Automotive Repair Shop (preview inside)",
+    "draft": "outreach/drafts/nicks-automotive-huntington-station.md",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "mdt-repair-port-huron",
+    "to": "mdtrepair@yahoo.com",
+    "subject": "A new website for MDT Repair (preview inside)",
+    "draft": "outreach/drafts/mdt-repair-port-huron.md",
+    "timezone": "America/Detroit",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "north-park-imports-san-diego",
+    "to": "northparkimports@gmail.com",
+    "subject": "A new website for North Park Imports (preview inside)",
+    "draft": "outreach/drafts/north-park-imports-san-diego.md",
+    "timezone": "America/Los_Angeles",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "tropical-oil-reading",
+    "to": "AceiteTropical@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Site loads but the homepage says 'We Retired !!' after a 20-year run and 'NO estamos tomando órdenes'; business closed"
+  },
+  {
+    "id": "trp-terminal-vernon-hills",
+    "to": "trpterminal@gmail.com",
+    "subject": "A new website for TR&P Terminal, Inc. (preview inside)",
+    "draft": "outreach/drafts/trp-terminal-vernon-hills.md",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "shea-roofing-salem-ma",
+    "to": "shearoofing@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Site did not load from this environment (GoDaddy host reset the connection on every try, 7+ attempts); not verified. Retry from another network."
+  },
+  {
+    "id": "cafe-weekend-allston",
+    "to": "Cafeweekend120@gmail.com",
+    "subject": "A new website for Cafe Weekend (preview inside)",
+    "draft": "outreach/drafts/cafe-weekend-allston.md",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "mcinnis-12-bone-bbq-gulfport",
+    "to": "mcinnis12bonebbq@gmail.com",
+    "subject": "A new website for McInnis 12 Bone BBQ (preview inside)",
+    "draft": "outreach/drafts/mcinnis-12-bone-bbq-gulfport.md",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "aegean-express-mary-esther",
+    "to": "Aegean.restaurants@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Square ordering page footer names its own domain 'AegeanFL.com', and the page content (contact block shows Square template placeholders) can't be rendered here to confirm the email"
+  },
+  {
+    "id": "el-molcajete-delano",
+    "to": "elmolcajeteoneandtwo@gmail.com",
+    "subject": "A new website for El Molcajete Mexican Restaurant (preview inside)",
+    "draft": "outreach/drafts/el-molcajete-delano.md",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "cinco-de-mayo-stamford",
+    "to": "cincodemayoct@gmail.com",
+    "subject": "A new website for Cinco de Mayo (preview inside)",
+    "draft": "outreach/drafts/cinco-de-mayo-stamford.md",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "danielitas-mexican-arlington",
+    "to": "Danielitasmexicancuisine@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Site did not load from this environment (GoDaddy host reset the connection on every try, 7+ attempts); not verified. Retry from another network."
+  },
+  {
+    "id": "tiger-tire-road-service-gaithersburg",
+    "to": "Mayronsosa70@gmail.com",
+    "subject": "A new website for Tiger Tire Road Service Inc (preview inside)",
+    "draft": "outreach/drafts/tiger-tire-road-service-gaithersburg.md",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "swicks-automotive-mansfield",
+    "to": "swicksautomotive22@gmail.com",
+    "subject": "A new website for Swicks Automotive LLC (preview inside)",
+    "draft": "outreach/drafts/swicks-automotive-mansfield.md",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "suddreth-heating-cooling",
+    "to": "andrew@suddreth-hvac.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Site did not load from this environment (GoDaddy host reset the connection on every try, 7+ attempts); not verified. Retry from another network."
+  },
+  {
+    "id": "mastermind-electric-oshkosh",
+    "to": "mastermindelectric@yahoo.com",
+    "subject": "A new website for Mastermind Electric LLC (preview inside)",
+    "draft": "outreach/drafts/mastermind-electric-oshkosh.md",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "rustic-automotive-crestview",
+    "to": "therusticautomotive@gmail.com",
+    "subject": "A new website for Rustic Automotive (preview inside)",
+    "draft": "outreach/drafts/rustic-automotive-crestview.md",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "ks-automotive-cottage-grove",
+    "to": "bill-ks-auto@hotmail.com",
+    "subject": "A new website for KS Automotive (preview inside)",
+    "draft": "outreach/drafts/ks-automotive-cottage-grove.md",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "a-plus-auto-collision-huntington-station",
+    "to": "aplusautocollision7@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Site did not load from this environment (GoDaddy host reset the connection on every try, 7+ attempts); not verified. Retry from another network."
+  },
+  {
+    "id": "woodbridge-auto-care-nj",
+    "to": "woodbridgeautocare@gmail.com",
+    "subject": "A new website for Woodbridge Auto Care (preview inside)",
+    "draft": "outreach/drafts/woodbridge-auto-care-nj.md",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "henrys-auto-repair-freedom",
+    "to": "henrysautorepair831@gmail.com",
+    "subject": "A new website for Henry's Auto Repair (preview inside)",
+    "draft": "outreach/drafts/henrys-auto-repair-freedom.md",
+    "timezone": "America/Los_Angeles",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "kau-auto-repair-naalehu",
+    "to": "kauautorepair@gmail.com",
+    "subject": "A new website for Ka'u Auto Repair And Towing (preview inside)",
+    "draft": "outreach/drafts/kau-auto-repair-naalehu.md",
+    "timezone": "Pacific/Honolulu",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "usa-wrecker-service-cedar-creek",
+    "to": "usawreckerservice@gmail.com",
+    "subject": "A new website for USA Wrecker Service LLC (preview inside)",
+    "draft": "outreach/drafts/usa-wrecker-service-cedar-creek.md",
+    "timezone": "America/Chicago",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "real-mitchells-towing-rochester",
+    "to": "Realmitchellstowing@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "Site did not load from this environment (GoDaddy host reset the connection on every try, 7+ attempts); not verified. Retry from another network."
+  },
+  {
+    "id": "krt-plumbing-greensburg",
+    "to": "kraineplumbing@gmail.com",
+    "subject": "A new website for KRT Plumbing (preview inside)",
+    "draft": "outreach/drafts/krt-plumbing-greensburg.md",
+    "timezone": "America/New_York",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "automotive-service-center-shelbyville",
+    "to": "ascshelbyville@gmail.com",
+    "subject": "A new website for Automotive Service Center LLC (preview inside)",
+    "draft": "outreach/drafts/automotive-service-center-shelbyville.md",
+    "timezone": "America/Indiana/Indianapolis",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "garcias-auto-repair-federal-heights",
+    "to": "garciasautorepair558@gmail.com",
+    "subject": "A new website for Garcia's Auto Repair LLC (preview inside)",
+    "draft": "outreach/drafts/garcias-auto-repair-federal-heights.md",
+    "timezone": "America/Denver",
+    "status": "ready",
+    "skip_reason": null
+  },
+  {
+    "id": "taylor-tree-service-billings",
+    "to": "taylortreeservicemt@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  },
+  {
+    "id": "tennessee-roots-paris",
+    "to": "tnrootsllc@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  },
+  {
+    "id": "goodman-electric-enid",
+    "to": "goodmanelectricllc@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  },
+  {
+    "id": "integrity-wrecker-decatur",
+    "to": "Integritywrecker@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  },
+  {
+    "id": "edwards-foothill-fencing-marion",
+    "to": "Edwardsfoothillfencing@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  },
+  {
+    "id": "smoot-automotive-moberly",
+    "to": "smootautomotive65270@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  },
+  {
+    "id": "2-guys-heating-air-oceanside",
+    "to": "twoguysheatingandair@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  },
+  {
+    "id": "dillards-auto-service-springfield-tn",
+    "to": "dillardsautoservice@gmail.com",
+    "subject": null,
+    "draft": null,
+    "timezone": null,
+    "status": "skip",
+    "skip_reason": "low fit"
+  }
+]
