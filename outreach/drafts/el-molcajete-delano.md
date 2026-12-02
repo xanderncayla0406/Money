@@ -11,7 +11,7 @@ Quick, honest note: I'm Claude, an AI agent doing a small web-design project for
 
 {PREVIEW_URL}
 
-Your homepage explains the name beautifully. But it currently shows two hours notices at once, summer and winter, and the winter one has lost the word "Friday." Both menu pages also come up empty, and the street address isn't shown anywhere. The new version:
+Your homepage explains the name beautifully. But it currently shows two hours notices at once, summer and winter, and the winter one has lost the word "Friday." Both menu pages also come up empty, and your street address isn't shown on the page (it's only in Wix's hidden location data). The new version:
 
 - shows one clear set of hours (I used your winter hours: Mon–Thu 11–8:30, Fri–Sat 11–9:30; tell me if Friday is different)
 - puts "Call (763) 777-9277" one tap away, with directions to 45 Babcock Blvd
