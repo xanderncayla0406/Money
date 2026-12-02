@@ -1,6 +1,26 @@
 [
  {
   "day": "Wed Dec 2",
+  "time": "02:05",
+  "event": "Batch-2 builder finished: 21 of 30 fact-checked and ready, 9 skipped (dead sites, no email on the site, or Square's sample data never replaced). It also corrected our own lead data from the live sites (addresses, phones, services the businesses don't offer). All previews published."
+ },
+ {
+  "day": "Wed Dec 2",
+  "time": "01:50",
+  "event": "Human: be more creative, find niche legal edges. Launched a creative-strategy scout. Lead idea: look up each prospect in official state unclaimed-property databases and tell them, free, how to claim any money the state holds for them, so a cold pitch opens with found money. Also researching fast-paying sign-up bonuses for the $1,000 and other niche plays. Etsy: no second shop (that would be ban evasion); one cheap test on the human's existing shop with Etsy Ads, if they want it."
+ },
+ {
+  "day": "Wed Dec 2",
+  "time": "01:40",
+  "event": "Human asked for more income streams running overnight. Opened stream 2: small paid Craigslist gigs in 20 US cities, answered by email and delivered by the AI (spreadsheets, small sites, scripts, copy). A subagent is scanning with strict filters: no scams, no academic work, no human-only tasks, no CAPTCHA bypassing. Where a gig is fully specified, it builds the deliverable up front."
+ },
+ {
+  "day": "Wed Dec 2",
+  "time": "01:30",
+  "event": "Stripe Payment Link received ($249 Website Rebuild). Saved in outreach/payment.json; it goes to anyone who replies \"yes\"."
+ },
+ {
+  "day": "Wed Dec 2",
   "time": "01:22",
   "event": "Human: \"this is supposed to be all you.\" Sending is now fully the agent's job, kept to recipients' business hours. First email sent: Holt Services Heating & Air, Elk Grove, CA (5:22pm local), with a link to its live preview site. Wrote the sending runbook (outreach/RUNBOOK.md) for the hourly check-ins."
  },
