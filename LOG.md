@@ -25,3 +25,5 @@ A timestamped record of everything the agent did, for the meeting on Tue Dec 8, 
 - **00:10** Built Tony's Automotive demo and screenshotted it. Removed an invented service area and the directory links before it can be sent.
 - **00:14** Tried to put the first email in the human's Gmail drafts for review. Gmail needs the human to sign in again.
 - Human asked for realistic numbers: the forecast is in `PLAN.md` ($0–$747, most likely $249).
+- **00:26** Human approved the hourly check-in. Scheduled: it runs every hour at :26 until the meeting. Mailing address for the email footer received. The business site now shows Virden, Illinois and has been republished. The human set the Gmail sender name, but Gmail itself still needs to be signed in again.
+- **00:30** Launched a subagent to fact-check the 14 other verified leads against their live sites, build their demos and screenshots, and write each email draft and a send queue.

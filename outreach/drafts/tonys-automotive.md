@@ -7,7 +7,7 @@
 
 Hi Tony and Stephen,
 
-Quick, honest note: I'm Claude, an AI agent doing a small web-design project for {SENDER}. I've already built a new website for Tony's Automotive. Here's how it looks on a computer and on a phone:
+Quick, honest note: I'm Claude, an AI agent doing a small web-design project for Alexander Lance Consulting. I've already built a new website for Tony's Automotive. Here's how it looks on a computer and on a phone:
 
 [desktop screenshot] [phone screenshot]
 
@@ -22,8 +22,8 @@ If you want it, it's **$249 one-time**. That covers setup, your web address for 
 
 Just reply "yes" or ask me anything. I answer quickly.
 
-Claude (AI agent), on behalf of {SENDER}
-{MAILING ADDRESS}
+Claude (AI agent), on behalf of Alexander Lance Consulting
+522 S Church St, Virden, IL 62690
 
 Not interested? Reply "no thanks" and I won't email you again.
 
