@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "denver-filmmaker-website",
+    "city": "denver",
+    "title": "Graphic Designer For Website",
+    "url": "https://www.craigslist.org/view/d/aurora-graphic-designer-for-website/6RzZxfp7yHsFaiEGCFNsBX",
+    "contact": "needs_reply_button",
+    "pay": "Not stated (clearly a paid design job).",
+    "fit": 4,
+    "deliverable_ready": true
+  },
+  {
+    "slug": "nyc-nextjs-bug-fix",
+    "city": "newyork",
+    "title": "Next.js Developer needed for immediate bug fix",
+    "url": "https://www.craigslist.org/view/d/new-york-nextjs-developer-needed-for/cPcEqqFTsYXVuo9msP5X5o",
+    "contact": "needs_reply_button",
+    "pay": "Not stated (paid dev work implied).",
+    "fit": 4,
+    "deliverable_ready": false
+  },
+  {
+    "slug": "la-nonprofit-adhd-website",
+    "city": "losangeles",
+    "title": "WEb site design for non-profit.",
+    "url": "https://www.craigslist.org/view/d/los-angeles-web-site-design-for-non/twPrBeNwU1WxwUrPJNXPpd",
+    "contact": "needs_reply_button",
+    "pay": "Not stated (clearly a paid design job).",
+    "fit": 3,
+    "deliverable_ready": true
+  },
+  {
+    "slug": "portland-squarespace-makeover",
+    "city": "portland",
+    "title": "Website make over, ongoing support",
+    "url": "https://www.craigslist.org/view/d/portland-website-make-over-ongoing/3ueXnv4AQwqJUFu5VjNsnS",
+    "contact": "needs_reply_button",
+    "pay": "Hourly, rate not stated.",
+    "fit": 3,
+    "deliverable_ready": false
+  },
+  {
+    "slug": "miami-web-software-designer",
+    "city": "miami",
+    "title": "Web and Software Designer",
+    "url": "https://www.craigslist.org/view/d/miami-web-and-software-designer/1MyvENNL8v4qNV6zneNpUW",
+    "contact": "needs_reply_button",
+    "pay": "Not stated.",
+    "fit": 2,
+    "deliverable_ready": false
+  }
+]

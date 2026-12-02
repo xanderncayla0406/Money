@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[Your Name] | Filmmaker</title>
+<meta name="description" content="[Your Name] is a filmmaker based in Denver, Colorado. Short films, music videos and commercial work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0b0c; --panel:#141416; --ink:#f2efe9; --muted:#a19d96; --line:#2a2a2e; --accent:#e0a64b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:10;background:rgba(11,11,12,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-family:"Bebas Neue",sans-serif;font-size:28px;letter-spacing:2px;text-decoration:none}
+  nav ul{display:flex;gap:24px;list-style:none;font-size:14px;text-transform:uppercase;letter-spacing:1.5px}
+  nav ul a{text-decoration:none;color:var(--muted)}
+  nav ul a:hover{color:var(--ink)}
+  .hero{position:relative;min-height:86vh;display:flex;align-items:flex-end;padding:0 0 72px;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+     radial-gradient(ellipse at 70% 30%,rgba(224,166,75,.28),transparent 55%),
+     linear-gradient(180deg,#1d1a16 0%,#0b0b0c 90%);}
+  /* Replace the gradient above with your reel: <video autoplay muted loop playsinline src="reel.mp4"> */
+  .hero .wrap{position:relative}
+  .eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:3px;font-size:13px;font-weight:600}
+  h1{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:clamp(56px,12vw,150px);line-height:.9;margin:12px 0 18px}
+  .lede{max-width:560px;color:var(--muted);font-size:18px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-block;padding:13px 22px;border:1px solid var(--ink);text-decoration:none;font-size:14px;letter-spacing:1.5px;text-transform:uppercase}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#111;font-weight:600}
+  section{padding:88px 0;border-top:1px solid var(--line)}
+  h2{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:48px;letter-spacing:1px;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:36px}
+  .reel{aspect-ratio:16/9;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);text-align:center;padding:20px}
+  .reel iframe{width:100%;height:100%;border:0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+  .film{background:var(--panel);border:1px solid var(--line)}
+  .still{aspect-ratio:2.39/1;background:linear-gradient(135deg,#2b2520,#151517);position:relative}
+  .still span{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+  .film .meta{padding:16px 18px 20px}
+  .film h3{font-size:18px;font-weight:600}
+  .film p{color:var(--muted);font-size:14px}
+  .tag{display:inline-block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+  .about{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:center}
+  .portrait{aspect-ratio:4/5;background:linear-gradient(160deg,#2d2822,#121214);border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);font-size:13px}
+  .about p{color:var(--muted);margin-bottom:14px}
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:8px}
+  .svc{border:1px solid var(--line);padding:22px;background:var(--panel)}
+  .svc h3{font-size:16px;margin-bottom:6px}
+  .svc p{color:var(--muted);font-size:14px}
+  .laurels{display:flex;flex-wrap:wrap;gap:14px 32px;color:var(--muted);font-size:14px;letter-spacing:1px;text-transform:uppercase}
+  form{display:grid;gap:14px;max-width:620px}
+  label{font-size:13px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+  input,textarea,select{width:100%;margin-top:6px;background:var(--panel);border:1px solid var(--line);color:var(--ink);padding:12px;font:inherit}
+  textarea{min-height:130px}
+  button{cursor:pointer}
+  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  @media(max-width:760px){
+    nav ul{gap:14px;font-size:12px}
+    nav ul li.hide-sm{display:none}
+    .about{grid-template-columns:1fr}
+    section{padding:64px 0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav>
+    <a class="logo" href="#top">[YOUR NAME]</a>
+    <ul>
+      <li><a href="#reel">Reel</a></li>
+      <li><a href="#work">Work</a></li>
+      <li class="hide-sm"><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav></div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Filmmaker · Denver, Colorado</div>
+      <h1>Stories told<br>in light.</h1>
+      <p class="lede">Writer, director and cinematographer making short films, music videos and branded work across the Front Range and beyond.</p>
+      <div class="btns">
+        <a class="btn primary" href="#reel">Watch the reel</a>
+        <a class="btn" href="#contact">Start a project</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="reel">
+    <div class="wrap">
+      <h2>Reel</h2>
+      <p class="sub">Two minutes of recent work.</p>
+      <div class="reel">
+        <!-- Paste your Vimeo or YouTube embed here, e.g.
+        <iframe src="https://player.vimeo.com/video/XXXXXXX" allow="autoplay; fullscreen" allowfullscreen></iframe> -->
+        Your Vimeo / YouTube reel goes here
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <p class="sub">Click any title to watch. (Replace these with your projects, stills and links.)</p>
+      <div class="grid">
+        <article class="film"><div class="still"><span>Still: Film one</span></div><div class="meta"><div class="tag">Short film · 2026</div><h3>[Film Title One]</h3><p>One-line logline. Director / DP. Festival or screening note.</p></div></article>
+        <article class="film"><div class="still" style="background:linear-gradient(135deg,#1e2a2c,#111214)"><span>Still: Film two</span></div><div class="meta"><div class="tag">Music video · 2025</div><h3>[Artist, "Song"]</h3><p>One-line description of the concept and your role.</p></div></article>
+        <article class="film"><div class="still" style="background:linear-gradient(135deg,#2c2120,#121113)"><span>Still: Film three</span></div><div class="meta"><div class="tag">Documentary · 2025</div><h3>[Documentary Title]</h3><p>One-line description. Where it played or who it was made for.</p></div></article>
+        <article class="film"><div class="still" style="background:linear-gradient(135deg,#25261c,#121212)"><span>Still: Film four</span></div><div class="meta"><div class="tag">Commercial · 2025</div><h3>[Brand / Client]</h3><p>One-line description of the spot and the result.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="portrait">Your portrait / on-set photo</div>
+      <div>
+        <h2>About</h2>
+        <p>[Your Name] is a Denver-based filmmaker drawn to small, human stories set against big Western landscapes. [Two or three sentences about your background, influences and what you care about as a storyteller.]</p>
+        <p>[One sentence on gear, crew or collaborators, e.g. "I work with a small, nimble crew and can scale up for larger productions."]</p>
+        <div class="services">
+          <div class="svc"><h3>Narrative &amp; shorts</h3><p>Writing, directing and shooting short-form fiction.</p></div>
+          <div class="svc"><h3>Music videos</h3><p>Concept to final grade for artists and labels.</p></div>
+          <div class="svc"><h3>Brand &amp; commercial</h3><p>Story-driven spots for businesses and nonprofits.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Screenings &amp; press</h2>
+      <p class="sub">Replace with your festivals, awards and press, or remove this section.</p>
+      <div class="laurels"><span>[Festival Name] · Official Selection</span><span>[Festival Name] · Best Short</span><span>[Publication] · Feature</span></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Let's make something</h2>
+      <p class="sub">Tell me about your project and I'll get back to you within two business days.</p>
+      <!-- On Netlify this form works as-is (data-netlify). Elsewhere, point action= at Formspree or similar. -->
+      <form name="contact" method="POST" data-netlify="true">
+        <label>Name<input name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Project type
+          <select name="type"><option>Short film</option><option>Music video</option><option>Commercial / brand</option><option>Other</option></select>
+        </label>
+        <label>Tell me about it<textarea name="message" required></textarea></label>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 [Your Name]. All rights reserved.</span>
+    <span><a href="mailto:you@example.com">you@example.com</a> · <a href="https://instagram.com/">Instagram</a> · <a href="https://vimeo.com/">Vimeo</a></span>
+  </div>
+</footer>
+</body>
+</html>
