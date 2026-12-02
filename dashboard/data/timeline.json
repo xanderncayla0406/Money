@@ -1,6 +1,26 @@
 [
  {
   "day": "Wed Dec 2 (overnight)",
+  "time": "13:28",
+  "event": "8:30am Eastern wave: 12 emails sent to East Coast businesses, including Tony's Automotive (sent from the draft the human approved), KRT Plumbing (whose site still sends customers to another plumber's email and phone) and 4 food businesses with the holiday pre-order add-on. 19 sent in total. Central-time wave next hour. Still no replies to the 7 West Coast emails."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
+  "time": "11:27",
+  "event": "Overnight check-ins (06:26, 09:26, 11:26 UTC; delivered late while the session was paused): no replies, no bounces, no payments. Next sends start at 13:00 UTC (8am Eastern)."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
+  "time": "05:44",
+  "event": "Human asked for a creative overnight move. Added two zero-cost upgrades to the offer: (1) a holiday pre-order form in every food business's email (December is peak pre-order season for trays, pies and catering), and (2) a $50 referral reward, paid only out of a completed sale, in every reply."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
+  "time": "05:23",
+  "event": "Craigslist scan finished: 1,821 posts across 20 cities, about 110 read in full, 5 real gigs kept (Denver portfolio site, NYC Next.js bug fix, LA nonprofit site, Portland Squarespace refresh, Miami web dev). Almost everything else was spam, fee-to-join writing schemes, fake-review jobs or human-only work. All 5 can only be reached through Craigslist's reply button (CAPTCHA), so the human will click it and pass along the relay addresses; the agent writes and sends. Sample builds for 2 are ready."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
   "time": "05:20",
   "event": "Batch-3 builder finished: 20 ready, 20 skipped (one has retired, 8 GoDaddy sites wouldn't load from here, 10 low fit). Best hook in the batch: a plumber whose site still sends customers to a *different* plumbing company's email and phone. 55 businesses now have a fact-checked demo and email ready; 7 sent. Previews published."
  },

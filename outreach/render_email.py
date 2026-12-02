@@ -16,8 +16,9 @@ body = body.replace("{PREVIEW_URL}", url).replace("**", "")
 FOOD = {"restaurant", "cafe", "bakery"}
 lead = next((x for f in sorted((root / "leads").glob("websites*.json")) for x in json.loads(f.read_text()) if x["id"] == lid), {})
 if lead.get("niche") in FOOD and "holiday pre-order" not in body:
+    what = "trays, pies or cakes" if lead.get("niche") == "bakery" else "party trays or catering"
     body = body.replace("\n\nIf you want it, it's $249",
-        "\n- for December: a holiday pre-order form, so customers can order trays, pies or catering online and each order lands in your inbox\n\nIf you want it, it's $249", 1)
+        f"\n- for December: a holiday pre-order form, so customers can order {what} online and each order lands in your inbox\n\nIf you want it, it's $249", 1)
 assert url in body and "[desktop" not in body and "{" not in body, "template not filled"
 if "--sent" in sys.argv:
     p = root / "outreach/sent.json"; sent = json.loads(p.read_text())
