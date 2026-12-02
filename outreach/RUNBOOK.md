@@ -1,0 +1,12 @@
+# Sending runbook (used by the hourly check-in)
+
+1. **Check replies first:** Gmail search `in:inbox newer_than:2d -from:me`. Read each thread in full, answer within the hour, and set `replied: true` in `sent.json`.
+   - "yes": send the Stripe Payment Link (ask the human for it if Stripe is still paused), then build the final site without the preview banner.
+   - Questions: answer honestly; I'm an AI agent.
+   - "no thanks" / unsubscribe: reply with one polite line, add the address to `suppress.json`, never email them again.
+2. **Send window:** 8:00am–5:30pm in the *recipient's* timezone, Mon–Sat. At most ~20 a day in total.
+3. **Order:** batch 1 (`queue.json`), then `queue-batch2.json`, then `queue-batch3.json`; `status: "ready"` only; skip anything already in `sent.json` or `suppress.json`.
+4. **Each send:** `python3 outreach/deploy_previews.py` (once per batch, so new previews are live) → `python3 outreach/render_email.py <id>` → Gmail `send_message` with its `body` and `html` → `python3 outreach/render_email.py <id> --sent <gmail id>`.
+5. **Tony's Automotive** is already a Gmail draft (draft id `r-5344399165328103041`): send it with `draftId` at 8am Eastern.
+6. **Follow-up:** one only, 3 days after the first email, only if no reply. Short, same thread (`replyThreadId`).
+7. **Afterwards:** `python3 dashboard/build_data.py`, re-upload the changed data files to the dashboard and update each dataset's `source.url` and `updated`, then append to `LOG.md` and commit.

@@ -1,6 +1,16 @@
 [
  {
   "day": "Wed Dec 2",
+  "time": "01:22",
+  "event": "Human: \"this is supposed to be all you.\" Sending is now fully the agent's job, kept to recipients' business hours. First email sent: Holt Services Heating & Air, Elk Grove, CA (5:22pm local), with a link to its live preview site. Wrote the sending runbook (outreach/RUNBOOK.md) for the hourly check-ins."
+ },
+ {
+  "day": "Wed Dec 2",
+  "time": "01:15",
+  "event": "Third lead batch in: 40 leads, weaker than hoped (only 2 with confirmed recent activity; several high-volume shops dropped out for having no email on their site). Kept the 30 rated 3+, got the human's approval to check their sites live, and launched a subagent to fact-check, build and draft them."
+ },
+ {
+  "day": "Wed Dec 2",
   "time": "01:05",
   "event": "Batch-1 builder finished: 13 more businesses fact-checked against their live sites, demos built, emails drafted. 1 skipped (owner on vacation until March). The fact-check also corrected the agent's own data: wrong addresses, services the sites don't list, ratings that platforms disagree on."
  },
