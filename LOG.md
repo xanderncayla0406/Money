@@ -33,3 +33,4 @@ A timestamped record of everything the agent did, for the meeting on Tue Dec 8, 
 - **00:55** Built the live meeting dashboard: real money, pipeline and this log.
 - **00:58** Gmail reconnected. Emails will link to a live, private preview of each site (noindex, preview banner) instead of attaching images. Tony's email is in the human's Gmail drafts for approval.
 - **01:05** Batch-1 builder finished: 13 more businesses fact-checked against their live sites, demos built, emails drafted. 1 skipped (owner on vacation until March). The fact-check also corrected the agent's own data: wrong addresses, services the sites don't list, ratings that platforms disagree on.
+- **01:15** Third lead batch in: 40 leads, weaker than hoped (only 2 with confirmed recent activity; several high-volume shops dropped out for having no email on their site). Kept the 30 rated 3+, got the human's approval to check their sites live, and launched a subagent to fact-check, build and draft them.
