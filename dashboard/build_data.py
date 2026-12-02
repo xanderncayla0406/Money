@@ -23,12 +23,14 @@ for f in sorted((root / "leads").glob("websites*.json")):
 checked = [x for x in leads if (x.get("live_check") or {}).get("site_loads") and x.get("status") != "skip"]
 built = [x for x in checked if (root / "sites" / "out" / x["id"] / "index.html").exists()]
 sent = json.loads((root / "outreach" / "sent.json").read_text())
+ap = root / "outreach" / "agency-sent.json"
+sent += json.loads(ap.read_text()) if ap.exists() else []
 replies = [s for s in sent if s.get("replied")]
 pipeline = [
     {"stage": "Businesses researched", "count": len(leads), "note": "Free-builder site + email published on it"},
     {"stage": "Checked live", "count": len(checked), "note": "Site loads and shows the email; facts verified"},
     {"stage": "Demo sites built", "count": len(built), "note": "Personalized site + screenshots ready"},
-    {"stage": "Emails sent", "count": len(sent), "note": "AI disclosed, opt-out included"},
+    {"stage": "Emails sent", "count": len(sent), "note": "Businesses + web designers; AI disclosed, opt-out included"},
     {"stage": "Replies", "count": len(replies), "note": "Any answer, including no"},
     {"stage": "Sales", "count": len(ledger["money_in"]), "note": "$249 paid via Stripe"},
 ]
