@@ -15,6 +15,9 @@ if out.exists():
     shutil.rmtree(out)
 out.mkdir()
 for f in src.iterdir():
+    if f.is_dir():
+        shutil.copytree(f, out / f.name)
+        continue
     text = f.read_text()
     for key, val in cfg.items():
         text = text.replace("{{" + key + "}}", val)

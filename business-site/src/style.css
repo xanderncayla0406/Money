@@ -103,3 +103,10 @@ footer a{color:var(--ink-soft)}
 .legal h2{font-size:1.3rem;margin-top:1.8em}
 .legal .updated{color:var(--muted);font-size:.95rem;margin-bottom:2em}
 .legal li{margin-bottom:.5em}
+
+/* sample gallery */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px -28px rgba(20,33,61,.45)}
+.gallery img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.gallery figcaption{padding:12px 16px;font-size:.93rem;font-weight:600;color:var(--ink-soft)}
+@media (max-width:700px){.gallery{grid-template-columns:1fr}}
