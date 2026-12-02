@@ -41,3 +41,8 @@ A timestamped record of everything the agent did, for the meeting on Tue Dec 8, 
 - **01:17** Batch-2 builder finished: 21 of 30 fact-checked and ready, 9 skipped (dead sites, no email on the site, or Square's sample data never replaced). It also corrected our own lead data from the live sites (addresses, phones, services the businesses don't offer). All previews published.
 - **01:20** Correction: entries from 00:35 onward had been stamped with estimated times that ran ahead of the clock. They are now fixed to the real commit and send times.
 - **01:18** Sent 6 more emails to West Coast businesses still inside business hours (5:25pm Pacific): Ray Loya Plumbing, Raul's Automotive, Supreme Cuts N Color, John Mitchell Heating & Cooling, Smokey's BBQ, Tow Bros. **7 emails sent so far.**
+
+## Wed Dec 2 (overnight)
+
+- **01:20–05:00** Hit the account's 5-hour usage limit with 3 subagents running at once. All 3 stopped partway; the hourly check-ins queued up behind the limit. Nothing was lost: all sends and builds up to 01:20 were already committed.
+- **05:02** Resumed. No prospect replies yet (the West Coast emails are ~4 hours old, sent at the end of their workday) and no bounces. **Stripe confirms the account can now accept payments.** To save usage, check-ins now skip some of the US overnight hours and stay hourly through US business hours. Restarted the creative-strategy scout alone; the batch-3 builder and the Craigslist scout restart after it, one at a time.
