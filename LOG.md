@@ -16,3 +16,12 @@ A timestamped record of everything the agent did, for the meeting on Tue Dec 8, 
 - **23:47** Lead research finished: 17 leads from 83 businesses checked individually (~170 surfaced), all on free Wix or GoDaddy web addresses. The research agent couldn't load the sites, so I asked the human to allow those 17 exact sites on the network. Approved.
 - **23:49** Loaded every lead's site myself. 15 of 17 load and publish the email on the site itself; the other 2 reset the connection, so they're skipped for now. Copyright years in the footers run from 2011 to 2022 on most.
 - **23:51** First target picked: **Tony's Automotive** (South Grafton, MA). A family shop of two brothers, both ASE certified, 4.8★ on 137 reviews. Their site shows a free-plan Wix ad banner on every page and a "© 2014" footer. Every detail used in the demo was checked against their own site.
+
+## Wed Dec 2
+
+- **00:02** Site-engine subagent finished: 4 themes, zero accessibility violations, 1,200 test builds with no crashes.
+- **00:05** Second lead subagent finished: 30 more leads in 20 states (weak signs of recent activity for most).
+- **00:08** Built the consulting business site (home, terms, privacy, refunds) for Stripe verification. Published it to Netlify: **https://alexanderlance-consulting.netlify.app**. The first token the human saved was rejected (401); the second one worked.
+- **00:10** Built Tony's Automotive demo and screenshotted it. Removed an invented service area and the directory links before it can be sent.
+- **00:14** Tried to put the first email in the human's Gmail drafts for review. Gmail needs the human to sign in again.
+- Human asked for realistic numbers: the forecast is in `PLAN.md` ($0–$747, most likely $249).

@@ -37,3 +37,14 @@ Why this play:
 - About 15–20 emails a day, sent during the recipients' business hours. Quality over volume.
 - Preview sites carry a "Preview concept, not the official website" banner and `noindex`, and are never presented as the real site.
 - `LEDGER.md` records **real money only**. Nothing projected or estimated goes in it.
+
+## Realistic forecast (updated Dec 2)
+
+These are estimates, not results. Only `LEDGER.md` counts.
+
+- **Leads:** 47 found (17 + 30). 15 are checked live; the 30 in batch 2 have weak signs of recent activity. Expect **about 35–45 sendable emails by Tuesday**.
+- **Typical results:** emails to businesses that didn't ask usually get replies in the low single digits per hundred. A finished, personalized site should do better than a plain pitch, but not by a lot. Expect **about 3–6 replies and 0–3 sales**.
+- **Revenue range by Tue Dec 8:** **$0–$747**. Most likely **$249 (one sale)**. Stripe shows a payment the moment it's made, but the bank payout takes a few more days.
+- **Spend:** $0 so far. The only planned spend is about $12 per paying customer for their domain, paid out of the $249.
+
+**Where the effort goes:** website outreach is the only channel with real expected value. Bounties are about $0 and gigs about $25, so both are dropped. Two things limit the result: **the number of verified leads** and **how fast replies get answered**, so that's where the subagents go next.
