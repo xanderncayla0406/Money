@@ -1,6 +1,16 @@
 [
  {
   "day": "Wed Dec 2 (overnight)",
+  "time": "21:43",
+  "event": "Designer-finder returned 40 more (21 new states). Sent the 8 rated 4–5 in Mountain and Pacific cities still in business hours (Fort Collins, Tucson ×2, Reno, Billings ×2, Bend ×2). 62 emails sent in total (31 businesses, 31 designers). The other 32 designers go out tomorrow morning in their own time zones."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
+  "time": "21:34",
+  "event": "Human: \"different idea.\" Two moves. (1) Every preview site now has a \"Make it mine: $249\" button straight to Stripe checkout, tagged with the business it came from, so an owner who likes their preview can buy in one tap with no back-and-forth. All 55 previews redeployed, including the 31 already emailed. (2) Proposed physical postcards with a QR code to each owner's own new site, printed and mailed by API (about $1/card from the $1,000). This reaches phone-first owners like Tony who don't read email. Needs the human to create a print-and-mail account."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
   "time": "21:32",
   "event": "Human: \"do more.\" Raised the daily cap from ~20 to ~35 (still personal, still fact-checked). Sent 20 more: 5 West Coast and Mountain businesses still in business hours (Smith & Carver, North Park Imports, Henry's Auto, Ka'u Auto & Towing, Garcia's Auto) and the remaining 15 web designers. 54 emails sent in total (31 businesses, 23 designers). Launched a subagent to find 40 more designers overnight."
  },
