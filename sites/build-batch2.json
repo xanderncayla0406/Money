@@ -141,9 +141,9 @@
     "services": [
       "Heating & A/C installation",
       "Heating & A/C repair",
-      "Load calculations (Manual J & D)",
       "System evaluations: repair or replace",
-      "Wine cellar install & repair"
+      "Wine cellar install & repair",
+      "Load calculations (Manual J & D)"
     ],
     "hours": "Mon-Fri 8am-5pm; Sat-Sun By appointment only",
     "service_area": [
@@ -209,7 +209,7 @@
     "services": [
       "General repairs and electrical work",
       "Scheduled maintenance and tune-ups",
-      "Oil changes (lube, oil & filter)",
+      "Oil changes",
       "Engine diagnostics and overhaul",
       "Manual transmissions, transfer cases and differentials",
       "Clutch and driveline",
@@ -243,7 +243,7 @@
     "services": [
       "Auto diagnostics and repair",
       "Oil, A/C and brake checks",
-      "Tire and battery change",
+      "Tire and battery service",
       "Vehicle maintenance",
       "Engine repair and performance",
       "Transmission",
@@ -305,9 +305,9 @@
     "phone": "(707) 409-4331",
     "email": "findsmokeysbbq@gmail.com",
     "services": [
-      "Slow-smoked BBQ, smoked on site",
+      "Slow-smoked BBQ",
       "House-made BBQ sauces",
-      "Traditional BBQ comfort food",
+      "Traditional comfort food",
       "Wine"
     ],
     "hours": null,
@@ -416,8 +416,8 @@
     "services": [
       "Drain cleaning",
       "Drain repair",
-      "Broken, collapsed or shifted pipe repair",
       "Full-line camera inspection",
+      "Repair of broken or shifted pipes",
       "Grease and root blockage clearing",
       "Foreign object removal",
       "Broken pipe seal repair",
@@ -474,12 +474,11 @@
     "phone": "(618) 594-6048",
     "email": "ohsosweetbakeryandcafe@gmail.com",
     "services": [
-      "Bakery",
-      "Cafe",
+      "Baked goods",
+      "Cafe drinks",
       "Event orders",
-      "Personal and custom orders",
+      "Personal orders",
       "Free order consultations",
-      "Drinks",
       "Gift cards"
     ],
     "hours": "Mon 6am-2pm; Tue 6am-2pm; Wed 6am-2pm; Thu 6am-5:30pm; Fri 6am-5:30pm; Sat 7am-1pm; Sun Closed",
@@ -533,10 +532,11 @@
     "phone": "(434) 616-3183",
     "email": "Zgasianfusion2023@gmail.com",
     "services": [
-      "Filipino dishes: adobo, bistek, pancit, lumpia",
-      "Chinese entrées with fried rice",
-      "Hibachi entrées",
       "Sushi rolls",
+      "Hibachi entrées",
+      "Lumpia and pancit",
+      "Filipino dishes like adobo and bistek",
+      "Chinese entrées with fried rice",
       "Appetizers and soups",
       "Children's menu",
       "Filipino groceries and snacks"
@@ -610,7 +610,7 @@
     "hours": null,
     "service_area": [
       "Belle Vernon",
-      "Mon Valley"
+      "the Mon Valley"
     ],
     "years_in_business": 2013,
     "about": "Rocky Road Contracting is a general contracting company based in the Belle Vernon area of the Mon Valley, working on rehab projects and home improvements. General contractor Mark Whitmer manages each project personally and keeps clients informed and involved at every step.\n\nRocky Road is US veteran owned, gives free estimates, and puts a portion of all its earnings toward charity to help those in need.",
@@ -647,8 +647,7 @@
     "hours": "Mon-Fri 8:30am-10pm; Sat 8:30am-8pm; Sun By appointment",
     "service_area": [
       "Alice",
-      "Corpus Christi",
-      "Surrounding areas"
+      "Corpus Christi"
     ],
     "years_in_business": null,
     "about": "GMZ Mechanic Garage is a family-owned and operated repair shop with over 14 years of experience, run by owners Adrian and Celest Hinojosa. It services all types of vehicles, including diesel rigs and 18-wheelers, with computer diagnostics to find problems fast.\n\nFrom body work and transmissions to motor replacements and electrical, GMZ handles it, and it's mobile too, with roadside assistance, service calls and towing. Need help before or after business hours? Call anyway.",
