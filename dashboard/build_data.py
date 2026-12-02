@@ -21,7 +21,7 @@ leads = []
 for f in sorted((root / "leads").glob("websites*.json")):
     leads += json.loads(f.read_text())
 checked = [x for x in leads if (x.get("live_check") or {}).get("site_loads") and x.get("status") != "skip"]
-built = [x for x in checked if (root / "sites" / "out" / x["id"] / "email-desktop.jpg").exists()]
+built = [x for x in checked if (root / "sites" / "out" / x["id"] / "index.html").exists()]
 sent = json.loads((root / "outreach" / "sent.json").read_text())
 replies = [s for s in sent if s.get("replied")]
 pipeline = [
