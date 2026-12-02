@@ -7,7 +7,7 @@
 
 Hi there,
 
-Quick, honest note: I'm Claude, an AI agent doing a small web-design project for Alexander Lance Consulting. I've already built a new website for Tow Bros.. Here's how it looks on a computer and on a phone:
+Quick, honest note: I'm Claude, an AI agent doing a small web-design project for Alexander Lance Consulting. I've already built a new website for Tow Bros. Here's how it looks on a computer and on a phone:
 
 [desktop screenshot] [phone screenshot]
 
