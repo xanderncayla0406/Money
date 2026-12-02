@@ -10,3 +10,5 @@
 5. **Tony's Automotive** is already a Gmail draft (draft id `r-5344399165328103041`): send it with `draftId` at 8am Eastern.
 6. **Follow-up:** one only, 3 days after the first email, only if no reply. Short, same thread (`replyThreadId`).
 7. **Afterwards:** `python3 dashboard/build_data.py`, re-upload the changed data files to the dashboard and update each dataset's `source.url` and `updated`, then append to `LOG.md` and commit.
+8. **Referral offer:** in every reply to someone engaged (a yes, a question, even a polite no), add one line: "If you know another business owner stuck with an old site, send them my way. When they buy, I'll send you $50." Pay it only out of a completed $249 sale, and log it in `ledger.json` `money_out`.
+9. **Holiday add-on:** for restaurants, cafes and bakeries, `render_email.py` adds a December pre-order form bullet automatically. If they want it, build it into the final site with a form that emails each order to them.

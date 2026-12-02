@@ -12,6 +12,12 @@ url = json.loads((root / "outreach/preview-urls.json").read_text())[lid]
 body = re.sub(r"Here's how it looks on a computer and on a phone:\s*\n\s*\[desktop screenshot\] \[phone screenshot\]",
               "You can tap through it here, on your phone or computer:\n\n" + url, body)
 body = body.replace("{PREVIEW_URL}", url).replace("**", "")
+# Seasonal add-on for food businesses (December): a holiday pre-order form.
+FOOD = {"restaurant", "cafe", "bakery"}
+lead = next((x for f in sorted((root / "leads").glob("websites*.json")) for x in json.loads(f.read_text()) if x["id"] == lid), {})
+if lead.get("niche") in FOOD and "holiday pre-order" not in body:
+    body = body.replace("\n\nIf you want it, it's $249",
+        "\n- for December: a holiday pre-order form, so customers can order trays, pies or catering online and each order lands in your inbox\n\nIf you want it, it's $249", 1)
 assert url in body and "[desktop" not in body and "{" not in body, "template not filled"
 if "--sent" in sys.argv:
     p = root / "outreach/sent.json"; sent = json.loads(p.read_text())
