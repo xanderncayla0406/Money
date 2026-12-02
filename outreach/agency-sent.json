@@ -165,7 +165,8 @@
   "to": "carsonpayer1@whitcombwebdesign.com",
   "gmail_id": "1a238b5e919755ee",
   "sent_at": "2026-12-02T21:43Z",
-  "replied": false
+  "replied": false,
+  "bounced": true
  },
  {
   "id": "ag2-003",
