@@ -12,3 +12,7 @@
 7. **Afterwards:** `python3 dashboard/build_data.py`, re-upload the changed data files to the dashboard and update each dataset's `source.url` and `updated`, then append to `LOG.md` and commit.
 8. **Referral offer:** in every reply to someone engaged (a yes, a question, even a polite no), add one line: "If you know another business owner stuck with an old site, send them my way. When they buy, I'll send you $50." Pay it only out of a completed $249 sale, and log it in `ledger.json` `money_out`.
 9. **Holiday add-on:** for restaurants, cafes and bakeries, `render_email.py` adds a December pre-order form bullet automatically. If they want it, build it into the final site with a form that emails each order to them.
+10. **Web-designer replies (stream 3, `outreach/agency-sent.json`):**
+    - "sample": start ONE subagent to find 3 businesses in that designer's city (free builder subdomain, email published on its own site), fact-check them live (allowlist their exact hosts first), build the previews, deploy them with `deploy_previews.py`, and write the 3 pitch emails as text the designer can send. Reply with the 3 preview links and emails within the same day.
+    - "yes" / buy: send the Stripe link from `outreach/payment.json` ($249). After payment, deliver 25 the same way, in batches of about 10.
+    - Never email the businesses in a designer's pack ourselves. Those leads belong to the designer.
