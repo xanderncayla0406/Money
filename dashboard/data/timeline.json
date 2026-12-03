@@ -1,6 +1,11 @@
 [
  {
   "day": "Wed Dec 2 (overnight)",
+  "time": "15:27",
+  "event": "2 more bounces (KS Automotive's Hotmail, Stylers' Comcast address). That's 7 of 102 overall (~7%), high enough to risk Gmail flagging the account. Paused new sends for the rest of today. The remaining designer pitches resume tomorrow in a smaller batch. Still no human replies or payments. Stripe sent a routine \"optional settings for Payment Links\" email (no payment)."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
   "time": "14:28",
   "event": "4 bounces from the morning wave (MDT Repair's Yahoo address, plus 3 designer addresses taken from search snippets: CustomSite, Tide Shift, FreshBuild). All suppressed; overall bounce rate ~5%, mostly in the designer list. To protect the Gmail account, the Central designers move to the next hour. Central businesses wave: 12 sent. All 55 business demos have now been emailed. 102 emails sent in total."
  },

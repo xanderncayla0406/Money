@@ -18,5 +18,13 @@
  {
   "email": "joseph@freshbuild.co",
   "reason": "bounced"
+ },
+ {
+  "email": "bill-ks-auto@hotmail.com",
+  "reason": "bounced"
+ },
+ {
+  "email": "stylers@comcast.net",
+  "reason": "bounced"
  }
 ]

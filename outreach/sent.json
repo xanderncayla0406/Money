@@ -404,7 +404,8 @@
   "gmail_id": "1a23c4df3ddf53a3",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": false,
+  "bounced": true
  },
  {
   "id": "bazars-breakfast-bakery-hernando",
@@ -485,7 +486,8 @@
   "gmail_id": "1a23c4e0312c9977",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": false,
+  "bounced": true
  },
  {
   "id": "usa-wrecker-service-cedar-creek",
