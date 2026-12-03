@@ -1,32 +1,6 @@
 {
-  "cash": 903.5,
-  "positions": {
-    "QQQ270115C00655000/QQQ270115C00665000": {
-      "symbol": "QQQ270115C00655000/QQQ270115C00665000",
-      "ticker": "QQQ",
-      "type": "call spread",
-      "strike": 655.0,
-      "short_strike": 665.0,
-      "expiry": "2027-01-15",
-      "bid": 3.02,
-      "ask": 3.34,
-      "last": 3.09,
-      "oi": 6320,
-      "iv": 0.3221808505249023,
-      "spot": 610.260009765625,
-      "legs": 2,
-      "legs_liquid": true,
-      "max_value": 10.0,
-      "qty": 1,
-      "entry": 3.34,
-      "cost": 335.3,
-      "stop": null,
-      "opened": "2026-11-25T11:36:56-05:00",
-      "reason": "H4 research trade #2: QQQ rebound into January, sized for upside. Same base rate as trade #1 (47 de-clustered 2-day QQQ crashes with VIX above 28 since 1990: NDX up 72% of the time 18 trading days later, mean +4.3%). The path test of those crashes under the Nov 25 11:40 rule (no premium stop, take profit at 80% of width, forced exit Dec 23) favoured Jan 15 call spreads around 650/660 (EV +14%, bear periods +11%, since 2010 +13%; 53% chance of profit, 36% chance of +100% or more; -2% under the old -50% stop). 650/660 quoted 3.75, over the $350 cap, so this is the next strike up: starts paying at 655 (+7.4%), worth up to 10.00. Jan 15 expiry leaves time value at the Dec 23 exit. Risk: it can lose the whole debit and loses together with the 630/635 spread if this becomes a 2000/2008/2022-style bear leg (QQQ 10.7% below its 200-day, third crash signal in 15 sessions). Wrong if QQQ is still below ~600 after the Dec 9 Fed decision.",
-      "last_bid": 6.44,
-      "last_mark": "2026-12-03T11:09:24-05:00"
-    }
-  },
+  "cash": 1578.2,
+  "positions": {},
   "seen": [
     "https://www.trumpstruth.org/statuses/43716",
     "https://www.trumpstruth.org/statuses/43715",
@@ -203,7 +177,7 @@
     "CBMiugFBVV95cUxPaTJYN3lwQ183VWZGZEJoY2tiREpQZWVkR01uRmFOc0FmT3E3czB2RDE1M1FWdUc4d3gtYVE5enlUbk16SDBjUFgybFZOdU9jR3RyNEtLTWtDUlZpUDEzNHdUT1JMMVF1MXliVmh3Z3EzMFhmWUdOdWlrTERoOG9SM2JYX3hWUDh1N2drWG5xWkFkSm1vb1FtNlo0NjN5S3Rlc3R4N0JCclZDWXRkTmZIT0Y5Wjhidm1LWWc",
     "CBMifEFVX3lxTE5EeGZzR3NocUllYUNVNjZnbmx4V2pQTUFKTUlmQWxhYmlrWENhTVdaRkpudTRqZ0NoXzd3aTAzM2NubXpZUTlpWU82dVVpVllvOU1nWFU0bmt2RHh2R0MtM19MamJILTJ0UER6V0dBQ2ZTVEZ3aUFNdlI4ZnU"
   ],
-  "realized": 238.7999999999999,
+  "realized": 578.1999999999999,
   "started": "2026-11-23T11:55:55-05:00",
-  "equity": 1547.5
+  "equity": 1578.2
 }
