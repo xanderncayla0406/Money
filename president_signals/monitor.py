@@ -397,7 +397,7 @@ def cmd_score(a):
 def cmd_mark(a):
     s = load_state()
     today = now_et().date()
-    total = s["cash"]
+    total = 0.0  # position values; cash added after the loop so auto-exit proceeds count
     print(f"Marks as of {now_et():%Y-%m-%d %H:%M %Z} (market {market_session(now_et())})")
     for sym in list(s["positions"]):
         p = s["positions"][sym]
@@ -428,6 +428,7 @@ def cmd_mark(a):
         else:
             total += value
             p["last_bid"], p["last_mark"] = q["bid"], now_et().isoformat(timespec="seconds")
+    total += s["cash"]
     s["equity"] = total
     save_state(s)
     print(f"Equity ${total:.2f} (start ${START_CASH:.2f}, {total / START_CASH - 1:+.1%})")
