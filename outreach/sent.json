@@ -376,7 +376,8 @@
   "gmail_id": "1a23c17559e1b665",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": false,
+  "bounced": true
  },
  {
   "id": "automotive-service-center-shelbyville",
@@ -384,6 +385,114 @@
   "subject": "A new website for Automotive Service Center LLC (preview inside)",
   "gmail_id": "1a23c1757676e2be",
   "sent_at": "2026-12-03T13:29Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "permite-plattsmouth",
+  "to": "permiteco@gmail.com",
+  "subject": "A new website for Permite (preview inside)",
+  "gmail_id": "1a23c4df1353d3b4",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "stylers-family-hair-salon-shreveport",
+  "to": "stylers@comcast.net",
+  "subject": "A new website for Stylers Family Hair Salon (preview inside)",
+  "gmail_id": "1a23c4df3ddf53a3",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "bazars-breakfast-bakery-hernando",
+  "to": "bakingbazar@gmail.com",
+  "subject": "A new website for Bazar's Diner (preview inside)",
+  "gmail_id": "1a23c4df510f3cb5",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "eazys-wrecker-services-manhattan",
+  "to": "eazyswrecker@gmail.com",
+  "subject": "A new website for Eazy's Wrecker Services (preview inside)",
+  "gmail_id": "1a23c4df6dacdbae",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "oh-so-sweet-bakery-carlyle",
+  "to": "ohsosweetbakeryandcafe@gmail.com",
+  "subject": "A new website for Oh. So. Sweet. (preview inside)",
+  "gmail_id": "1a23c4df610ed0cf",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "gmz-mechanic-garage-alice",
+  "to": "gmzmechanicgaragellc@gmail.com",
+  "subject": "A new website for GMZ Mechanic Garage (preview inside)",
+  "gmail_id": "1a23c4df84474d93",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "trp-terminal-vernon-hills",
+  "to": "trpterminal@gmail.com",
+  "subject": "A new website for TR&P Terminal, Inc. (preview inside)",
+  "gmail_id": "1a23c4dfa7bc2fac",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "el-molcajete-delano",
+  "to": "elmolcajeteoneandtwo@gmail.com",
+  "subject": "A new website for El Molcajete Mexican Restaurant (preview inside)",
+  "gmail_id": "1a23c4dfd56c93d4",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "swicks-automotive-mansfield",
+  "to": "swicksautomotive22@gmail.com",
+  "subject": "A new website for Swicks Automotive LLC (preview inside)",
+  "gmail_id": "1a23c4dff3981c42",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "rustic-automotive-crestview",
+  "to": "therusticautomotive@gmail.com",
+  "subject": "A new website for Rustic Automotive (preview inside)",
+  "gmail_id": "1a23c4e01b163e29",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "ks-automotive-cottage-grove",
+  "to": "bill-ks-auto@hotmail.com",
+  "subject": "A new website for KS Automotive (preview inside)",
+  "gmail_id": "1a23c4e0312c9977",
+  "sent_at": "2026-12-03T14:28Z",
+  "replied": false,
+  "followed_up": false
+ },
+ {
+  "id": "usa-wrecker-service-cedar-creek",
+  "to": "usawreckerservice@gmail.com",
+  "subject": "A new website for USA Wrecker Service LLC (preview inside)",
+  "gmail_id": "1a23c4e04bad9eb9",
+  "sent_at": "2026-12-03T14:28Z",
   "replied": false,
   "followed_up": false
  }

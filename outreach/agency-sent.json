@@ -257,7 +257,8 @@
   "to": "joseph@freshbuild.co",
   "gmail_id": "1a23c183541dc626",
   "sent_at": "2026-12-03T13:29Z",
-  "replied": false
+  "replied": false,
+  "bounced": true
  },
  {
   "id": "ag2-023",
@@ -271,7 +272,8 @@
   "to": "bart@tideshiftdesign.com",
   "gmail_id": "1a23c18380ae7541",
   "sent_at": "2026-12-03T13:29Z",
-  "replied": false
+  "replied": false,
+  "bounced": true
  },
  {
   "id": "ag2-029",
@@ -299,7 +301,8 @@
   "to": "hello@customsite.online",
   "gmail_id": "1a23c184014bd466",
   "sent_at": "2026-12-03T13:29Z",
-  "replied": false
+  "replied": false,
+  "bounced": true
  },
  {
   "id": "ag2-034",

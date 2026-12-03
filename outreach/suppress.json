@@ -2,5 +2,21 @@
  {
   "email": "carsonpayer1@whitcombwebdesign.com",
   "reason": "bounced"
+ },
+ {
+  "email": "mdtrepair@yahoo.com",
+  "reason": "bounced"
+ },
+ {
+  "email": "hello@customsite.online",
+  "reason": "bounced"
+ },
+ {
+  "email": "bart@tideshiftdesign.com",
+  "reason": "bounced"
+ },
+ {
+  "email": "joseph@freshbuild.co",
+  "reason": "bounced"
  }
 ]
