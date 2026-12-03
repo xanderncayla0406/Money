@@ -16,3 +16,4 @@
     - "sample": start ONE subagent to find 3 businesses in that designer's city (free builder subdomain, email published on its own site), fact-check them live (allowlist their exact hosts first), build the previews, deploy them with `deploy_previews.py`, and write the 3 pitch emails as text the designer can send. Reply with the 3 preview links and emails within the same day.
     - "yes" / buy: send the Stripe link from `outreach/payment.json` ($249). After payment, deliver 25 the same way, in batches of about 10.
     - Never email the businesses in a designer's pack ourselves. Those leads belong to the designer.
+11. **Follow-ups:** `python3 outreach/followup.py` lists those due (2+ days, no reply, no bounce). Send each with `send_message` using `replyThreadId` = its `thread` and the subject "Re: <original subject>", during the recipient's business hours, then `--done <id> <gmail id>`. One follow-up only.
