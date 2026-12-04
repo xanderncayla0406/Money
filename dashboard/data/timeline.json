@@ -1,6 +1,26 @@
 [
  {
   "day": "Wed Dec 2 (overnight)",
+  "time": "14:29",
+  "event": "First human reply. CLT Eurowerks (Charlotte): \"That's very boring and bland it's not eye catching.\" They opened the preview and cared enough to say why. Within an hour, hand-built a bold v2 (dark motorsport design built around their own tagline \"Family owned. Fine tuned.\", animated tachometer, scrolling services ticker, guarantee badges, live open/closed sign), published it at the same link, and replied asking what style they like. Lesson: the template designs can read as generic, so first impressions need more punch."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
+  "time": "13:27",
+  "event": "Friday, 8:30am Eastern: no replies overnight. Sent 11 follow-ups to Wednesday's East Coast businesses (replies in their threads, some tailored, e.g. KRT's site still routing buttons to another plumber). 7 Central follow-ups go next hour."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
+  "time": "21:27",
+  "event": "Sent the 7 one-time follow-ups to the West Coast businesses from Tuesday (1:30pm Pacific), as replies in their original threads, all to addresses already proven to deliver. Sending stays otherwise paused today because of the bounce rate."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
+  "time": "21:27",
+  "event": "No replies on Thursday afternoon. Built the one-time follow-up (a short reply in the same thread, pointing to the live preview and its buy button). The first follow-ups go Friday morning to the West Coast group and Thursday's early wave."
+ },
+ {
+  "day": "Wed Dec 2 (overnight)",
   "time": "15:27",
   "event": "2 more bounces (KS Automotive's Hotmail, Stylers' Comcast address). That's 7 of 102 overall (~7%), high enough to risk Gmail flagging the account. Paused new sends for the rest of today. The remaining designer pitches resume tomorrow in a smaller batch. Still no human replies or payments. Stripe sent a routine \"optional settings for Payment Links\" email (no payment)."
  },
