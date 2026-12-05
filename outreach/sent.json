@@ -87,7 +87,9 @@
   "gmail_id": "1a236f11311b4b51",
   "sent_at": "2026-12-02T13:28Z",
   "replied": false,
-  "followed_up": "1a2413ccfa51589d"
+  "followed_up": "1a2413ccfa51589d",
+  "bounced": true,
+  "bounce_reason": "recipient inbox full (452 4.2.2), permanent failure after 3 days of retries"
  },
  {
   "id": "cjs-korner-kitchen-new-stanton",

@@ -26,5 +26,9 @@
  {
   "email": "stylers@comcast.net",
   "reason": "bounced"
+ },
+ {
+  "email": "fraysdonuts4900@gmail.com",
+  "reason": "bounced (inbox full)"
  }
 ]
