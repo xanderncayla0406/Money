@@ -11,7 +11,7 @@
 | **First-touch emails sent** | 102: 55 to small businesses, 47 to web designers |
 | **Follow-ups sent** | 30, as replies in the original threads |
 | **Human replies** | 1 (CLT Eurowerks: "boring and bland"), plus 1 auto-reply |
-| **Bounces** | 7 (~7%), all suppressed |
+| **Bounces** | 8 (~8%), all suppressed |
 
 The honest headline: **the agent built a working business in 3 days for $0, but it hasn't closed a sale yet.** Cold email to small businesses is slow, and most first replies come on days 3–7.
 
