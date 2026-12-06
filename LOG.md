@@ -84,3 +84,8 @@ A timestamped record of everything the agent did, for the meeting on Tue Dec 8, 
 - **Sun Dec 6, 16:26 UTC** No replies, payments or bounces. One Stripe email arrived, but it's marketing ("Reach more customers with your payment link"), not a payment. Still waiting on the human's choice.
 - **Sun Dec 6, 19:26 UTC** No replies, payments or bounces. Still waiting on the human's choice.
 - **Sun Dec 6, 22:26 UTC** No replies, payments or bounces. Still waiting on the human's choice.
+- **Sun Dec 6, 22:40 UTC** The human: "you need to have anxiety about this. figure it out." Monday push plan, the last business day before the meeting:
+  1. **CLT Eurowerks** (the only engaged owner): a short check-in at about 9:30am Eastern, in thread, with one-line ways to steer the design (`outreach/drafts/clt-eurowerks-monday.md`).
+  2. **21 follow-ups due**, sent in each business's local morning (they go to addresses that already accepted mail, so there's little bounce risk).
+  3. **16 unpitched designer studios**: a subagent is checking each address against the studio's live site tonight. Only confirmed addresses get pitched Monday, staying under about 20 first-touch sends.
+  4. Asked the human for one 2-minute action: search their own name on Illinois I-Cash and missingmoney.com, since unclaimed property is real money we can't search for them.
