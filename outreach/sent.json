@@ -108,7 +108,8 @@
   "sent_at": "2026-12-02T13:28Z",
   "replied": "2026-12-04T13:42Z: 'That's very boring and bland it's not eye catching'",
   "followed_up": "1a2413cd2e21e443",
-  "our_reply": "1a241759eb7297f6 (sent bold v2 redesign at same link)"
+  "our_reply": "1a241759eb7297f6 (sent bold v2 redesign at same link)",
+  "monday_checkin": "1a250af71aa367cd"
  },
  {
   "id": "jake-and-jims-quality-plumbing-pittsburgh",
@@ -289,7 +290,7 @@
   "gmail_id": "1a23c17445865d13",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250afe6bd9436b"
  },
  {
   "id": "sweet-scents-bakery-ypsilanti",
@@ -298,7 +299,7 @@
   "gmail_id": "1a23c1746362f512",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250afe8b0e06f6"
  },
  {
   "id": "bakehouse-of-tarrytown",
@@ -307,7 +308,7 @@
   "gmail_id": "1a23c1749e6e71a5",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250afebba1c4cc"
  },
  {
   "id": "yarmouth-auto-care",
@@ -316,7 +317,7 @@
   "gmail_id": "1a23c174a0bc793b",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250afed097543c"
  },
  {
   "id": "dogs-world-grooming-yonkers",
@@ -325,7 +326,7 @@
   "gmail_id": "1a23c174abc72a67",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250afef533ec2f"
  },
  {
   "id": "sr-drain-services-bradenton",
@@ -334,7 +335,7 @@
   "gmail_id": "1a23c174c08f3c65",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250aff12d1baee"
  },
  {
   "id": "jammed-up-bakery-union",
@@ -343,7 +344,7 @@
   "gmail_id": "1a23c174e8e6a290",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250aff37cf7440"
  },
  {
   "id": "asian-fusion-lynchburg",
@@ -352,7 +353,7 @@
   "gmail_id": "1a23c17513a9ddb1",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250aff472acd8a"
  },
  {
   "id": "sy-roofing-paving-columbus",
@@ -361,7 +362,7 @@
   "gmail_id": "1a23c17537ac9ed3",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250aff86bd5f64"
  },
  {
   "id": "rocky-road-contracting-belle-vernon",
@@ -370,7 +371,7 @@
   "gmail_id": "1a23c1755a86c17c",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250affad442b40"
  },
  {
   "id": "mdt-repair-port-huron",
@@ -389,7 +390,7 @@
   "gmail_id": "1a23c1757676e2be",
   "sent_at": "2026-12-03T13:29Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250affd75dd5d1"
  },
  {
   "id": "permite-plattsmouth",
