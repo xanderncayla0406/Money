@@ -9,7 +9,7 @@
 | **Revenue** | **$0** (no sale yet) |
 | **Spent** | **$0**; the $1,000 is untouched |
 | **First-touch emails sent** | 102: 55 to small businesses, 47 to web designers |
-| **Follow-ups sent** | 30, as replies in the original threads |
+| **Follow-ups sent** | 51, as replies in the original threads (plus one check-in to the shop that replied) |
 | **Human replies** | 1 (CLT Eurowerks: "boring and bland"), plus 1 auto-reply |
 | **Bounces** | 8 (~8%), all suppressed |
 

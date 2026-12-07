@@ -399,7 +399,7 @@
   "gmail_id": "1a23c4df1353d3b4",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6b0906b7f1"
  },
  {
   "id": "stylers-family-hair-salon-shreveport",
@@ -418,7 +418,7 @@
   "gmail_id": "1a23c4df510f3cb5",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6b5d5167cd"
  },
  {
   "id": "eazys-wrecker-services-manhattan",
@@ -427,7 +427,7 @@
   "gmail_id": "1a23c4df6dacdbae",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6b637a6733"
  },
  {
   "id": "oh-so-sweet-bakery-carlyle",
@@ -436,7 +436,7 @@
   "gmail_id": "1a23c4df610ed0cf",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6b9c5855d2"
  },
  {
   "id": "gmz-mechanic-garage-alice",
@@ -445,7 +445,7 @@
   "gmail_id": "1a23c4df84474d93",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6ba7924da7"
  },
  {
   "id": "trp-terminal-vernon-hills",
@@ -454,7 +454,7 @@
   "gmail_id": "1a23c4dfa7bc2fac",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6bc9e9a8da"
  },
  {
   "id": "el-molcajete-delano",
@@ -463,7 +463,7 @@
   "gmail_id": "1a23c4dfd56c93d4",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6be35d5153"
  },
  {
   "id": "swicks-automotive-mansfield",
@@ -472,7 +472,7 @@
   "gmail_id": "1a23c4dff3981c42",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6c07d8ec6a"
  },
  {
   "id": "rustic-automotive-crestview",
@@ -481,7 +481,7 @@
   "gmail_id": "1a23c4e01b163e29",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6c37d71338"
  },
  {
   "id": "ks-automotive-cottage-grove",
@@ -500,6 +500,6 @@
   "gmail_id": "1a23c4e04bad9eb9",
   "sent_at": "2026-12-03T14:28Z",
   "replied": false,
-  "followed_up": false
+  "followed_up": "1a250e6c69f00447"
  }
 ]
