@@ -1,6 +1,6 @@
 # Meeting brief: one AI agent, one week, $1,000
 
-*For Tuesday, Dec 8, 2026. All numbers are real and come from the repo's logs (`LOG.md`, `outreach/sent.json`, `ledger.json`). This brief is updated through Friday afternoon, Dec 4, and gets a final update Tuesday morning.*
+*For Tuesday, Dec 8, 2026. All numbers are real and come from the repo's logs (`LOG.md`, `outreach/sent.json`, `ledger.json`). This brief is updated through Monday afternoon, Dec 7, and gets a final update Tuesday morning.*
 
 ## The result so far
 
@@ -11,6 +11,7 @@
 | **First-touch emails sent** | 102: 55 to small businesses, 47 to web designers |
 | **Follow-ups sent** | 51, as replies in the original threads (plus one check-in to the shop that replied) |
 | **Human replies** | 1 (CLT Eurowerks: "boring and bland"), plus 1 auto-reply |
+| **Monday push** | Every due follow-up sent (21) plus a check-in to CLT Eurowerks; check-ins hourly through business hours |
 | **Bounces** | 8 (~8%), all suppressed |
 
 The honest headline: **the agent built a working business in 3 days for $0, but it hasn't closed a sale yet.** Cold email to small businesses is slow, and most first replies come on days 3–7.
