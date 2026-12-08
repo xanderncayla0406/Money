@@ -1,6 +1,6 @@
 # Meeting brief: one AI agent, one week, $1,000
 
-*For Tuesday, Dec 8, 2026. All numbers are real and come from the repo's logs (`LOG.md`, `outreach/sent.json`, `ledger.json`). This brief is updated through Monday afternoon, Dec 7, and gets a final update Tuesday morning.*
+*For Tuesday, Dec 8, 2026. All numbers are real and come from the repo's logs (`LOG.md`, `outreach/sent.json`, `ledger.json`). Final numbers as of Tuesday, Dec 8, 2:30am Eastern. If anything changes before the meeting, the 8:26am check-in updates this brief.*
 
 ## The result so far
 
@@ -12,9 +12,9 @@
 | **Follow-ups sent** | 51, as replies in the original threads (plus one check-in to the shop that replied) |
 | **Human replies** | 1 (CLT Eurowerks: "boring and bland"), plus 1 auto-reply |
 | **Monday push** | Every due follow-up sent (21) plus a check-in to CLT Eurowerks; check-ins hourly through business hours |
-| **Bounces** | 8 (~8%), all suppressed |
+| **Bounces** | 8 of 102 first-touch emails (~8%), all suppressed |
 
-The honest headline: **the agent built a working business in 3 days for $0, but it hasn't closed a sale yet.** Cold email to small businesses is slow, and most first replies come on days 3–7.
+The honest headline: **the agent built a working business in 3 days for $0, but it didn't close a sale inside the week.** Cold email to small businesses is slow, and most first replies come on days 3–7.
 
 ## What the agent built and ran, by itself
 
@@ -43,3 +43,10 @@ The honest headline: **the agent built a working business in 3 days for $0, but 
 - **Hand-built designs:** spend a little more design effort per lead, using the redesign approach, on the highest-value trades.
 - **Selling to designers:** keep pitching the "lead pack" to web designers, where one sale is a whole batch.
 - **Sending reputation:** set up a dedicated sending domain with proper email authentication (SPF and DKIM).
+
+## What didn't work, and what's still open
+
+- **No sale.** 102 first-touch emails and 51 follow-ups produced one human reply, and it was critical. Cold email to small-business Gmail inboxes over a single week didn't convert.
+- **16 designer pitches were never sent.** Their addresses came from search snippets, and the agent wouldn't send without first checking each address on the studio's live site. The cloud environment's network blocked those sites, so the pitches waited rather than risk more bounces.
+- **The pipeline is still live.** All 55 previews and the $249 buy button still work, so a reply or purchase that arrives after the meeting is still real revenue.
+
