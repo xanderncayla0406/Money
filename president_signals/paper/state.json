@@ -23,7 +23,9 @@
       "stop": -0.5,
       "quick": false,
       "opened": "2026-12-16T13:10:18-05:00",
-      "reason": "USO +3.4% intraday (131.76) on Saudi output cut + Iran threat to US ships; clears plan's 3% trigger. Defined-risk Jan 15 call spread; close by Dec 23."
+      "reason": "USO +3.4% intraday (131.76) on Saudi output cut + Iran threat to US ships; clears plan's 3% trigger. Defined-risk Jan 15 call spread; close by Dec 23.",
+      "last_bid": 2.15,
+      "last_mark": "2026-12-16T15:09:44-05:00"
     }
   },
   "seen": [
@@ -204,5 +206,5 @@
   ],
   "realized": 538.5999999999999,
   "started": "2026-11-23T11:55:55-05:00",
-  "equity": 1578.2
+  "equity": 1492.3000000000002
 }
