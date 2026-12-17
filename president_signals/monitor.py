@@ -413,8 +413,14 @@ def cmd_mark(a):
             # a spread can't gain more than its width, so take it once 80% of that is in hand
             why.append(f"spread at {q['bid'] / p['max_value']:.0%} of max value")
         stop = p.get("stop", STOP_LOSS)
-        if stop is not None and ret <= stop:
+        # Dec 17 fix: at 9:33 an in-the-money USO spread quoted bid 0.00 and the stop sold it for $0.
+        # A stop needs a real two-sided quote, and not in the first 15 minutes after the open.
+        t = now_et()
+        bad_quote = q["bid"] <= 0 or q.get("ask", 0) <= 0 or (t.hour == 9 and t.minute < 45)
+        if stop is not None and ret <= stop and not bad_quote:
             why.append(f"stop loss ({ret:+.0%})")
+        elif stop is not None and ret <= stop:
+            print(f"  {sym}: stop skipped, unreliable quote (bid {q['bid']:.2f}, ask {q.get('ask', 0):.2f})")
         if held >= MAX_HOLD_DAYS:
             why.append(f"held {held}d")
         if today >= HARD_EXIT:
@@ -425,6 +431,8 @@ def cmd_mark(a):
               f"value ${value:.2f}, {ret:+.0%}" + (f"  -> EXIT: {', '.join(why)}" if why else ""))
         if why and a.auto_exit and market_session(now_et()) == "open":
             close(s, sym, "rule exit: " + ", ".join(why), q)
+        elif q["bid"] <= 0 and p.get("last_bid"):
+            total += p["qty"] * p["last_bid"] * 100  # no usable bid: keep the last good mark
         else:
             total += value
             p["last_bid"], p["last_mark"] = q["bid"], now_et().isoformat(timespec="seconds")
