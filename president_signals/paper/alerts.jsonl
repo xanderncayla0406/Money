@@ -1680,3 +1680,4 @@
 {"time": "2026-12-17T09:36:58-05:00", "kind": "news:sanctions", "score": 2, "text": "OFAC Sanctions the Greek Brokers Who Chartered Already-Listed Tankers - Windward", "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPel9qenlrOUdNWWp5WjNTNmpFZzZab1FzbGdyZ28zZGN3TTdfRk1TTDV2NWtxMlQ0S0tBVC1jTzk1NmZSbS1TZDQyY29jczhuWUZ0Wkl2WXA0Vm1wVGtuaWhoN19RUUdNcG52aFhNTVl6QVNUeU5qb2tIeVFoUkdQM3hLV2l1UGktcnZjYWpJRnZzTDdPdGI3dUptQQ?oc=5", "published": "2026-12-17T08:52:04-05:00"}
 {"time": "2026-12-17T09:37:00-05:00", "kind": "price_day", "symbol": "SPY", "move_day": 0.0152, "last": 706.68, "prev_close": 696.09}
 {"time": "2026-12-17T09:38:05-05:00", "kind": "price", "symbol": "NVDA", "move_15m": 0.0257, "last": 133.27, "as_of": "2026-12-17 09:38:00-05:00"}
+{"time": "2026-12-17T09:42:19-05:00", "kind": "price", "symbol": "NOC", "move_15m": 0.0204, "last": 546.38, "as_of": "2026-12-17 09:42:00-05:00"}
