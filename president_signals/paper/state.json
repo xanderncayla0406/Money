@@ -1,33 +1,6 @@
 {
-  "cash": 1277.3000000000002,
-  "positions": {
-    "USO270115C00130000/USO270115C00135000": {
-      "symbol": "USO270115C00130000/USO270115C00135000",
-      "ticker": "USO",
-      "type": "call spread",
-      "strike": 130.0,
-      "short_strike": 135.0,
-      "expiry": "2027-01-15",
-      "bid": 2.15,
-      "ask": 2.6,
-      "last": 2.1000000000000005,
-      "oi": 749,
-      "iv": 0.37354142089843745,
-      "spot": 131.75999450683594,
-      "legs": 2,
-      "legs_liquid": true,
-      "max_value": 5.0,
-      "qty": 1,
-      "entry": 2.6,
-      "cost": 261.3,
-      "stop": -0.5,
-      "quick": false,
-      "opened": "2026-12-16T13:10:18-05:00",
-      "reason": "USO +3.4% intraday (131.76) on Saudi output cut + Iran threat to US ships; clears plan's 3% trigger. Defined-risk Jan 15 call spread; close by Dec 23.",
-      "last_bid": 3.15,
-      "last_mark": "2026-12-21T13:10:01-05:00"
-    }
-  },
+  "cash": 1651.0000000000002,
+  "positions": {},
   "seen": [
     "https://www.trumpstruth.org/statuses/43716",
     "https://www.trumpstruth.org/statuses/43715",
@@ -204,7 +177,7 @@
     "CBMiugFBVV95cUxPaTJYN3lwQ183VWZGZEJoY2tiREpQZWVkR01uRmFOc0FmT3E3czB2RDE1M1FWdUc4d3gtYVE5enlUbk16SDBjUFgybFZOdU9jR3RyNEtLTWtDUlZpUDEzNHdUT1JMMVF1MXliVmh3Z3EzMFhmWUdOdWlrTERoOG9SM2JYX3hWUDh1N2drWG5xWkFkSm1vb1FtNlo0NjN5S3Rlc3R4N0JCclZDWXRkTmZIT0Y5Wjhidm1LWWc",
     "CBMifEFVX3lxTE5EeGZzR3NocUllYUNVNjZnbmx4V2pQTUFKTUlmQWxhYmlrWENhTVdaRkpudTRqZ0NoXzd3aTAzM2NubXpZUTlpWU82dVVpVllvOU1nWFU0bmt2RHh2R0MtM19MamJILTJ0UER6V0dBQ2ZTVEZ3aUFNdlI4ZnU"
   ],
-  "realized": 538.5999999999999,
+  "realized": 650.9999999999999,
   "started": "2026-11-23T11:55:55-05:00",
-  "equity": 1592.3000000000002
+  "equity": 1651.0000000000002
 }
